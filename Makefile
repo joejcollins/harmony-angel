@@ -39,8 +39,13 @@ venv:  # Create the virtual environment.
 
 pdf: # Generate the pdfs from the latex.
 	cd reports/FoodFile; pdflatex FoodFile.tex; makeindex FoodFile.tex; pdflatex FoodFile.tex; pdflatex FoodFile2up.tex
+	cd reports/JoesRecipeBook && \
+		pdflatex JoesRecipeBook.tex && \
+		makeindex JoesRecipeBook.tex && \
+		pdflatex JoesRecipeBook.tex && \
+		pdflatex JoesRecipeBook.tex
 
 .PHONY: wrap
-wrap: # Generate the wrapped schema and LaTeX content.
+wrap: # Generate the wrapped content and PDFs.
 	.venv/bin/python -m harmony_angel.refine.build
 	$(MAKE) pdf

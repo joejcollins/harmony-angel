@@ -2,7 +2,7 @@
 % Class Identification
 %%
 \NeedsTeXFormat{LaTeX2e}[1995/06/01]
-\ProvidesClass{recipes}
+\ProvidesClass{RecipeBook}
               [2022/01/01 v1.0 Recipes]
 
 %%
@@ -18,7 +18,6 @@
 \RequirePackage{fancyhdr} % Nicer headers for the revision information
 \RequirePackage[british]{babel} % UK style dates
 \RequirePackage[T1]{fontenc} % Required for superscripts for ordinals, don't know why
-\RequirePackage{makeidx} % Needed to create an index
 \RequirePackage{multicol} % For ingredients list
 
 %%
@@ -63,18 +62,16 @@
 \newenvironment{menu}[1]%
 {%
   \cleardoublepage
-  \addtocounter{section}{1}%
   \immediateaddtocontents{toc}{\protect\begin{samepage}}%
-  \addcontentsline{toc}{section}{#1}%
+  \addcontentsline{toc}{chapter}{#1}%
   \markboth{#1}{#1}%
-  \section*{#1}%
+  \chapter*{#1}%
   \immediateaddtocontents{toc}{\protect\begin{TOCRecipeList}}%
 }%
 {%
   \immediateaddtocontents{toc}{\protect\end{TOCRecipeList}}%
   \immediateaddtocontents{toc}{\protect\end{samepage}}%
   \setcounter{recipe}{0}% After the menu is finished set the recipe counter to zero
-  \setcounter{day}{0}% After the menu is finished set the day counter to zero
 }%
 
 \newenvironment{TOCRecipeList}%
@@ -141,22 +138,13 @@
 % Meal/Recipe Environment
 %%
 \newcounter{recipe} % counting recipes to get in the page breaks
-\newcounter{day} % counting the days because some recipes cover 2 days
-\newcounter{firstday} % a holder for the first day of a pair
-\newcounter{secondday}% a holder for the second day of a pair
 \newenvironment{recipe}[2]%
 {
   \addtocontents{toc}{#2,}%
-  \addtocounter{recipe}{1}
-  \ifnum#1=2
-    \addtocounter{day}{1}
-    \setcounter{firstday}{\theday}
-    \addtocounter{day}{1}
-    \setcounter{secondday}{\theday}
-    \subsection*{\raisebox{0.5ex}{\smaller Meals \thefirstday\ and \thesecondday} #2}%
-  \else
-    \addtocounter{day}{1}
-    \subsection*{\raisebox{0.5ex}{\smaller Meal \theday} #2}%
+  \addtocounter{recipe}{1}%
+  \subsection*{#2}%
+  \ifnum#1>0
+    {\smaller Serves #1\par}%
   \fi
 }
 {

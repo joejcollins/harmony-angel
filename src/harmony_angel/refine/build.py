@@ -191,11 +191,29 @@ def _apply_stylesheets(ingredients):
                 destination.write(str(result).encode("utf-8"))
 
 
+def _render_recipe_book(tree):
+    parser = etree.XMLParser(remove_blank_text=False, resolve_entities=False)
+    stylesheet = _parse_asset("007RecipeBookLaTeX.xslt", parser)
+    transform = etree.XSLT(stylesheet)
+    return str(transform(tree))
+
+
+def _build_recipe_book():
+    parser = etree.XMLParser(remove_blank_text=False, resolve_entities=False)
+    tree = etree.parse(str(RAW_DATA_DIR / "JoesRecipeBook.xml"), parser)
+    content = _render_recipe_book(tree)
+    output = PROCESSED_DATA_DIR / "JoesRecipeBookContent.tex"
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with output.open("w", encoding="utf-8") as destination:
+        destination.write(content)
+
+
 def main():
     """Build both wrapped output files."""
     ingredients = _load_ingredients()
     _update_schema(ingredients)
     _apply_stylesheets(ingredients)
+    _build_recipe_book()
 
 
 if __name__ == "__main__":

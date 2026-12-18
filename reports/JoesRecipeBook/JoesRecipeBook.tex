@@ -1,0 +1,30 @@
+\documentclass{RecipeBook}
+\usepackage[pdftex,
+  pdftitle={Joe's Recipe Book 2026},
+  pdfauthor={Joe J Collins},
+  pdfsubject={Recipes}]{hyperref}
+\usepackage{imakeidx}
+\makeindex
+
+\begin{document}
+\thispagestyle{empty}
+\begin{center}
+\hrule
+\vspace{5mm}
+{\Huge\bf Joe's Recipe Book 2026}
+\vspace{5mm}
+\hrule
+\vfill
+{\bf Joe J Collins}
+\end{center}
+\clearpage
+\strut
+\vfill
+\begin{quotation}
+Copyright \copyright\ 1997 - 2026, Joe J Collins.
+\end{quotation}
+\clearpage
+\tableofcontents{Contents}
+\input{../../data/wrapped/JoesRecipeBookContent.tex}
+\printindex
+\end{document}

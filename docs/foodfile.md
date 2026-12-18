@@ -25,3 +25,10 @@ Run `make wrap` to generate the schema and report content, then build the
 printable PDFs. The full report is written to `reports/FoodFile/FoodFile.pdf`;
 `reports/FoodFile/FoodFile2up.pdf` lays out the report two pages per sheet for
 printing.
+
+## Joe's Recipe Book
+
+`data/raw/JoesRecipeBook.xml` uses the same XML recipe format, grouped into
+menus. The generated book keeps those menus as chapters, includes a title page,
+table of contents, and recipe index, and lays out up to two recipes per page.
+Its PDF is `reports/JoesRecipeBook/JoesRecipeBook.pdf`.
