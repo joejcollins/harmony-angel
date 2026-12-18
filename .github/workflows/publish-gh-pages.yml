@@ -1,0 +1,45 @@
+---
+name: Publish to GitHub Pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/publish-gh-pages.yml
+      - docs/**
+      - zensical.toml
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  publish-pages:
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/earthroverprogram/harmony-angel:latest
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: false
+          clean: true
+          fetch-depth: 0
+
+      - name: Configure Git safe directory
+        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+
+      - name: Build documentation
+        run: |
+          export UV_CACHE_DIR=/opt/uv-cache
+          export UV_LINK_MODE=copy
+          make venv
+          make publish
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs_site
+
+      - name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@v5

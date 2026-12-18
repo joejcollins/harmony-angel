@@ -1,0 +1,12 @@
+[project]
+site_name = "Food File"
+site_description = "Food File."
+repo_url = "https://github.com/earthroverprogram/harmony-angel"
+docs_dir = "docs"
+site_dir = "docs_site"
+
+[project.markdown_extensions]
+pymdownx.tasklist = {custom_checkbox = true, clickable_checkbox = false}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]

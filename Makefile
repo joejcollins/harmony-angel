@@ -41,8 +41,6 @@ test:  # Run tests.
 venv:  # Create the virtual environment.
 	uv venv .venv --clear
 	uv sync --frozen
-	.venv/bin/ansible-galaxy collection install --collections-path ./.collections --requirements-file ./requirements.yml
-	.venv/bin/ansible-galaxy role install --roles-path ./.roles --role-file ./requirements.yml
 
 pdf: # Generate the pdfs from the latex.
 	cd reports/FoodFile; pdflatex FoodFile.tex; makeindex FoodFile.tex; pdflatex FoodFile.tex; pdflatex FoodFile2up.tex
