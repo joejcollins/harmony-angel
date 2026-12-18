@@ -41,14 +41,14 @@ hooks = ["quarto_attributes", "repl"]
 lint.select = ["F", "E", "W", "C90", "I", "PL", "D"]
 lint.ignore = ["D203", "D213"]
 lint.fixable = ["ALL"]
-line-length = 88
+line-length = 80
 format.preview = true
 
 [tool.uv]
 package = true
 
 [[tool.mypy.overrides]]
-module = ["bifrost.*"]
+module = ["harmony-angel.*"]
 follow_untyped_imports = true
 
 [tool.pyright]
