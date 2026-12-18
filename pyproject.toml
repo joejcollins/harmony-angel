@@ -1,0 +1,59 @@
+[project]
+name = "harmony-angel"
+version = "0.0.1"
+description = "Fuss Free Food File"
+authors = [{ name = "Joe Collins", email = "joejcollins@gmail.com" }]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ansible",
+    "ansible-creator",
+    "ansible-lint",
+    "antsibull-changelog",
+    "bitwarden-sdk",
+    "debugpy",
+    "ipykernel",
+    "loguru",
+    "matplotlib",
+    "mypy",
+    "pre-commit",
+    "pydantic",
+    "pytest-cov",
+    "pytest",
+    "python-dotenv",
+    "ruff",
+    "types-tqdm",
+    "yamllint",
+    "zensical"
+]
+
+[tool.pytest.ini_options]
+log_cli = false
+addopts = "-q --disable-warnings --cache-clear"
+testpaths = ["./tests"]
+
+[tool.entangled]
+version = "2.4"
+watch_list = ["./docs/**/*.md"]
+hooks = ["quarto_attributes", "repl"]
+
+[tool.ruff]
+lint.select = ["F", "E", "W", "C90", "I", "PL", "D"]
+lint.ignore = ["D203", "D213"]
+lint.fixable = ["ALL"]
+line-length = 88
+format.preview = true
+
+[tool.uv]
+package = true
+
+[[tool.mypy.overrides]]
+module = ["bifrost.*"]
+follow_untyped_imports = true
+
+[tool.pyright]
+exclude = ["**/__pycache__"]
+reportMissingImports = true
+reportMissingTypeStubs = false
+pythonVersion = "3.14"
+pythonPlatform = "Linux"

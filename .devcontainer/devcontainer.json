@@ -1,0 +1,35 @@
+{
+	"name": "Harmony Angel devcontainer",
+	"image": "ghcr.io/earthroverprogram/harmony-angel:latest",
+	"features": {},
+	"hostRequirements": {
+		"cpus": 4,
+		"memory": "6gb"
+	},
+	"postCreateCommand": ". ./.devcontainer/post-create.sh | tee /tmp/post-create-log.txt",
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"bierner.markdown-mermaid",
+				"charliermarsh.ruff",
+				"ms-azuretools.vscode-docker",
+				"ms-vscode.makefile-tools",
+				"ms-python.mypy-type-checker",
+				"ms-python.python",
+				"ms-toolsai.jupyter",
+				"redhat.ansible",
+				"redhat.vscode-yaml",
+				"stephanvs.dot",
+				"samuelcolvin.jinjahtml",
+				"streetsidesoftware.code-spell-checker",
+				"tamasfe.even-better-toml"
+			]
+		},
+		"settings": {
+			"python.defaultInterpreterPath": "${containerWorkspaceFolder}/.venv/bin/python",
+			"python.terminal.activateEnvironment": true,
+			"terminal.integrated.defaultProfile.linux": "bash",
+			"remote.autoForwardPorts": false
+		}
+	}
+}
