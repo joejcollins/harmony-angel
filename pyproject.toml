@@ -24,7 +24,8 @@ dependencies = [
     "ruff",
     "types-tqdm",
     "yamllint",
-    "zensical"
+    "zensical",
+    "lxml>=6.2.1",
 ]
 
 [tool.pytest.ini_options]
@@ -47,8 +48,11 @@ format.preview = true
 [tool.uv]
 package = true
 
+[tool.setuptools.package-data]
+harmony_angel = ["refine/assets/*.xslt", "refine/assets/*.xsd"]
+
 [[tool.mypy.overrides]]
-module = ["harmony-angel.*"]
+module = ["harmony_angel.*"]
 follow_untyped_imports = true
 
 [tool.pyright]

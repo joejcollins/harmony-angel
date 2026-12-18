@@ -18,14 +18,9 @@ help: # Show help for each of the makefile recipes.
 
 lint:  # Lint the code with ruff.
 	.venv/bin/ruff check ./src ./tests
-	.venv/bin/yamllint --config-file .yamllint.yml ./ansible
-	ANSIBLE_CONFIG="./ansible/ansible.cfg" .venv/bin/ansible-lint ./ansible
 
 lock:  # Update the lock file from pyproject.toml.
 	uv lock
-
-pics: # Build the collection architecture diagram.
-	dot -Tsvg docs/assets/images/data_architecture.dot -o docs/assets/images/data_architecture.svg
 
 publish: # Build the documentation for publishing.
 	.venv/bin/zensical build
@@ -44,3 +39,7 @@ venv:  # Create the virtual environment.
 
 pdf: # Generate the pdfs from the latex.
 	cd reports/FoodFile; pdflatex FoodFile.tex; makeindex FoodFile.tex; pdflatex FoodFile.tex; pdflatex FoodFile2up.tex
+
+.PHONY: wrap
+wrap: # Generate the wrapped schema and LaTeX content.
+	.venv/bin/python -m harmony_angel.refine.build

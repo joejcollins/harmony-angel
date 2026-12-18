@@ -1,7 +1,7 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <!-- Schema for Cookbook Markup Language -->
 <!-- Developed by Joe J Collins -->
-<xsd:schema targetNamespace="https://joejcollins.github.io/CookML.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="https://joejcollins.github.io/CookML.xsd" elementFormDefault="qualified" attributeFormDefault="unqualified" version="1.0a" id="CookML">
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="https://joejcollins.github.io/CookML.xsd" targetNamespace="https://joejcollins.github.io/CookML.xsd" elementFormDefault="qualified" attributeFormDefault="unqualified" version="1.0a" id="CookML">
   <xsd:annotation>
     <xsd:documentation xml:lang="en">
 			As required by the best practice guidelines:
@@ -28,7 +28,7 @@
                     <xsd:element name="Index" minOccurs="0" maxOccurs="unbounded">
                       <xsd:complexType mixed="true">
                         <xsd:sequence>
-                          <xsd:element name="Sub" type="xsd:string" minOccurs="0" />
+                          <xsd:element name="Sub" type="xsd:string" minOccurs="0"/>
                         </xsd:sequence>
                       </xsd:complexType>
                     </xsd:element>
@@ -38,65 +38,65 @@
                           <xsd:choice maxOccurs="unbounded">
                             <xsd:element name="Staple" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Name" form="unqualified" type="Staple" />
+                                <xsd:attribute name="Name" form="unqualified" type="Staple"/>
                               </xsd:complexType>
                             </xsd:element>
                             <xsd:element name="Temperature" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Level" form="unqualified" type="Temperature" />
+                                <xsd:attribute name="Level" form="unqualified" type="Temperature"/>
                               </xsd:complexType>
                             </xsd:element>
                             <xsd:element name="Utensil" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Name" form="unqualified" type="Utensil" />
+                                <xsd:attribute name="Name" form="unqualified" type="Utensil"/>
                               </xsd:complexType>
                             </xsd:element>
                             <xsd:element name="Check" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float" />
-                                <xsd:attribute name="Unit" form="unqualified" type="Unit" />
-                                <xsd:attribute name="Name" form="unqualified" type="Check" />
-                                <xsd:attribute name="Process" form="unqualified" type="Process" />
+                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float"/>
+                                <xsd:attribute name="Unit" form="unqualified" type="Unit"/>
+                                <xsd:attribute name="Name" form="unqualified" type="Check"/>
+                                <xsd:attribute name="Process" form="unqualified" type="Process"/>
                               </xsd:complexType>
                             </xsd:element>
                             <xsd:element name="Dairy" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float" />
-                                <xsd:attribute name="Unit" form="unqualified" type="Unit" />
-                                <xsd:attribute name="Name" form="unqualified" type="Dairy" />
-                                <xsd:attribute name="Process" form="unqualified" type="Process" />
+                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float"/>
+                                <xsd:attribute name="Unit" form="unqualified" type="Unit"/>
+                                <xsd:attribute name="Name" form="unqualified" type="Dairy"/>
+                                <xsd:attribute name="Process" form="unqualified" type="Process"/>
                               </xsd:complexType>
                             </xsd:element>
                             <xsd:element name="Grocery" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float" />
-                                <xsd:attribute name="Unit" form="unqualified" type="Unit" />
-                                <xsd:attribute name="Name" form="unqualified" type="Grocery" />
-                                <xsd:attribute name="Process" form="unqualified" type="Process" />
+                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float"/>
+                                <xsd:attribute name="Unit" form="unqualified" type="Unit"/>
+                                <xsd:attribute name="Name" form="unqualified" type="Grocery"/>
+                                <xsd:attribute name="Process" form="unqualified" type="Process"/>
                               </xsd:complexType>
                             </xsd:element>
                             <xsd:element name="Meat" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float" />
-                                <xsd:attribute name="Unit" form="unqualified" type="Unit" />
-                                <xsd:attribute name="Name" form="unqualified" type="Meat" />
-                                <xsd:attribute name="Process" form="unqualified" type="Process" />
+                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float"/>
+                                <xsd:attribute name="Unit" form="unqualified" type="Unit"/>
+                                <xsd:attribute name="Name" form="unqualified" type="Meat"/>
+                                <xsd:attribute name="Process" form="unqualified" type="Process"/>
                               </xsd:complexType>
                             </xsd:element>
                             <xsd:element name="Vegetable" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float" />
-                                <xsd:attribute name="Unit" form="unqualified" type="Unit" />
-                                <xsd:attribute name="Name" form="unqualified" type="Vegetable" />
-                                <xsd:attribute name="Process" form="unqualified" type="Process" />
+                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float"/>
+                                <xsd:attribute name="Unit" form="unqualified" type="Unit"/>
+                                <xsd:attribute name="Name" form="unqualified" type="Vegetable"/>
+                                <xsd:attribute name="Process" form="unqualified" type="Process"/>
                               </xsd:complexType>
                             </xsd:element>
                             <xsd:element name="Water" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float" />
-                                <xsd:attribute name="Unit" form="unqualified" type="Unit" />
-                                <xsd:attribute name="Name" form="unqualified" type="Water" />
-                                <xsd:attribute name="Process" form="unqualified" type="Process" />
+                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float"/>
+                                <xsd:attribute name="Unit" form="unqualified" type="Unit"/>
+                                <xsd:attribute name="Name" form="unqualified" type="Water"/>
+                                <xsd:attribute name="Process" form="unqualified" type="Process"/>
                               </xsd:complexType>
                             </xsd:element>
                           </xsd:choice>
@@ -104,16 +104,16 @@
                       </xsd:complexType>
                     </xsd:element>
                   </xsd:sequence>
-                  <xsd:attribute name="Title" form="unqualified" type="xsd:string" />
-                  <xsd:attribute name="Meals" type="Meals" />
+                  <xsd:attribute name="Title" form="unqualified" type="xsd:string"/>
+                  <xsd:attribute name="Meals" type="Meals"/>
                 </xsd:complexType>
               </xsd:element>
             </xsd:sequence>
-            <xsd:attribute name="Title" form="unqualified" type="xsd:string" />
+            <xsd:attribute name="Title" form="unqualified" type="xsd:string"/>
           </xsd:complexType>
         </xsd:element>
       </xsd:sequence>
-      <xsd:attribute name="Title" form="unqualified" type="xsd:string" />
+      <xsd:attribute name="Title" form="unqualified" type="xsd:string"/>
     </xsd:complexType>
   </xsd:element>
   <!-- Global Definitions -->
@@ -123,8 +123,8 @@
       <xsd:documentation>Correct number of meals a recipe can cover</xsd:documentation>
     </xsd:annotation>
     <xsd:restriction base="xsd:integer">
-      <xsd:enumeration value="1" />
-      <xsd:enumeration value="2" />
+      <xsd:enumeration value="1"/>
+      <xsd:enumeration value="2"/>
     </xsd:restriction>
   </xsd:simpleType>
   <!-- A restriction on the types of processing techniques allowed. -->
@@ -133,26 +133,26 @@
       <xsd:documentation>Correct processing techniques</xsd:documentation>
     </xsd:annotation>
     <xsd:restriction base="xsd:string">
-      <xsd:enumeration value="beaten" />
-      <xsd:enumeration value="chopped" />
-      <xsd:enumeration value="crushed" />
-      <xsd:enumeration value="crumbled" />
-      <xsd:enumeration value="cubed" />
-      <xsd:enumeration value="drained" />
-      <xsd:enumeration value="diced" />
-      <xsd:enumeration value="flourettes" />
-      <xsd:enumeration value="grated" />
-      <xsd:enumeration value="ground" />
-      <xsd:enumeration value="halved" />
-      <xsd:enumeration value="hacked" />
-      <xsd:enumeration value="juiced" />
-      <xsd:enumeration value="quartered" />
-      <xsd:enumeration value="shredded" />
-      <xsd:enumeration value="sliced" />
-      <xsd:enumeration value="undrained" />
-      <xsd:enumeration value="mashed" />
-      <xsd:enumeration value="toasted" />
-      <xsd:enumeration value="washed" />
+      <xsd:enumeration value="beaten"/>
+      <xsd:enumeration value="chopped"/>
+      <xsd:enumeration value="crushed"/>
+      <xsd:enumeration value="crumbled"/>
+      <xsd:enumeration value="cubed"/>
+      <xsd:enumeration value="drained"/>
+      <xsd:enumeration value="diced"/>
+      <xsd:enumeration value="flourettes"/>
+      <xsd:enumeration value="grated"/>
+      <xsd:enumeration value="ground"/>
+      <xsd:enumeration value="halved"/>
+      <xsd:enumeration value="hacked"/>
+      <xsd:enumeration value="juiced"/>
+      <xsd:enumeration value="quartered"/>
+      <xsd:enumeration value="shredded"/>
+      <xsd:enumeration value="sliced"/>
+      <xsd:enumeration value="undrained"/>
+      <xsd:enumeration value="mashed"/>
+      <xsd:enumeration value="toasted"/>
+      <xsd:enumeration value="washed"/>
     </xsd:restriction>
   </xsd:simpleType>
   <!-- A restriction on the types of staple allowed. -->
@@ -161,18 +161,18 @@
       <xsd:documentation>Correct staples</xsd:documentation>
     </xsd:annotation>
     <xsd:restriction base="xsd:string">
-      <xsd:enumeration value="couscous" />
-      <xsd:enumeration value="noodles" />
-      <xsd:enumeration value="pasta shapes" />
-      <xsd:enumeration value="rice brown" />
-      <xsd:enumeration value="rice white" />
-      <xsd:enumeration value="rice turmeric" />
-      <xsd:enumeration value="spaghetti" />
-      <xsd:enumeration value="baked potatoes" />
-      <xsd:enumeration value="mashed potatoes" />
-      <xsd:enumeration value="new potatoes" />
-      <xsd:enumeration value="tagliatelle" />
-      <xsd:enumeration value="tortellini" />
+      <xsd:enumeration value="couscous"/>
+      <xsd:enumeration value="noodles"/>
+      <xsd:enumeration value="pasta shapes"/>
+      <xsd:enumeration value="rice brown"/>
+      <xsd:enumeration value="rice white"/>
+      <xsd:enumeration value="rice turmeric"/>
+      <xsd:enumeration value="spaghetti"/>
+      <xsd:enumeration value="baked potatoes"/>
+      <xsd:enumeration value="mashed potatoes"/>
+      <xsd:enumeration value="new potatoes"/>
+      <xsd:enumeration value="tagliatelle"/>
+      <xsd:enumeration value="tortellini"/>
     </xsd:restriction>
   </xsd:simpleType>
   <xsd:simpleType name="Temperature">
@@ -180,9 +180,9 @@
       <xsd:documentation>Correct temperature levels</xsd:documentation>
     </xsd:annotation>
     <xsd:restriction base="xsd:string">
-      <xsd:enumeration value="low" />
-      <xsd:enumeration value="medium" />
-      <xsd:enumeration value="high" />
+      <xsd:enumeration value="low"/>
+      <xsd:enumeration value="medium"/>
+      <xsd:enumeration value="high"/>
     </xsd:restriction>
   </xsd:simpleType>
   <!-- A restriction on the types of measurement units allowed. -->
@@ -191,13 +191,13 @@
       <xsd:documentation>Correct units of measurement</xsd:documentation>
     </xsd:annotation>
     <xsd:restriction base="xsd:string">
-      <xsd:enumeration value="cloves" />
-      <xsd:enumeration value="cube" />
-      <xsd:enumeration value="g" />
-      <xsd:enumeration value="ml" />
-      <xsd:enumeration value="pinch" />
-      <xsd:enumeration value="tbsp" />
-      <xsd:enumeration value="tsp" />
+      <xsd:enumeration value="cloves"/>
+      <xsd:enumeration value="cube"/>
+      <xsd:enumeration value="g"/>
+      <xsd:enumeration value="ml"/>
+      <xsd:enumeration value="pinch"/>
+      <xsd:enumeration value="tbsp"/>
+      <xsd:enumeration value="tsp"/>
     </xsd:restriction>
   </xsd:simpleType>
   <!-- A restriction on the types of utensil allowed. -->
@@ -206,234 +206,26 @@
       <xsd:documentation>Correct utensils</xsd:documentation>
     </xsd:annotation>
     <xsd:restriction base="xsd:string">
-      <xsd:enumeration value="bowl" />
-      <xsd:enumeration value="casserole" />
-      <xsd:enumeration value="cup" />
-      <xsd:enumeration value="pan" />
-      <xsd:enumeration value="frying" />
-      <xsd:enumeration value="wok" />
+      <xsd:enumeration value="bowl"/>
+      <xsd:enumeration value="casserole"/>
+      <xsd:enumeration value="cup"/>
+      <xsd:enumeration value="pan"/>
+      <xsd:enumeration value="frying"/>
+      <xsd:enumeration value="wok"/>
     </xsd:restriction>
   </xsd:simpleType>
   <!-- Generated from Ingredients.csv, subject to change -->
   <!-- A restriction on the types ingredient allowed. -->
   <xsd:simpleType name="Check">
-    <xsd:annotation>
-      <xsd:documentation>Check types in the database</xsd:documentation>
-    </xsd:annotation>
-    <xsd:restriction base="xsd:string">
-      <xsd:enumeration value="asafoetida" />
-      <xsd:enumeration value="basil" />
-      <xsd:enumeration value="bay leaf" />
-      <xsd:enumeration value="black pepper corns" />
-      <xsd:enumeration value="chilli powder" />
-      <xsd:enumeration value="cloves" />
-      <xsd:enumeration value="cumin seeds" />
-      <xsd:enumeration value="curry powder" />
-      <xsd:enumeration value="dried thyme" />
-      <xsd:enumeration value="garam masala" />
-      <xsd:enumeration value="ground cardamom" />
-      <xsd:enumeration value="ground cinnamon" />
-      <xsd:enumeration value="ground cloves" />
-      <xsd:enumeration value="ground coriander" />
-      <xsd:enumeration value="ground cumin" />
-      <xsd:enumeration value="ground ginger" />
-      <xsd:enumeration value="ground nutmeg" />
-      <xsd:enumeration value="ground turmeric" />
-      <xsd:enumeration value="honey" />
-      <xsd:enumeration value="lime pickle" />
-      <xsd:enumeration value="marjoram" />
-      <xsd:enumeration value="miso" />
-      <xsd:enumeration value="mixed herbs" />
-      <xsd:enumeration value="mustard seeds" />
-      <xsd:enumeration value="oil" />
-      <xsd:enumeration value="olive oil" />
-      <xsd:enumeration value="onion seeds" />
-      <xsd:enumeration value="oregano" />
-      <xsd:enumeration value="paprika" />
-      <xsd:enumeration value="pepper" />
-      <xsd:enumeration value="salt" />
-      <xsd:enumeration value="sesame oil" />
-      <xsd:enumeration value="sherry" />
-      <xsd:enumeration value="soy sauce" />
-      <xsd:enumeration value="stock" />
-      <xsd:enumeration value="sugar" />
-      <xsd:enumeration value="sunflower seeds" />
-      <xsd:enumeration value="thyme" />
-      <xsd:enumeration value="wine vinegar" />
-      <xsd:enumeration value="worcester sauce" />
-    </xsd:restriction>
-  </xsd:simpleType>
+    <xsd:annotation><xsd:documentation>Check types in the database</xsd:documentation></xsd:annotation><xsd:restriction base="xsd:string"><xsd:enumeration value="asafoetida"/><xsd:enumeration value="basil"/><xsd:enumeration value="bay leaf"/><xsd:enumeration value="black pepper corns"/><xsd:enumeration value="chilli powder"/><xsd:enumeration value="cloves"/><xsd:enumeration value="cumin seeds"/><xsd:enumeration value="curry powder"/><xsd:enumeration value="dried thyme"/><xsd:enumeration value="garam masala"/><xsd:enumeration value="ground cardamom"/><xsd:enumeration value="ground cinnamon"/><xsd:enumeration value="ground cloves"/><xsd:enumeration value="ground coriander"/><xsd:enumeration value="ground cumin"/><xsd:enumeration value="ground ginger"/><xsd:enumeration value="ground nutmeg"/><xsd:enumeration value="ground turmeric"/><xsd:enumeration value="honey"/><xsd:enumeration value="lime pickle"/><xsd:enumeration value="marjoram"/><xsd:enumeration value="miso"/><xsd:enumeration value="mixed herbs"/><xsd:enumeration value="mustard seeds"/><xsd:enumeration value="oil"/><xsd:enumeration value="olive oil"/><xsd:enumeration value="onion seeds"/><xsd:enumeration value="oregano"/><xsd:enumeration value="paprika"/><xsd:enumeration value="pepper"/><xsd:enumeration value="salt"/><xsd:enumeration value="sesame oil"/><xsd:enumeration value="sherry"/><xsd:enumeration value="soy sauce"/><xsd:enumeration value="stock"/><xsd:enumeration value="sugar"/><xsd:enumeration value="sunflower seeds"/><xsd:enumeration value="thyme"/><xsd:enumeration value="wine vinegar"/><xsd:enumeration value="worcester sauce"/></xsd:restriction></xsd:simpleType>
   <xsd:simpleType name="Dairy">
-    <xsd:annotation>
-      <xsd:documentation>Dairy types in the database</xsd:documentation>
-    </xsd:annotation>
-    <xsd:restriction base="xsd:string">
-      <xsd:enumeration value="blue cheese" />
-      <xsd:enumeration value="butter" />
-      <xsd:enumeration value="cheddar cheese" />
-      <xsd:enumeration value="cottage cheese" />
-      <xsd:enumeration value="cream cheese" />
-      <xsd:enumeration value="creme fraiche" />
-      <xsd:enumeration value="eggs" />
-      <xsd:enumeration value="feta cheese" />
-      <xsd:enumeration value="gruyere cheese" />
-      <xsd:enumeration value="halloumi cheese" />
-      <xsd:enumeration value="milk" />
-      <xsd:enumeration value="parmesan cheese" />
-      <xsd:enumeration value="single cream" />
-      <xsd:enumeration value="soured cream" />
-      <xsd:enumeration value="yoghurt" />
-    </xsd:restriction>
-  </xsd:simpleType>
+    <xsd:annotation><xsd:documentation>Dairy types in the database</xsd:documentation></xsd:annotation><xsd:restriction base="xsd:string"><xsd:enumeration value="blue cheese"/><xsd:enumeration value="butter"/><xsd:enumeration value="cheddar cheese"/><xsd:enumeration value="cottage cheese"/><xsd:enumeration value="cream cheese"/><xsd:enumeration value="creme fraiche"/><xsd:enumeration value="eggs"/><xsd:enumeration value="feta cheese"/><xsd:enumeration value="gruyere cheese"/><xsd:enumeration value="halloumi cheese"/><xsd:enumeration value="milk"/><xsd:enumeration value="parmesan cheese"/><xsd:enumeration value="single cream"/><xsd:enumeration value="soured cream"/><xsd:enumeration value="yoghurt"/></xsd:restriction></xsd:simpleType>
   <xsd:simpleType name="Grocery">
-    <xsd:annotation>
-      <xsd:documentation>Grocery types in the database</xsd:documentation>
-    </xsd:annotation>
-    <xsd:restriction base="xsd:string">
-      <xsd:enumeration value="anchovy fillets" />
-      <xsd:enumeration value="baked beans" />
-      <xsd:enumeration value="black bean sauce" />
-      <xsd:enumeration value="branston pickle" />
-      <xsd:enumeration value="bread" />
-      <xsd:enumeration value="brown rice" />
-      <xsd:enumeration value="bulgur wheat" />
-      <xsd:enumeration value="can butter beans" />
-      <xsd:enumeration value="can baked beans" />
-      <xsd:enumeration value="can borlotti beans" />
-      <xsd:enumeration value="can cannellini beans" />
-      <xsd:enumeration value="can chick peas" />
-      <xsd:enumeration value="can coconut milk" />
-      <xsd:enumeration value="can curry" />
-      <xsd:enumeration value="can evaporated milk" />
-      <xsd:enumeration value="can kidney beans" />
-      <xsd:enumeration value="can mackerel" />
-      <xsd:enumeration value="can mushroom soup" />
-      <xsd:enumeration value="can pineapple" />
-      <xsd:enumeration value="can sardines" />
-      <xsd:enumeration value="can sweetcorn" />
-      <xsd:enumeration value="can tomatoes" />
-      <xsd:enumeration value="can tuna fish" />
-      <xsd:enumeration value="capers" />
-      <xsd:enumeration value="cashew nuts" />
-      <xsd:enumeration value="cider" />
-      <xsd:enumeration value="corn flour" />
-      <xsd:enumeration value="cous cous" />
-      <xsd:enumeration value="creamed coconut" />
-      <xsd:enumeration value="dessicated coconut" />
-      <xsd:enumeration value="dried apricots" />
-      <xsd:enumeration value="fish fingers" />
-      <xsd:enumeration value="flaked almonds" />
-      <xsd:enumeration value="frozen peas" />
-      <xsd:enumeration value="gravy granules" />
-      <xsd:enumeration value="green lentils" />
-      <xsd:enumeration value="hazel nuts" />
-      <xsd:enumeration value="horseraddish sauce" />
-      <xsd:enumeration value="lasagna" />
-      <xsd:enumeration value="mayonaise" />
-      <xsd:enumeration value="naan bread" />
-      <xsd:enumeration value="noodles" />
-      <xsd:enumeration value="olives" />
-      <xsd:enumeration value="oven ready chips" />
-      <xsd:enumeration value="passata" />
-      <xsd:enumeration value="pasta sauce" />
-      <xsd:enumeration value="pasta shapes" />
-      <xsd:enumeration value="ready made pastry" />
-      <xsd:enumeration value="peanut butter" />
-      <xsd:enumeration value="peanuts" />
-      <xsd:enumeration value="pearl barley" />
-      <xsd:enumeration value="pesto" />
-      <xsd:enumeration value="pine nuts" />
-      <xsd:enumeration value="pineapple chunks" />
-      <xsd:enumeration value="pitta bread" />
-      <xsd:enumeration value="pitted olives" />
-      <xsd:enumeration value="pizza" />
-      <xsd:enumeration value="pizza bases" />
-      <xsd:enumeration value="plain flour" />
-      <xsd:enumeration value="raisins" />
-      <xsd:enumeration value="red lentils" />
-      <xsd:enumeration value="red wine" />
-      <xsd:enumeration value="self raising flour" />
-      <xsd:enumeration value="spaghetti" />
-      <xsd:enumeration value="spam" />
-      <xsd:enumeration value="stir in pasta sauce" />
-      <xsd:enumeration value="tagliatelle" />
-      <xsd:enumeration value="tahini" />
-      <xsd:enumeration value="tofu" />
-      <xsd:enumeration value="tomato puree" />
-      <xsd:enumeration value="tortellini" />
-      <xsd:enumeration value="white rice" />
-      <xsd:enumeration value="whole grain mustard" />
-    </xsd:restriction>
-  </xsd:simpleType>
+    <xsd:annotation><xsd:documentation>Grocery types in the database</xsd:documentation></xsd:annotation><xsd:restriction base="xsd:string"><xsd:enumeration value="anchovy fillets"/><xsd:enumeration value="baked beans"/><xsd:enumeration value="black bean sauce"/><xsd:enumeration value="branston pickle"/><xsd:enumeration value="bread"/><xsd:enumeration value="brown rice"/><xsd:enumeration value="bulgur wheat"/><xsd:enumeration value="can butter beans"/><xsd:enumeration value="can baked beans"/><xsd:enumeration value="can borlotti beans"/><xsd:enumeration value="can cannellini beans"/><xsd:enumeration value="can chick peas"/><xsd:enumeration value="can coconut milk"/><xsd:enumeration value="can curry"/><xsd:enumeration value="can evaporated milk"/><xsd:enumeration value="can kidney beans"/><xsd:enumeration value="can mackerel"/><xsd:enumeration value="can mushroom soup"/><xsd:enumeration value="can pineapple"/><xsd:enumeration value="can sardines"/><xsd:enumeration value="can sweetcorn"/><xsd:enumeration value="can tomatoes"/><xsd:enumeration value="can tuna fish"/><xsd:enumeration value="capers"/><xsd:enumeration value="cashew nuts"/><xsd:enumeration value="cider"/><xsd:enumeration value="corn flour"/><xsd:enumeration value="cous cous"/><xsd:enumeration value="creamed coconut"/><xsd:enumeration value="dessicated coconut"/><xsd:enumeration value="dried apricots"/><xsd:enumeration value="fish fingers"/><xsd:enumeration value="flaked almonds"/><xsd:enumeration value="frozen peas"/><xsd:enumeration value="gravy granules"/><xsd:enumeration value="green lentils"/><xsd:enumeration value="hazel nuts"/><xsd:enumeration value="horseraddish sauce"/><xsd:enumeration value="lasagna"/><xsd:enumeration value="mayonaise"/><xsd:enumeration value="naan bread"/><xsd:enumeration value="noodles"/><xsd:enumeration value="olives"/><xsd:enumeration value="oven ready chips"/><xsd:enumeration value="passata"/><xsd:enumeration value="pasta sauce"/><xsd:enumeration value="pasta shapes"/><xsd:enumeration value="ready made pastry"/><xsd:enumeration value="peanut butter"/><xsd:enumeration value="peanuts"/><xsd:enumeration value="pearl barley"/><xsd:enumeration value="pesto"/><xsd:enumeration value="pine nuts"/><xsd:enumeration value="pineapple chunks"/><xsd:enumeration value="pitta bread"/><xsd:enumeration value="pitted olives"/><xsd:enumeration value="pizza"/><xsd:enumeration value="pizza bases"/><xsd:enumeration value="plain flour"/><xsd:enumeration value="raisins"/><xsd:enumeration value="red lentils"/><xsd:enumeration value="red wine"/><xsd:enumeration value="self raising flour"/><xsd:enumeration value="spaghetti"/><xsd:enumeration value="spam"/><xsd:enumeration value="stir in pasta sauce"/><xsd:enumeration value="tagliatelle"/><xsd:enumeration value="tahini"/><xsd:enumeration value="tofu"/><xsd:enumeration value="tomato puree"/><xsd:enumeration value="tortellini"/><xsd:enumeration value="white rice"/><xsd:enumeration value="whole grain mustard"/></xsd:restriction></xsd:simpleType>
   <xsd:simpleType name="Meat">
-    <xsd:annotation>
-      <xsd:documentation>Meat types in the database</xsd:documentation>
-    </xsd:annotation>
-    <xsd:restriction base="xsd:string">
-      <xsd:enumeration value="bacon" />
-      <xsd:enumeration value="burgers" />
-      <xsd:enumeration value="chicken" />
-      <xsd:enumeration value="chorizo sausage" />
-      <xsd:enumeration value="ham" />
-      <xsd:enumeration value="lamb" />
-      <xsd:enumeration value="meat" />
-      <xsd:enumeration value="minced meat" />
-      <xsd:enumeration value="sausages" />
-      <xsd:enumeration value="smoked mackerel" />
-    </xsd:restriction>
-  </xsd:simpleType>
+    <xsd:annotation><xsd:documentation>Meat types in the database</xsd:documentation></xsd:annotation><xsd:restriction base="xsd:string"><xsd:enumeration value="bacon"/><xsd:enumeration value="burgers"/><xsd:enumeration value="chicken"/><xsd:enumeration value="chorizo sausage"/><xsd:enumeration value="ham"/><xsd:enumeration value="lamb"/><xsd:enumeration value="meat"/><xsd:enumeration value="minced meat"/><xsd:enumeration value="sausages"/><xsd:enumeration value="smoked mackerel"/></xsd:restriction></xsd:simpleType>
   <xsd:simpleType name="Vegetable">
-    <xsd:annotation>
-      <xsd:documentation>Vegetable types in the database</xsd:documentation>
-    </xsd:annotation>
-    <xsd:restriction base="xsd:string">
-      <xsd:enumeration value="apples" />
-      <xsd:enumeration value="aubergine" />
-      <xsd:enumeration value="baking potatoes" />
-      <xsd:enumeration value="boiling potatoes" />
-      <xsd:enumeration value="broccoli" />
-      <xsd:enumeration value="cabbage" />
-      <xsd:enumeration value="carrots" />
-      <xsd:enumeration value="cauliflower" />
-      <xsd:enumeration value="celery" />
-      <xsd:enumeration value="chillis" />
-      <xsd:enumeration value="chinese cabbage" />
-      <xsd:enumeration value="courgette" />
-      <xsd:enumeration value="fennel" />
-      <xsd:enumeration value="fresh coriander" />
-      <xsd:enumeration value="garlic" />
-      <xsd:enumeration value="ginger" />
-      <xsd:enumeration value="green bananas" />
-      <xsd:enumeration value="green chilli" />
-      <xsd:enumeration value="green pepper" />
-      <xsd:enumeration value="kale" />
-      <xsd:enumeration value="leeks" />
-      <xsd:enumeration value="lemon" />
-      <xsd:enumeration value="lettuce" />
-      <xsd:enumeration value="lime" />
-      <xsd:enumeration value="mushrooms" />
-      <xsd:enumeration value="new potatoes" />
-      <xsd:enumeration value="onions" />
-      <xsd:enumeration value="parsnips" />
-      <xsd:enumeration value="potatoes" />
-      <xsd:enumeration value="red chilli" />
-      <xsd:enumeration value="red pepper" />
-      <xsd:enumeration value="runner beans" />
-      <xsd:enumeration value="spinach" />
-      <xsd:enumeration value="spring greens" />
-      <xsd:enumeration value="spring onions" />
-      <xsd:enumeration value="swedes" />
-      <xsd:enumeration value="sweet potatoes" />
-      <xsd:enumeration value="tomatoes" />
-    </xsd:restriction>
-  </xsd:simpleType>
+    <xsd:annotation><xsd:documentation>Vegetable types in the database</xsd:documentation></xsd:annotation><xsd:restriction base="xsd:string"><xsd:enumeration value="apples"/><xsd:enumeration value="aubergine"/><xsd:enumeration value="baking potatoes"/><xsd:enumeration value="boiling potatoes"/><xsd:enumeration value="broccoli"/><xsd:enumeration value="cabbage"/><xsd:enumeration value="carrots"/><xsd:enumeration value="cauliflower"/><xsd:enumeration value="celery"/><xsd:enumeration value="chillis"/><xsd:enumeration value="chinese cabbage"/><xsd:enumeration value="courgette"/><xsd:enumeration value="fennel"/><xsd:enumeration value="fresh coriander"/><xsd:enumeration value="garlic"/><xsd:enumeration value="ginger"/><xsd:enumeration value="green bananas"/><xsd:enumeration value="green chilli"/><xsd:enumeration value="green pepper"/><xsd:enumeration value="kale"/><xsd:enumeration value="leeks"/><xsd:enumeration value="lemon"/><xsd:enumeration value="lettuce"/><xsd:enumeration value="lime"/><xsd:enumeration value="mushrooms"/><xsd:enumeration value="new potatoes"/><xsd:enumeration value="onions"/><xsd:enumeration value="parsnips"/><xsd:enumeration value="potatoes"/><xsd:enumeration value="red chilli"/><xsd:enumeration value="red pepper"/><xsd:enumeration value="runner beans"/><xsd:enumeration value="spinach"/><xsd:enumeration value="spring greens"/><xsd:enumeration value="spring onions"/><xsd:enumeration value="swedes"/><xsd:enumeration value="sweet potatoes"/><xsd:enumeration value="tomatoes"/></xsd:restriction></xsd:simpleType>
   <xsd:simpleType name="Water">
-    <xsd:annotation>
-      <xsd:documentation>Water types in the database</xsd:documentation>
-    </xsd:annotation>
-    <xsd:restriction base="xsd:string">
-      <xsd:enumeration value="boiling water" />
-      <xsd:enumeration value="cold water" />
-    </xsd:restriction>
-  </xsd:simpleType>
+    <xsd:annotation><xsd:documentation>Water types in the database</xsd:documentation></xsd:annotation><xsd:restriction base="xsd:string"><xsd:enumeration value="boiling water"/><xsd:enumeration value="cold water"/></xsd:restriction></xsd:simpleType>
 </xsd:schema>
