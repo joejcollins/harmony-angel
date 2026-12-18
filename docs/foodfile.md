@@ -1,0 +1,27 @@
+# Food File
+
+The Food File is a collection of menus and recipes maintained as XML. Its
+structured format keeps ingredient names, quantities, units, and preparation
+steps consistent, while allowing the project to generate a readable report and
+shopping-list content.
+
+## How it is organized
+
+The main recipe collection is `data/raw/FoodFile.xml`. A `<Menu>` groups
+recipes, and each `<Recipe>` can specify a title, number of meals, and one or
+more `<Index>` categories. Recipe instructions are split into `<Stage>`
+elements. Ingredient elements such as `<Vegetable>`, `<Meat>`, `<Dairy>`,
+`<Staple>`, and `<Check>` identify what is needed; quantities, units, and
+preparation details can be recorded as attributes.
+
+Ingredient data in `data/raw/Ingredients.csv` supplies the ingredient list
+used to build the CookML XML schema and to calculate nutrition information
+where available. XSLT transformations turn the recipe XML into LaTeX report
+content and the generated schema.
+
+## Building the report
+
+Run `make wrap` to generate the schema and report content, then build the
+printable PDFs. The full report is written to `reports/FoodFile/FoodFile.pdf`;
+`reports/FoodFile/FoodFile2up.pdf` lays out the report two pages per sheet for
+printing.

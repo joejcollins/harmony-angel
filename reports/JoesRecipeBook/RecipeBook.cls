@@ -1,17 +1,17 @@
-%% 
+%%
 % Class Identification
 %%
 \NeedsTeXFormat{LaTeX2e}[1995/06/01]
 \ProvidesClass{recipes}
               [2022/01/01 v1.0 Recipes]
 
-%% 
+%%
 % No options.  This class is based on the book.cls
 % and the options are loaded at this point.
 %%
 \LoadClass[10pt,a5paper,twoside]{book}
 
-%% 
+%%
 % Packages
 %%
 \RequirePackage[margin=2cm]{geometry} % Easier control over the margins
@@ -21,14 +21,14 @@
 \RequirePackage{makeidx} % Needed to create an index
 \RequirePackage{multicol} % For ingredients list
 
-%% 
+%%
 % Set the font and adjust a few sizes
 %%
 \renewcommand{\familydefault}{cmss}
 \newcommand{\smaller}{\small}
-\raggedright 
+\raggedright
 
-%% 
+%%
 % Re-organise the table of contents
 %%
 \renewcommand{\tableofcontents}[1]%
@@ -43,9 +43,9 @@
   \setcounter{tocdepth}{2}%
 }
 
-%% 
-% TeX delays all \write commands until \shipout time.  The result is that 
-% the final \addtocontents are not getting written to the *.aux file.  To 
+%%
+% TeX delays all \write commands until \shipout time.  The result is that
+% the final \addtocontents are not getting written to the *.aux file.  To
 % get around it this macro writes out immediately.
 % https://tex.stackexchange.com/questions/13914/toc-numbering-problem/13926#13926
 %%
@@ -57,7 +57,7 @@
   \endgroup
 }
 
-%% 
+%%
 % Menu Environment
 %%
 \newenvironment{menu}[1]%
@@ -96,7 +96,7 @@
   \end{list}%
 }%
 
-%% 
+%%
 % List of recipes in the menu
 %%
 \newenvironment{recipelist}%
@@ -109,7 +109,7 @@
   \end{scriptsize}%
 }%
 
-%% 
+%%
 % Shopping list for ingredient type
 %%
 \newenvironment{shoppinglist}[1]%
@@ -137,7 +137,7 @@
   \end{minipage}\hfil%
 }%
 
-%% 
+%%
 % Meal/Recipe Environment
 %%
 \newcounter{recipe} % counting recipes to get in the page breaks
@@ -168,7 +168,7 @@
   \fi
 }
 
-%% 
+%%
 % Ingredients Environment
 %%
 \newenvironment{ingredients}%
@@ -179,7 +179,7 @@
   \end{multicols}
 }
 
-%% 
+%%
 % Instructions Environment
 %%
 \newcommand{\bulletPoint}{\smaller $\bullet$}
@@ -195,7 +195,7 @@
       \setlength{\leftmargin}{0pt}
       \setlength{\rightmargin}{0pt}
     }
-    \raggedright 
+    \raggedright
 }
 {
     \end{list}

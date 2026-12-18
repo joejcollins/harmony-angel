@@ -10,7 +10,7 @@
       </Stage>
 
     </Recipe>
-      
+
     <Recipe Title="Pizza Salad">
       <Stage></Stage>
     </Recipe>
@@ -78,5 +78,5 @@
       </Stage>
     </Recipe>
   </Menu>
-  
+
 </Book>
