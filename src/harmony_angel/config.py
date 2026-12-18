@@ -35,7 +35,7 @@ XSLT_FILES = (
     "003ListsAndStructure.xslt",
     "004FilterVegetableLists.xslt",
     "005ConcatenateShoppingLists.xslt",
-    "006LaTeX.xslt",
+    "FoodFile2LaTeX.xslt",
 )
 INGREDIENT_TYPES = ("Check", "Dairy", "Grocery", "Meat", "Vegetable", "Water")
 XSD_NAMESPACE = "http://www.w3.org/2001/XMLSchema"

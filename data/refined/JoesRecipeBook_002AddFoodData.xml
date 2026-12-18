@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<Book schemaLocation="https://joejcollins.github.io/CookML.xsd ../wrapped/CookML.xsd">
+  <Menu Title="Starters and Sides">
+    <Recipe Title="Fårikål" Meals="" MealsCounter="0" MealsLabel="0">
+      <Stage/>
+    </Recipe>
+    <Recipe Title="Pizza Salad" Meals="" MealsCounter="0" MealsLabel="0">
+      <Stage/>
+    </Recipe>
+  </Menu>
+  <Menu Title="Main Meals">
+    <Recipe Title="Sausage and potatoes German style" Meals="2" MealsCounter="2" MealsLabel="1-2">
+      <Stage>
+        In a sauce pan boil
+        <Vegetable Quantity="1500" Unit="g" Name="potatoes" Process="chopped" Calories="1155" Fat="1.5"/>
+        until nearly done.
+      </Stage>
+      <Stage>
+        Put in
+        <Vegetable Quantity="500" Unit="g" Name="apples" Calories="260" Fat="1.5"/>
+        and simmer until apples soft.
+      </Stage>
+      <Stage>
+        Drain and mash with
+        <Dairy Quantity="25" Unit="g" Name="butter" Calories="179.25" Fat="1.5"/>.
+      </Stage>
+      <Stage>
+        Grill
+        <Meat Quantity="500" Unit="g" Name="sausages" Calories="1505" Fat="1.5"/>
+        and serve with the potatoes.
+      </Stage>
+    </Recipe>
+  </Menu>
+  <Menu Title="Biscuits and Cakes">
+    <Recipe Title="Welsh Cakes" Meals="" MealsCounter="0" MealsLabel="0">
+      <Stage/>
+    </Recipe>
+    <Recipe Title="Joe's Biscuits" Meals="" MealsCounter="0" MealsLabel="0">
+      <Stage>
+        In a
+        mixing bowl
+        mix together
+        <Grocery Name="plain flour" Quantity="110" Unit="g" Calories="400.40000000000003" Fat="1.5"/>,
+        <Grocery Name="plain flour" Quantity="110" Unit="g" Calories="400.40000000000003" Fat="1.5"/>,
+        <Grocery Name="oats" Quantity="110" Unit="g" Calories="0" Fat="1.5"/>
+        and
+        <Grocery Name="sugar" Quantity="30" Unit="g" Calories="116.1" Fat="1.5"/>.
+      </Stage>
+      <Stage>
+        Rub in
+        <Dairy Name="butter" Quantity="30" Unit="g" Calories="215.1" Fat="1.5"/>.
+      </Stage>
+      <Stage/>
+    </Recipe>
+  </Menu>
+  <Menu Title="Pålegg">
+    <Recipe Title="Humous" Meals="" MealsCounter="0" MealsLabel="0">
+      <Stage/>
+    </Recipe>
+    <Recipe Title="Brown Cheese" Meals="" MealsCounter="0" MealsLabel="0">
+      <Stage/>
+    </Recipe>
+  </Menu>
+</Book>

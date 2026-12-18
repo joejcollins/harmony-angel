@@ -5,45 +5,35 @@
                 exclude-result-prefixes="msxsl cml">
   <xsl:strip-space elements="*"/>
   <xsl:output method="xml" indent="yes"/>
-  <!-- 
-  Copy everything that has no other pattern defined and apply the caloric
-  staples template.
-  -->
-  <xsl:template match="*">
-    <xsl:copy>
-      <xsl:copy-of select="@*"/>
-    </xsl:copy>
-  </xsl:template>
-  <!-- 
-  Check that all the recipes have a number of meals.  If they don't print
-  a message to the console and drop them from further processing becuause
-  they would just cause an exception.
-  -->
-  <xsl:template match="cml:Recipe[not(@Meals)]">
-    <xsl:message>Meal '<xsl:value-of select="@Title"/>' has no 'Meals' value and has been dropped.</xsl:message>
-  </xsl:template>
-  <!--
-  Add the meal Title to the index node, so the meals can be categorised in
-  the index.
-  -->
+  <!-- Use an explicit index subentry or the recipe title as its subentry. -->
   <xsl:template name="Index" match="cml:Index">
     <Index>
-      <xsl:value-of select="."/>
-      <Sub>
-        <xsl:value-of select="../@Title"/>
-      </Sub>
+      <xsl:choose>
+        <xsl:when test="cml:Sub">
+          <xsl:value-of select="normalize-space(text()[1])"/>
+          <Sub>
+            <xsl:value-of select="cml:Sub"/>
+          </Sub>
+        </xsl:when>
+        <xsl:otherwise>
+          <xsl:value-of select="."/>
+          <Sub>
+            <xsl:value-of select="../@Title"/>
+          </Sub>
+        </xsl:otherwise>
+      </xsl:choose>
     </Index>
   </xsl:template>
   <!--
-	Expanding the staples is the first step because they use the utensils 
+	Expanding the staples is the first step because they use the utensils
   (which will be replaced with localised text) and because the staple
-  tag will add other ingredients to the shopping lists.    
+  tag will add other ingredients to the shopping lists.
 	-->
   <!-- Couscous -->
   <xsl:template match="cml:Staple[@Name='couscous']">
     <xsl:variable name="Meals" select="../../@Meals" />
     In a
-    <Utensil Name="pan" /> 
+    <Utensil Name="pan" />
     place
     <Grocery Unit="g" Name="cous cous">
       <xsl:attribute name="Quantity" >

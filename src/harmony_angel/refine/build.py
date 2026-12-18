@@ -8,91 +8,42 @@ from lxml import etree
 
 from harmony_angel.config import (
     ASSETS_DIR,
-    INGREDIENT_TYPES,
+    INTERIM_DATA_DIR,
     PROCESSED_DATA_DIR,
     RAW_DATA_DIR,
-    XSD_NAMESPACE,
     XSLT_FILES,
 )
+from harmony_angel.refine.schema import update_schema
 
 
-def _load_ingredients():
+def _load_ingredients() -> list[dict[str, str]]:
     with (RAW_DATA_DIR / "Ingredients.csv").open(
         newline="", encoding="utf-8-sig"
     ) as source:
         return list(csv.DictReader(source))
 
 
-def _parse_asset(filename, parser):
+def _parse_asset(
+    filename: str, parser: etree.XMLParser
+) -> etree._ElementTree:
     with as_file(ASSETS_DIR.joinpath(filename)) as asset_path:
         return etree.parse(str(asset_path), parser)
 
 
-def _update_schema(ingredients):
-    parser = etree.XMLParser(remove_blank_text=False, resolve_entities=False)
-    schema = _parse_asset("CookMLNoIngredients.xsd", parser)
-    namespaces = {"xsd": XSD_NAMESPACE}
-
-    for ingredient_type in INGREDIENT_TYPES:
-        matches = schema.xpath(
-            "//xsd:simpleType[@name=$name]",
-            namespaces=namespaces,
-            name=ingredient_type,
-        )
-        if not matches:
-            raise ValueError(
-                f"Schema is missing simpleType {ingredient_type!r}"
-            )
-
-        simple_type = matches[0]
-        simple_type.attrib.clear()
-        simple_type.set("name", ingredient_type)
-        for child in list(simple_type):
-            simple_type.remove(child)
-
-        annotation = etree.SubElement(
-            simple_type, f"{{{XSD_NAMESPACE}}}annotation"
-        )
-        documentation = etree.SubElement(
-            annotation, f"{{{XSD_NAMESPACE}}}documentation"
-        )
-        documentation.text = f"{ingredient_type} types in the database"
-
-        restriction = etree.SubElement(
-            simple_type, f"{{{XSD_NAMESPACE}}}restriction"
-        )
-        restriction.set("base", "xsd:string")
-        for ingredient in ingredients:
-            if ingredient["IngredientType"] == ingredient_type:
-                enumeration = etree.SubElement(
-                    restriction, f"{{{XSD_NAMESPACE}}}enumeration"
-                )
-                enumeration.set("value", ingredient["IngredientName"])
-
-    output = PROCESSED_DATA_DIR / "CookML.xsd"
-    output.parent.mkdir(parents=True, exist_ok=True)
-    schema.write(
-        str(output),
-        encoding="UTF-8",
-        xml_declaration=True,
-        pretty_print=True,
-    )
-
-
-def _xpath_value(value):
+def _xpath_value(value: object) -> str:
     if isinstance(value, list):
         return str(value[0]) if value else ""
     return str(value)
 
 
-def _xpath_number(value):
+def _xpath_number(value: object) -> float:
     try:
         return float(_xpath_value(value))
     except ValueError:
         return math.nan
 
 
-def _format_number(value):
+def _format_number(value: float) -> str:
     if math.isnan(value):
         return "NaN"
     if math.isinf(value):
@@ -102,10 +53,12 @@ def _format_number(value):
 
 
 class _IngredientFunctions:
-    def __init__(self, ingredients):
-        self.ingredients = ingredients
+    def __init__(self, ingredients: list[dict[str, str]]) -> None:
+        self.ingredients: list[dict[str, str]] = ingredients
 
-    def _portion_calories(self, _context, quantity, unit, name):
+    def _portion_calories(
+        self, _context: object, quantity: object, unit: object, name: object
+    ) -> str:
         quantity = _xpath_number(quantity)
         unit = _xpath_value(unit)
         name = _xpath_value(name)
@@ -145,29 +98,40 @@ class _IngredientFunctions:
         return _format_number(calories)
 
     @staticmethod
-    def _portion_fat(_context, _quantity, _unit, _name):
+    def _portion_fat(
+        _context: object, _quantity: object, _unit: object, _name: object
+    ) -> str:
         return "1.5"
 
 
 class _MealCounter:
-    def __init__(self):
+    def __init__(self) -> None:
         self.counter = 0
 
-    def _reset(self, _context, value):
+    def _reset(self, _context: object, value: object) -> str:
         self.counter = int(_xpath_number(value))
         return ""
 
-    def _increment(self, _context, value):
-        self.counter += int(_xpath_number(value))
+    def _increment(self, _context: object, value: object) -> int:
+        meals = _xpath_number(value)
+        if not math.isnan(meals):
+            self.counter += int(meals)
         return self.counter
 
 
-def _apply_stylesheets(ingredients):
+def _apply_stylesheets(
+    tree: etree._ElementTree,
+    ingredients: list[dict[str, str]],
+    intermediate_prefix: str,
+    final_stylesheet: str,
+    output_filename: str,
+) -> None:
     parser = etree.XMLParser(remove_blank_text=False, resolve_entities=False)
-    tree = etree.parse(str(RAW_DATA_DIR / "FoodFile.xml"), parser)
     ingredient_functions = _IngredientFunctions(ingredients)
+    stylesheet_names = (*XSLT_FILES[:-1], final_stylesheet)
+    INTERIM_DATA_DIR.mkdir(parents=True, exist_ok=True)
 
-    for stylesheet_name in XSLT_FILES:
+    for step, stylesheet_name in enumerate(stylesheet_names):
         counter = _MealCounter()
         etree.FunctionNamespace("urn:Ingredient")["PortionCalories"] = (
             ingredient_functions._portion_calories
@@ -182,38 +146,54 @@ def _apply_stylesheets(ingredients):
         transform = etree.XSLT(stylesheet)
         result = transform(tree)
         print(f"Transformed using {stylesheet_name}")
-        if stylesheet_name != XSLT_FILES[-1]:
+        is_final_step = step == len(stylesheet_names) - 1
+        intermediate_suffix = ".tex" if is_final_step else ".xml"
+        intermediate_output = (
+            INTERIM_DATA_DIR
+            / f"{intermediate_prefix}_"
+            f"{stylesheet_name.removesuffix('.xslt')}"
+            f"{intermediate_suffix}"
+        )
+        intermediate_output.write_bytes(str(result).encode("utf-8"))
+        if not is_final_step:
             tree = etree.ElementTree(result.getroot())
         else:
-            output = PROCESSED_DATA_DIR / "FoodFileContent.tex"
+            output = PROCESSED_DATA_DIR / output_filename
             output.parent.mkdir(parents=True, exist_ok=True)
             with output.open("wb") as destination:
                 destination.write(str(result).encode("utf-8"))
 
 
-def _render_recipe_book(tree):
+def _build_food_file(ingredients: list[dict[str, str]]) -> None:
     parser = etree.XMLParser(remove_blank_text=False, resolve_entities=False)
-    stylesheet = _parse_asset("007RecipeBookLaTeX.xslt", parser)
-    transform = etree.XSLT(stylesheet)
-    return str(transform(tree))
+    tree = etree.parse(str(RAW_DATA_DIR / "FoodFile.xml"), parser)
+    _apply_stylesheets(
+        tree,
+        ingredients,
+        "FoodFile",
+        XSLT_FILES[-1],
+        "FoodFileContent.tex",
+    )
 
 
-def _build_recipe_book():
+def _build_recipe_book(ingredients: list[dict[str, str]]) -> None:
     parser = etree.XMLParser(remove_blank_text=False, resolve_entities=False)
     tree = etree.parse(str(RAW_DATA_DIR / "JoesRecipeBook.xml"), parser)
-    content = _render_recipe_book(tree)
-    output = PROCESSED_DATA_DIR / "JoesRecipeBookContent.tex"
-    output.parent.mkdir(parents=True, exist_ok=True)
-    with output.open("w", encoding="utf-8") as destination:
-        destination.write(content)
+    _apply_stylesheets(
+        tree,
+        ingredients,
+        "JoesRecipeBook",
+        "RecipeBook2LaTeX.xslt",
+        "JoesRecipeBookContent.tex",
+    )
 
 
-def main():
+def main() -> None:
     """Build both wrapped output files."""
     ingredients = _load_ingredients()
-    _update_schema(ingredients)
-    _apply_stylesheets(ingredients)
-    _build_recipe_book()
+    update_schema(ingredients)
+    _build_food_file(ingredients)
+    _build_recipe_book(ingredients)
 
 
 if __name__ == "__main__":

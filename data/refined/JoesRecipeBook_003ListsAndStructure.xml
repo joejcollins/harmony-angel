@@ -1,0 +1,146 @@
+<?xml version="1.0"?>
+<Book xmlns:increment="urn:Increment">
+  <Menu Title="Starters and Sides">
+    <RecipeList>
+      <Title MealsLabel="0">Fårikål</Title>
+      <Title MealsLabel="0">Pizza Salad</Title>
+    </RecipeList>
+    <ShoppingLists>
+      <Shopping Title="Vegetables"/>
+      <Shopping Title="Groceries"/>
+      <Shopping Title="Meat"/>
+      <Shopping Title="Dairy"/>
+      <Shopping Title="Check"/>
+      <Shopping Title="Extra Vegetables"/>
+    </ShoppingLists>
+    <Recipe Title="Fårikål" Meals="">
+      <Ingredients/>
+      <Stage/>
+    </Recipe>
+    <Recipe Title="Pizza Salad" Meals="">
+      <Ingredients/>
+      <Stage/>
+    </Recipe>
+  </Menu>
+  <Menu Title="Main Meals">
+    <RecipeList>
+      <Title MealsLabel="1-2">Sausage and potatoes German style</Title>
+    </RecipeList>
+    <ShoppingLists>
+      <Shopping Title="Vegetables">
+        <Item Name="apples" Quantity="500" Unit="g" Meal="Sausage and potatoes German style" MealsCounter="2" MealsLabel="1-2"/>
+        <Item Name="potatoes" Quantity="1500" Unit="g" Meal="Sausage and potatoes German style" MealsCounter="2" MealsLabel="1-2"/>
+      </Shopping>
+      <Shopping Title="Groceries"/>
+      <Shopping Title="Meat">
+        <Item Name="sausages" Quantity="500" Unit="g" Meal="Sausage and potatoes German style" MealsCounter="2" MealsLabel="1-2"/>
+      </Shopping>
+      <Shopping Title="Dairy">
+        <Item Name="butter" Quantity="25" Unit="g" Meal="Sausage and potatoes German style" MealsCounter="2" MealsLabel="1-2"/>
+      </Shopping>
+      <Shopping Title="Check"/>
+      <Shopping Title="Extra Vegetables">
+        <Item Name="apples" Quantity="500" Unit="g" Meal="Sausage and potatoes German style" MealsCounter="2" MealsLabel="1-2"/>
+        <Item Name="potatoes" Quantity="1500" Unit="g" Meal="Sausage and potatoes German style" MealsCounter="2" MealsLabel="1-2"/>
+      </Shopping>
+    </ShoppingLists>
+    <Recipe Title="Sausage and potatoes German style" Meals="2">
+      <Ingredients>
+        <Item Quantity="1500" Unit="g" Name="potatoes" Calories="1155" Process="chopped"/>
+        <Item Quantity="500" Unit="g" Name="apples" Calories="260"/>
+        <Item Quantity="25" Unit="g" Name="butter" Calories="179.25"/>
+        <Item Quantity="500" Unit="g" Name="sausages" Calories="1505"/>
+      </Ingredients>
+      <Stage>
+        In a sauce pan boil
+        <Vegetable Quantity="1500" Unit="g" Name="potatoes" Process="chopped" Calories="1155" Fat="1.5"/>
+        until nearly done.
+      </Stage>
+      <Stage>
+        Put in
+        <Vegetable Quantity="500" Unit="g" Name="apples" Calories="260" Fat="1.5"/>
+        and simmer until apples soft.
+      </Stage>
+      <Stage>
+        Drain and mash with
+        <Dairy Quantity="25" Unit="g" Name="butter" Calories="179.25" Fat="1.5"/>.
+      </Stage>
+      <Stage>
+        Grill
+        <Meat Quantity="500" Unit="g" Name="sausages" Calories="1505" Fat="1.5"/>
+        and serve with the potatoes.
+      </Stage>
+    </Recipe>
+  </Menu>
+  <Menu Title="Biscuits and Cakes">
+    <RecipeList>
+      <Title MealsLabel="0">Welsh Cakes</Title>
+      <Title MealsLabel="0">Joe's Biscuits</Title>
+    </RecipeList>
+    <ShoppingLists>
+      <Shopping Title="Vegetables"/>
+      <Shopping Title="Groceries">
+        <Item Name="oats" Quantity="110" Unit="g" Meal="Joe's Biscuits" MealsCounter="0" MealsLabel="0"/>
+        <Item Name="plain flour" Quantity="110" Unit="g" Meal="Joe's Biscuits" MealsCounter="0" MealsLabel="0"/>
+        <Item Name="plain flour" Quantity="110" Unit="g" Meal="Joe's Biscuits" MealsCounter="0" MealsLabel="0"/>
+        <Item Name="sugar" Quantity="30" Unit="g" Meal="Joe's Biscuits" MealsCounter="0" MealsLabel="0"/>
+      </Shopping>
+      <Shopping Title="Meat"/>
+      <Shopping Title="Dairy">
+        <Item Name="butter" Quantity="30" Unit="g" Meal="Joe's Biscuits" MealsCounter="0" MealsLabel="0"/>
+      </Shopping>
+      <Shopping Title="Check"/>
+      <Shopping Title="Extra Vegetables"/>
+    </ShoppingLists>
+    <Recipe Title="Welsh Cakes" Meals="">
+      <Ingredients/>
+      <Stage/>
+    </Recipe>
+    <Recipe Title="Joe's Biscuits" Meals="">
+      <Ingredients>
+        <Item Quantity="110" Unit="g" Name="plain flour" Calories="400.40000000000003"/>
+        <Item Quantity="110" Unit="g" Name="plain flour" Calories="400.40000000000003"/>
+        <Item Quantity="110" Unit="g" Name="oats" Calories="0"/>
+        <Item Quantity="30" Unit="g" Name="sugar" Calories="116.1"/>
+        <Item Quantity="30" Unit="g" Name="butter" Calories="215.1"/>
+      </Ingredients>
+      <Stage>
+        In a
+        mixing bowl
+        mix together
+        <Grocery Name="plain flour" Quantity="110" Unit="g" Calories="400.40000000000003" Fat="1.5"/>,
+        <Grocery Name="plain flour" Quantity="110" Unit="g" Calories="400.40000000000003" Fat="1.5"/>,
+        <Grocery Name="oats" Quantity="110" Unit="g" Calories="0" Fat="1.5"/>
+        and
+        <Grocery Name="sugar" Quantity="30" Unit="g" Calories="116.1" Fat="1.5"/>.
+      </Stage>
+      <Stage>
+        Rub in
+        <Dairy Name="butter" Quantity="30" Unit="g" Calories="215.1" Fat="1.5"/>.
+      </Stage>
+      <Stage/>
+    </Recipe>
+  </Menu>
+  <Menu Title="Pålegg">
+    <RecipeList>
+      <Title MealsLabel="0">Humous</Title>
+      <Title MealsLabel="0">Brown Cheese</Title>
+    </RecipeList>
+    <ShoppingLists>
+      <Shopping Title="Vegetables"/>
+      <Shopping Title="Groceries"/>
+      <Shopping Title="Meat"/>
+      <Shopping Title="Dairy"/>
+      <Shopping Title="Check"/>
+      <Shopping Title="Extra Vegetables"/>
+    </ShoppingLists>
+    <Recipe Title="Humous" Meals="">
+      <Ingredients/>
+      <Stage/>
+    </Recipe>
+    <Recipe Title="Brown Cheese" Meals="">
+      <Ingredients/>
+      <Stage/>
+    </Recipe>
+  </Menu>
+</Book>

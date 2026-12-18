@@ -6,7 +6,7 @@
   <xsl:output omit-xml-declaration="yes" method="text" media-type="text/plain" indent="no"  />
   <!--
   Global parameter
-  -->	
+  -->
 	<xsl:param name="MealCount" select="0" />
 
 	<!--
@@ -20,7 +20,7 @@
 	</xsl:template>
 
 	<!--
-  Format for the menu        
+  Format for the menu
 	-->
 	<xsl:template match="Menu">
 		\begin{menu}{<xsl:value-of select="@Title" />}
@@ -48,7 +48,7 @@
     </xsl:for-each>
     \end{recipelist}\par%
   </xsl:template>
-  
+
   <!--
 	Format shopping list.
   Be aware that LaTeX is sensitive to white space, specifically there must be no
@@ -76,10 +76,10 @@
     \vfil\clearpage
   </xsl:template>
 
-  <!-- 
-  The template 'join' accepts valueList and separator.  This can be done 
-  easily with XPATH 2.0 fn:string-join(sequence, delimiter). However .NET 
-  only supports XSLT 1.0, XPATH 1.0. 
+  <!--
+  The template 'join' accepts valueList and separator.  This can be done
+  easily with XPATH 2.0 fn:string-join(sequence, delimiter). However .NET
+  only supports XSLT 1.0, XPATH 1.0.
   -->
   <xsl:template name="join" >
     <xsl:param name="valueList" select="''"/>
@@ -95,7 +95,7 @@
       </xsl:choose>
     </xsl:for-each>
   </xsl:template>
- 
+
   <!--
 	Format for the recipe using the recipe environment, if it is an odd
 	number in the menu then clear the page before you begin.
@@ -131,7 +131,7 @@
 		<xsl:value-of select="@Name" /><xsl:text> </xsl:text>
 		<xsl:if test="@Process != ''">(<xsl:value-of select="@Process" />)</xsl:if> \\
 	</xsl:template>
-  
+
   <!--
 		Format for the stage and layout the ingredient within the stage
 	-->
