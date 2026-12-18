@@ -43,3 +43,4 @@ pdf: # Generate the pdfs from the latex.
 .PHONY: wrap
 wrap: # Generate the wrapped schema and LaTeX content.
 	.venv/bin/python -m harmony_angel.refine.build
+	$(MAKE) pdf

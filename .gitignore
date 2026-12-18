@@ -165,3 +165,11 @@ crash.*.log
 data/logs/
 
 docs_site/
+
+# LaTeX intermediate files
+*.aux
+*.idx
+*.ilg
+*.ind
+*.out
+*.toc
