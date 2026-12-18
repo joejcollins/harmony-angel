@@ -21,8 +21,9 @@ content and the generated schema.
 
 ## Building the report
 
-Run `make wrap` to generate the schema and report content, then build the
-printable PDFs. The full report is written to `reports/FoodFile/FoodFile.pdf`;
+Run `make books` to refine both source books, generate their LaTeX content, and
+build the printable PDFs. The full report is written to
+`reports/FoodFile/FoodFile.pdf`;
 `reports/FoodFile/FoodFile2up.pdf` lays out the report two pages per sheet for
 printing.
 

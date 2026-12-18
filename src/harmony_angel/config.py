@@ -24,18 +24,18 @@ DATA_DIR = PROJ_ROOT / "data"
 RAW_DATA_DIR = DATA_DIR / "raw"
 INTERIM_DATA_DIR = DATA_DIR / "refined"
 PROCESSED_DATA_DIR = DATA_DIR / "wrapped"
-ASSETS_DIR = files("harmony_angel.refine").joinpath("assets")
+REFINE_ASSETS_DIR = files("harmony_angel.refine").joinpath("assets")
+WRAP_ASSETS_DIR = files("harmony_angel.wrap").joinpath("assets")
 
 REPORTS_DIR = PROJ_ROOT / "reports"
 
 # CookML transformation settings
-XSLT_FILES = (
+REFINE_XSLT_FILES = (
     "001ExpandStaples.xslt",
     "002AddFoodData.xslt",
     "003ListsAndStructure.xslt",
     "004FilterVegetableLists.xslt",
     "005ConcatenateShoppingLists.xslt",
-    "FoodFile2LaTeX.xslt",
 )
 INGREDIENT_TYPES = ("Check", "Dairy", "Grocery", "Meat", "Vegetable", "Water")
 XSD_NAMESPACE = "http://www.w3.org/2001/XMLSchema"

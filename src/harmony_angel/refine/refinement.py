@@ -1,4 +1,4 @@
-"""Generate the wrapped CookML schema and LaTeX content."""
+"""Refine the CookML source books for wrapping."""
 
 import csv
 import math
@@ -7,11 +7,10 @@ from importlib.resources import as_file
 from lxml import etree
 
 from harmony_angel.config import (
-    ASSETS_DIR,
     INTERIM_DATA_DIR,
-    PROCESSED_DATA_DIR,
     RAW_DATA_DIR,
-    XSLT_FILES,
+    REFINE_ASSETS_DIR,
+    REFINE_XSLT_FILES,
 )
 from harmony_angel.refine.schema import update_schema
 
@@ -26,7 +25,7 @@ def _load_ingredients() -> list[dict[str, str]]:
 def _parse_asset(
     filename: str, parser: etree.XMLParser
 ) -> etree._ElementTree:
-    with as_file(ASSETS_DIR.joinpath(filename)) as asset_path:
+    with as_file(REFINE_ASSETS_DIR.joinpath(filename)) as asset_path:
         return etree.parse(str(asset_path), parser)
 
 
@@ -119,19 +118,16 @@ class _MealCounter:
         return self.counter
 
 
-def _apply_stylesheets(
+def _apply_refinement_stylesheets(
     tree: etree._ElementTree,
     ingredients: list[dict[str, str]],
     intermediate_prefix: str,
-    final_stylesheet: str,
-    output_filename: str,
 ) -> None:
     parser = etree.XMLParser(remove_blank_text=False, resolve_entities=False)
     ingredient_functions = _IngredientFunctions(ingredients)
-    stylesheet_names = (*XSLT_FILES[:-1], final_stylesheet)
     INTERIM_DATA_DIR.mkdir(parents=True, exist_ok=True)
 
-    for step, stylesheet_name in enumerate(stylesheet_names):
+    for stylesheet_name in REFINE_XSLT_FILES:
         counter = _MealCounter()
         etree.FunctionNamespace("urn:Ingredient")["PortionCalories"] = (
             ingredient_functions._portion_calories
@@ -146,54 +142,34 @@ def _apply_stylesheets(
         transform = etree.XSLT(stylesheet)
         result = transform(tree)
         print(f"Transformed using {stylesheet_name}")
-        is_final_step = step == len(stylesheet_names) - 1
-        intermediate_suffix = ".tex" if is_final_step else ".xml"
         intermediate_output = (
             INTERIM_DATA_DIR
             / f"{intermediate_prefix}_"
             f"{stylesheet_name.removesuffix('.xslt')}"
-            f"{intermediate_suffix}"
+            ".xml"
         )
         intermediate_output.write_bytes(str(result).encode("utf-8"))
-        if not is_final_step:
-            tree = etree.ElementTree(result.getroot())
-        else:
-            output = PROCESSED_DATA_DIR / output_filename
-            output.parent.mkdir(parents=True, exist_ok=True)
-            with output.open("wb") as destination:
-                destination.write(str(result).encode("utf-8"))
+        tree = etree.ElementTree(result.getroot())
 
 
-def _build_food_file(ingredients: list[dict[str, str]]) -> None:
+def _refine_food_file(ingredients: list[dict[str, str]]) -> None:
     parser = etree.XMLParser(remove_blank_text=False, resolve_entities=False)
     tree = etree.parse(str(RAW_DATA_DIR / "FoodFile.xml"), parser)
-    _apply_stylesheets(
-        tree,
-        ingredients,
-        "FoodFile",
-        XSLT_FILES[-1],
-        "FoodFileContent.tex",
-    )
+    _apply_refinement_stylesheets(tree, ingredients, "FoodFile")
 
 
-def _build_recipe_book(ingredients: list[dict[str, str]]) -> None:
+def _refine_recipe_book(ingredients: list[dict[str, str]]) -> None:
     parser = etree.XMLParser(remove_blank_text=False, resolve_entities=False)
     tree = etree.parse(str(RAW_DATA_DIR / "JoesRecipeBook.xml"), parser)
-    _apply_stylesheets(
-        tree,
-        ingredients,
-        "JoesRecipeBook",
-        "RecipeBook2LaTeX.xslt",
-        "JoesRecipeBookContent.tex",
-    )
+    _apply_refinement_stylesheets(tree, ingredients, "JoesRecipeBook")
 
 
 def main() -> None:
-    """Build both wrapped output files."""
+    """Refine both source books."""
     ingredients = _load_ingredients()
     update_schema(ingredients)
-    _build_food_file(ingredients)
-    _build_recipe_book(ingredients)
+    _refine_food_file(ingredients)
+    _refine_recipe_book(ingredients)
 
 
 if __name__ == "__main__":

@@ -5,9 +5,9 @@ from importlib.resources import as_file
 from lxml import etree
 
 from harmony_angel.config import (
-    ASSETS_DIR,
     INGREDIENT_TYPES,
     PROCESSED_DATA_DIR,
+    REFINE_ASSETS_DIR,
     XSD_NAMESPACE,
 )
 
@@ -15,7 +15,9 @@ from harmony_angel.config import (
 def update_schema(ingredients: list[dict[str, str]]) -> None:
     """Write a CookML schema containing the database ingredient types."""
     parser = etree.XMLParser(remove_blank_text=False, resolve_entities=False)
-    with as_file(ASSETS_DIR.joinpath("CookMLNoIngredients.xsd")) as asset_path:
+    with as_file(
+        REFINE_ASSETS_DIR.joinpath("CookMLNoIngredients.xsd")
+    ) as asset_path:
         schema = etree.parse(str(asset_path), parser)
     namespaces = {"xsd": XSD_NAMESPACE}
 

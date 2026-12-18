@@ -5,13 +5,13 @@ from pathlib import Path
 import pytest
 from lxml import etree
 
-from harmony_angel.refine import build
+from harmony_angel.refine import refinement
 
 
-def test_apply_stylesheets_writes_each_intermediate_result(
+def test_refine_writes_each_intermediate_result(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    """Persist each stylesheet result while preserving the wrapped output."""
+    """Persist each refinement result without producing wrapped output."""
     # ARRANGE
     raw_data_dir = tmp_path / "raw"
     raw_data_dir.mkdir()
@@ -29,9 +29,12 @@ def test_apply_stylesheets_writes_each_intermediate_result(
         </xsl:stylesheet>""",
         "002Last.xslt": b"""<xsl:stylesheet version="1.0"
           xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
-          <xsl:output method="text"/>
+          <xsl:output method="xml" indent="yes"/>
           <xsl:template match="/">
-            <xsl:value-of select="/Root/Stage"/>
+            <Root>
+              <Stage><xsl:value-of select="/Root/Stage"/></Stage>
+              <Status>complete</Status>
+            </Root>
           </xsl:template>
         </xsl:stylesheet>""",
     }
@@ -42,28 +45,25 @@ def test_apply_stylesheets_writes_each_intermediate_result(
         root = etree.fromstring(stylesheets[filename], parser)
         return etree.ElementTree(root)
 
-    monkeypatch.setattr(build, "RAW_DATA_DIR", raw_data_dir)
-    monkeypatch.setattr(build, "INTERIM_DATA_DIR", interim_data_dir)
-    monkeypatch.setattr(build, "PROCESSED_DATA_DIR", processed_data_dir)
+    monkeypatch.setattr(refinement, "RAW_DATA_DIR", raw_data_dir)
+    monkeypatch.setattr(refinement, "INTERIM_DATA_DIR", interim_data_dir)
     monkeypatch.setattr(
-        build, "XSLT_FILES", ("001First.xslt", "unusedFoodFinal.xslt")
+        refinement, "REFINE_XSLT_FILES", tuple(stylesheets)
     )
-    monkeypatch.setattr(build, "_parse_asset", parse_test_stylesheet)
+    monkeypatch.setattr(refinement, "_parse_asset", parse_test_stylesheet)
     source_tree = etree.parse(str(raw_data_dir / "FoodFile.xml"))
 
     # ACT
-    build._apply_stylesheets(
-        source_tree, [], "FoodFile", "002Last.xslt", "FoodFileContent.tex"
-    )
+    refinement._apply_refinement_stylesheets(source_tree, [], "FoodFile")
 
     # ASSERT
     first_step = etree.parse(
         str(interim_data_dir / "FoodFile_001First.xml")
     )
     assert first_step.xpath("string(/Root/Stage)") == "expanded"
-    assert (interim_data_dir / "FoodFile_002Last.tex").read_text(
-        encoding="utf-8"
-    ) == "expanded"
-    assert (processed_data_dir / "FoodFileContent.tex").read_text(
-        encoding="utf-8"
-    ) == "expanded"
+    second_step = etree.parse(
+        str(interim_data_dir / "FoodFile_002Last.xml")
+    )
+    assert second_step.xpath("string(/Root/Stage)") == "expanded"
+    assert second_step.xpath("string(/Root/Status)") == "complete"
+    assert not processed_data_dir.exists()

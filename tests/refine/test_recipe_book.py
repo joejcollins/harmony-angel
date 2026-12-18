@@ -1,18 +1,18 @@
-"""Tests for rendering the Joe's Recipe Book."""
+"""Tests for refining Joe's Recipe Book."""
 
 from pathlib import Path
 
 import pytest
 from lxml import etree
 
-from harmony_angel.config import XSLT_FILES
-from harmony_angel.refine import build
+from harmony_angel.config import REFINE_XSLT_FILES
+from harmony_angel.refine import refinement
 
 
-def test_recipe_book_runs_shared_steps_and_keeps_menu_summaries(
+def test_recipe_book_runs_shared_steps_and_keeps_intermediate_structure(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    """Keep shared intermediate steps and recipe lists in the final book."""
+    """Keep shared intermediate steps and recipe-list XML."""
     # ARRANGE
     raw_data_dir = tmp_path / "raw"
     raw_data_dir.mkdir()
@@ -36,15 +36,14 @@ def test_recipe_book_runs_shared_steps_and_keeps_menu_summaries(
     )
     interim_data_dir = tmp_path / "refined"
     processed_data_dir = tmp_path / "wrapped"
-    monkeypatch.setattr(build, "RAW_DATA_DIR", raw_data_dir)
-    monkeypatch.setattr(build, "INTERIM_DATA_DIR", interim_data_dir)
-    monkeypatch.setattr(build, "PROCESSED_DATA_DIR", processed_data_dir)
+    monkeypatch.setattr(refinement, "RAW_DATA_DIR", raw_data_dir)
+    monkeypatch.setattr(refinement, "INTERIM_DATA_DIR", interim_data_dir)
     expected_recipes = 2
     expected_menus = 2
-    expected_shared_steps = len(XSLT_FILES) - 1
+    expected_shared_steps = len(REFINE_XSLT_FILES)
 
     # ACT
-    build._build_recipe_book(
+    refinement._refine_recipe_book(
         [
             {
                 "IngredientName": "flour",
@@ -56,36 +55,11 @@ def test_recipe_book_runs_shared_steps_and_keeps_menu_summaries(
     )
 
     # ASSERT
-    content = (
-        processed_data_dir / "JoesRecipeBookContent.tex"
-    ).read_text(encoding="utf-8")
-    for stylesheet_name in XSLT_FILES[:-1]:
+    for stylesheet_name in REFINE_XSLT_FILES:
         intermediate_name = (
             f"JoesRecipeBook_{stylesheet_name.removesuffix('.xslt')}.xml"
         )
         assert (interim_data_dir / intermediate_name).is_file()
-    assert (
-        interim_data_dir / "JoesRecipeBook_RecipeBook2LaTeX.tex"
-    ).is_file()
-    assert content.count(r"\begin{recipe}") == expected_recipes
-    assert content.count(r"\begin{menu}") == expected_menus
-    assert content.count(r"\begin{recipelist}") == expected_menus * 2
-    assert r"\begin{menu}{First menu}" in content
-    assert r"\begin{menu}{Second menu}" in content
-    assert r"\clearpage" not in content
-    assert (
-        r"{\scriptsize[0]} Recipe without serving count\\"
-        in content
-    )
-    assert "Shopping Lists" not in content
-    assert r"\begin{shoppinglist}" not in content
-    assert r"\begin{recipe}{0}{Recipe without serving count}" in content
-    assert r"\begin{recipe}{2}{Recipe with serving count}" in content
-    assert r"\index{Recipe without serving count}" in content
-    assert r"\index{Category!Recipe subcategory}" in content
-    assert (
-        r"\index{OtherCategory!Recipe with serving count}" in content
-    )
     assert (
         len(list(interim_data_dir.glob("JoesRecipeBook_*.xml")))
         == expected_shared_steps
@@ -95,3 +69,20 @@ def test_recipe_book_runs_shared_steps_and_keeps_menu_summaries(
     )
     recipe_count = len(first_step.xpath("//*[local-name()='Recipe']"))
     assert recipe_count == expected_recipes
+    last_step = etree.parse(
+        str(
+            interim_data_dir
+            / "JoesRecipeBook_005ConcatenateShoppingLists.xml"
+        )
+    )
+    menu_count = len(last_step.xpath("//*[local-name()='Menu']"))
+    assert menu_count == expected_menus
+    recipe_list_count = len(
+        last_step.xpath("//*[local-name()='RecipeList']")
+    )
+    shopping_lists_count = len(
+        last_step.xpath("//*[local-name()='ShoppingLists']")
+    )
+    assert recipe_list_count == expected_menus
+    assert shopping_lists_count == expected_menus
+    assert not (processed_data_dir / "JoesRecipeBookContent.tex").exists()
