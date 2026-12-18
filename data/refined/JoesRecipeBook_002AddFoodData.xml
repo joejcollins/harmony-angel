@@ -1,11 +1,26 @@
 <?xml version="1.0"?>
 <Book schemaLocation="https://joejcollins.github.io/CookML.xsd ../wrapped/CookML.xsd">
   <Menu Title="Starters and Sides">
-    <Recipe Title="Fårikål" Meals="" MealsCounter="0" MealsLabel="0">
-      <Stage/>
-    </Recipe>
-    <Recipe Title="Pizza Salad" Meals="" MealsCounter="0" MealsLabel="0">
-      <Stage/>
+    <Recipe Title="Swedish Pizza Salad" Meals="" MealsCounter="0" MealsLabel="0">
+      <Stage>
+        Finely slice
+        <Vegetable Quantity="500" Unit="g" Name="cabbage" Process="sliced" Calories="130" Fat="1.5"/>.
+      </Stage>
+      <Stage>
+        In a mixing bowl mix
+        <Check Quantity="5" Unit="tsp" Name="wine vinegar" Calories="4.73" Fat="1.5"/>,
+        <Check Quantity="5" Unit="tsp" Name="oil" Calories="205.53" Fat="1.5"/>,
+        <Check Quantity="2" Unit="tbsp" Name="sugar" Calories="184.6" Fat="1.5"/>,
+        <Check Quantity="0.5" Unit="tsp" Name="pepper" Calories="0" Fat="1.5"/>,
+        <Check Quantity="0.5" Unit="tsp" Name="oregano" Calories="0" Fat="1.5"/>
+        and
+        <Check Quantity="0.5" Unit="tsp" Name="basil" Calories="0" Fat="1.5"/>.
+      </Stage>
+      <Stage>
+        Pour the dressing over the cabbage and toss thoroughly.
+        Cover and
+        refrigerate for one hour before serving.
+      </Stage>
     </Recipe>
   </Menu>
   <Menu Title="Main Meals">

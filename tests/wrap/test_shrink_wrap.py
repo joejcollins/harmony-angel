@@ -19,6 +19,7 @@ def test_shrink_wrap_applies_stylesheets_to_refined_books(
       <Menu Title="First menu">
         <RecipeList>
           <Title MealsLabel="1">Recipe one</Title>
+          <Title MealsLabel="0">Recipe without servings</Title>
         </RecipeList>
         <ShoppingLists>
           <Shopping Title="Groceries">
@@ -35,6 +36,10 @@ def test_shrink_wrap_applies_stylesheets_to_refined_books(
           </Ingredients>
           <Index>Category<Sub>Recipe one</Sub></Index>
           <Stage>Mix ingredients.</Stage>
+        </Recipe>
+        <Recipe Title="Recipe without servings" Meals="">
+          <Ingredients/>
+          <Stage>Serve.</Stage>
         </Recipe>
       </Menu>
     </Book>"""
@@ -61,6 +66,12 @@ def test_shrink_wrap_applies_stylesheets_to_refined_books(
     assert r"\begin{shoppinglist}{Groceries}" in food_file_content
     assert r"\index{Category!Recipe one}" in food_file_content
     assert r"\begin{recipelist}" in recipe_book_content
+    assert r"{\scriptsize[1]} Recipe one\\" in recipe_book_content
+    assert r"\begin{recipe}{1}{Recipe one}" in recipe_book_content
+    assert (
+        r"\begin{recipe}{0}{Recipe without servings}"
+        in recipe_book_content
+    )
     assert r"\index{Category!Recipe one}" in recipe_book_content
     assert r"\begin{shoppinglist}" not in recipe_book_content
     assert (

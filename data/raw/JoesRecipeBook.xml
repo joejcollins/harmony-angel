@@ -4,15 +4,28 @@
       xsi:schemaLocation="https://joejcollins.github.io/CookML.xsd ../wrapped/CookML.xsd">
 
   <Menu Title="Starters and Sides">
-    <Recipe Title="Fårikål">
+
+
+    <Recipe Title="Swedish Pizza Salad">
       <Stage>
-
+        Finely slice
+        <Vegetable Quantity="500" Unit="g" Name="cabbage" Process="sliced"/>.
       </Stage>
-
-    </Recipe>
-
-    <Recipe Title="Pizza Salad">
-      <Stage></Stage>
+      <Stage>
+        In a <Utensil Name="bowl"/> mix
+        <Check Quantity="5" Unit="tsp" Name="wine vinegar"/>,
+        <Check Quantity="5" Unit="tsp" Name="oil"/>,
+        <Check Quantity="2" Unit="tbsp" Name="sugar"/>,
+        <Check Quantity="0.5" Unit="tsp" Name="pepper"/>,
+        <Check Quantity="0.5" Unit="tsp" Name="oregano"/>
+        and
+        <Check Quantity="0.5" Unit="tsp" Name="basil"/>.
+      </Stage>
+      <Stage>
+        Pour the dressing over the cabbage and toss thoroughly.
+        Cover and
+        refrigerate for one hour before serving.
+      </Stage>
     </Recipe>
 
   </Menu>
