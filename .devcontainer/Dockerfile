@@ -30,5 +30,5 @@ RUN apt --quiet update \
     && rm -rf /var/lib/apt/lists/*
 
 # Add some labels so it looks nice in Github packages.
-LABEL org.opencontainers.image.source=https://github.com/earthroverprogram/harmony-angel/
+LABEL org.opencontainers.image.source=https://github.com/joejcollins/harmony-angel/
 LABEL org.opencontainers.image.description="harmony-angel development container."

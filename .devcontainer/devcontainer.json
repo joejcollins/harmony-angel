@@ -1,6 +1,6 @@
 {
 	"name": "Harmony Angel devcontainer",
-	"image": "ghcr.io/earthroverprogram/harmony-angel:latest",
+	"image": "ghcr.io/joejcollins/harmony-angel:latest",
 	"features": {},
 	"hostRequirements": {
 		"cpus": 4,

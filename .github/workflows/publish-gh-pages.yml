@@ -17,7 +17,7 @@ jobs:
   publish-pages:
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/earthroverprogram/harmony-angel:latest
+      image: ghcr.io/joejcollins/harmony-angel:latest
 
     steps:
       - uses: actions/checkout@v7

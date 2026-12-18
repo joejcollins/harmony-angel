@@ -1,7 +1,7 @@
 [project]
 site_name = "Food File"
 site_description = "Food File."
-repo_url = "https://github.com/earthroverprogram/harmony-angel"
+repo_url = "https://github.com/joejcollins/harmony-angel"
 docs_dir = "docs"
 site_dir = "docs_site"
 
