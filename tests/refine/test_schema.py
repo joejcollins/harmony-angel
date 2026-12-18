@@ -9,6 +9,7 @@ from harmony_angel.refine import schema
 
 def test_update_schema_writes_ingredient_enumerations(tmp_path, monkeypatch):
     """Write ingredient names as enumerations under their ingredient type."""
+    # ARRANGE
     monkeypatch.setattr(schema, "PROCESSED_DATA_DIR", tmp_path)
     ingredients = [
         {"IngredientType": "Grocery", "IngredientName": "flour"},
@@ -16,8 +17,10 @@ def test_update_schema_writes_ingredient_enumerations(tmp_path, monkeypatch):
         {"IngredientType": "Grocery", "IngredientName": "rice"},
     ]
 
+    # ACT
     schema.update_schema(ingredients)
 
+    # ASSERT
     output = etree.parse(str(tmp_path / "CookML.xsd"))
     grocery = output.xpath(
         "//xsd:simpleType[@name='Grocery']/xsd:restriction/xsd:enumeration/"
@@ -35,7 +38,11 @@ def test_update_schema_writes_ingredient_enumerations(tmp_path, monkeypatch):
 
 def test_update_schema_fails_if_asset_type_is_missing(monkeypatch):
     """Report a mismatch between configured and source schema types."""
+    # ARRANGE
     monkeypatch.setattr(schema, "INGREDIENT_TYPES", ("Missing",))
 
-    with pytest.raises(ValueError, match="Schema is missing simpleType"):
+    # ACT
+    with pytest.raises(ValueError) as exc_info:
         schema.update_schema([])
+    # ASSERT
+    assert "Schema is missing simpleType" in str(exc_info.value)

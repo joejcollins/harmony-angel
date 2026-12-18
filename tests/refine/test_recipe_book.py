@@ -13,6 +13,7 @@ def test_recipe_book_runs_shared_steps_and_keeps_menu_summaries(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     """Keep shared intermediate steps and recipe lists in the final book."""
+    # ARRANGE
     raw_data_dir = tmp_path / "raw"
     raw_data_dir.mkdir()
     (raw_data_dir / "JoesRecipeBook.xml").write_text(
@@ -38,7 +39,11 @@ def test_recipe_book_runs_shared_steps_and_keeps_menu_summaries(
     monkeypatch.setattr(build, "RAW_DATA_DIR", raw_data_dir)
     monkeypatch.setattr(build, "INTERIM_DATA_DIR", interim_data_dir)
     monkeypatch.setattr(build, "PROCESSED_DATA_DIR", processed_data_dir)
+    expected_recipes = 2
+    expected_menus = 2
+    expected_shared_steps = len(XSLT_FILES) - 1
 
+    # ACT
     build._build_recipe_book(
         [
             {
@@ -49,13 +54,11 @@ def test_recipe_book_runs_shared_steps_and_keeps_menu_summaries(
             }
         ]
     )
+
+    # ASSERT
     content = (
         processed_data_dir / "JoesRecipeBookContent.tex"
     ).read_text(encoding="utf-8")
-
-    expected_recipes = 2
-    expected_menus = 2
-    expected_shared_steps = len(XSLT_FILES) - 1
     for stylesheet_name in XSLT_FILES[:-1]:
         intermediate_name = (
             f"JoesRecipeBook_{stylesheet_name.removesuffix('.xslt')}.xml"

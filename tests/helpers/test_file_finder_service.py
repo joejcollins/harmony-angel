@@ -7,8 +7,8 @@ def test_find_file_upwards_might_not_be_found() -> None:
     """Test that None is returned if a file is not found."""
     # ARRANGE
     file_finder = file_finder_service.FileFinderService()
-    # ACT
     # Potentially this file could be present.
+    # ACT
     file_finder.find_file_upwards("crap.json")
     # ASSERT
     assert file_finder is not None
@@ -42,16 +42,15 @@ def test_find_file_upwards_in_current_directory() -> None:
 
 def test_file_found_in_a_parent_directory() -> None:
     """Test that the file finder service finds the file in a parent."""
-
     # ARRANGE
     def mock_isfile(path):
         """Find the file in a parent when you have gone up two levels."""
         return path == "/home/user/setting.json"
 
-    # ACT
     file_finder = file_finder_service.FileFinderService(
         isfile=mock_isfile, abspath=lambda path: path
     )
+    # ACT
     result = file_finder.find_file_upwards(
         filename="setting.json", start_directory="/home/user/documents/projects"
     )

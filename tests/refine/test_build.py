@@ -12,6 +12,7 @@ def test_apply_stylesheets_writes_each_intermediate_result(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     """Persist each stylesheet result while preserving the wrapped output."""
+    # ARRANGE
     raw_data_dir = tmp_path / "raw"
     raw_data_dir.mkdir()
     (raw_data_dir / "FoodFile.xml").write_text("<Root/>", encoding="utf-8")
@@ -48,12 +49,14 @@ def test_apply_stylesheets_writes_each_intermediate_result(
         build, "XSLT_FILES", ("001First.xslt", "unusedFoodFinal.xslt")
     )
     monkeypatch.setattr(build, "_parse_asset", parse_test_stylesheet)
-
     source_tree = etree.parse(str(raw_data_dir / "FoodFile.xml"))
+
+    # ACT
     build._apply_stylesheets(
         source_tree, [], "FoodFile", "002Last.xslt", "FoodFileContent.tex"
     )
 
+    # ASSERT
     first_step = etree.parse(
         str(interim_data_dir / "FoodFile_001First.xml")
     )
