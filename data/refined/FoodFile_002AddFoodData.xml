@@ -866,7 +866,7 @@
       <Stage>
         Stir in
         <Grocery Quantity="400" Unit="g" Name="can kidney beans" Process="undrained" Calories="228" Fat="1.5"/>,
-        <Grocery Quantity="200" Unit="g" Name="mayonaise" Calories="1360" Fat="1.5"/>
+        <Grocery Quantity="200" Unit="g" Name="mayonnaise" Calories="1360" Fat="1.5"/>
         and
         <Grocery Quantity="160" Unit="g" Name="horseraddish sauce" Calories="19.200000000000003" Fat="1.5"/>.
         Spread the mashed potatoes on top,
@@ -2265,7 +2265,6 @@
     <Vegetable Process="washed" Name="baking potatoes" Unit="g" Quantity="1200" Calories="1632" Fat="1.5"/>
     at
     <Temperature Level="high"/> for 40 minutes.
-
         then slice.
       </Stage>
       <Stage>
@@ -2362,7 +2361,6 @@
     <Grocery Unit="g" Name="tagliatelle" Quantity="200" Calories="742" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="400"/> and continue boiling for 12 minutes then drain.
-
         save 150 ml of the water.
       </Stage>
       <Stage>

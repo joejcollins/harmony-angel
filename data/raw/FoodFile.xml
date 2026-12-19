@@ -1,9 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
-<Book xmlns="https://joejcollins.github.io/CookML.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+<Book xmlns="https://joejcollins.github.io/CookML.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="https://joejcollins.github.io/CookML.xsd ../wrapped/CookML.xsd">
     <Menu Title="January">
-    <!-- Apples, Beetroot, Brussels Sprouts, Cabbage, Carrots, Celeriac, 
-      Celery, Chicory, Jerusalem Artichokes, Kale, Leeks, Mushrooms, Onions, 
+    <!-- Apples, Beetroot, Brussels Sprouts, Cabbage, Carrots, Celeriac,
+      Celery, Chicory, Jerusalem Artichokes, Kale, Leeks, Mushrooms, Onions,
       Parsnips, Pears, Spring Greens, Spring Onions, Squash, Swedes, Turnips. -->
 
     <Recipe Title="Spiced Chicken" Meals="2">
@@ -243,9 +243,9 @@
   </Menu>
 
   <Menu Title="February">
-    <!-- Apples, Beetroot, Brussels Sprouts, Cabbage, Carrots, Celeriac, 
-  Chicory, Jerusalem Artichokes, Kale, Leeks, Mushrooms, Onions, Parsnips, 
-  Pears, Purple Sprouting Broccoli, Spring Greens, Spring Onions, Squash, 
+    <!-- Apples, Beetroot, Brussels Sprouts, Cabbage, Carrots, Celeriac,
+  Chicory, Jerusalem Artichokes, Kale, Leeks, Mushrooms, Onions, Parsnips,
+  Pears, Purple Sprouting Broccoli, Spring Greens, Spring Onions, Squash,
   Swedes. -->
 
     <Recipe Title="Chicken with Cabbage and Peanuts" Meals="2">
@@ -476,8 +476,8 @@
   </Menu>
 
   <Menu Title="March">
-    <!-- Artichoke, Beetroot, Cabbage, Carrots, Chicory, Cucumber, Leeks, 
-  Parsnip, Purple Sprouting Broccoli, Radishes, Rhubarb, Sorrel, 
+    <!-- Artichoke, Beetroot, Cabbage, Carrots, Chicory, Cucumber, Leeks,
+  Parsnip, Purple Sprouting Broccoli, Radishes, Rhubarb, Sorrel,
   Spring Greens, Spring Onions, Watercress. -->
 
     <Recipe Title="Stew and Dumplings" Meals="2" >
@@ -733,8 +733,8 @@
   </Menu>
 
   <Menu Title="April">
-    <!-- Artichoke, Beetroot, Cabbage, Carrots, Chicory, New Potatoes, Kale, 
-  Morel Mushrooms, Parsnips, Radishes, Rhubarb, Rocket, Sorrel, Spinach, 
+    <!-- Artichoke, Beetroot, Cabbage, Carrots, Chicory, New Potatoes, Kale,
+  Morel Mushrooms, Parsnips, Radishes, Rhubarb, Rocket, Sorrel, Spinach,
   Spring Greens, Spring Onions, Watercress.  -->
 
     <Recipe Title="Kale and Bacon Pasta" Meals="2">
@@ -795,7 +795,7 @@
       <Stage>
         Stir in
         <Grocery Quantity="400" Unit="g" Name="can kidney beans" Process="undrained"/>,
-        <Grocery Quantity="200" Unit="g" Name="mayonaise" />
+        <Grocery Quantity="200" Unit="g" Name="mayonnaise" />
         and
         <Grocery Quantity="160" Unit="g" Name="horseraddish sauce" />.
         Spread the mashed potatoes on top,
@@ -1008,9 +1008,9 @@
   </Menu>
 
   <Menu Title="May">
-    <!-- Artichoke, Asparagus, Aubergine, Beetroot, Chicory, Chillies, 
-  Elderflowers, Lettuce, Marrow, New Potatoes, Peas, Peppers, Radishes, 
-  Rhubarb, Rocket, Samphire, Sorrel, Spinach, Spring Greens, 
+    <!-- Artichoke, Asparagus, Aubergine, Beetroot, Chicory, Chillies,
+  Elderflowers, Lettuce, Marrow, New Potatoes, Peas, Peppers, Radishes,
+  Rhubarb, Rocket, Samphire, Sorrel, Spinach, Spring Greens,
   Spring Onions, Strawberries, Watercress.  -->
 
     <Recipe Title="Hungarian Goulash" Meals="2">
@@ -1241,11 +1241,11 @@
   </Menu>
 
   <Menu Title="June">
-    <!-- Asparagus, Aubergine, Beetroot, Blackcurrants, Broad Beans, 
-  Broccoli, Cauliflower, Cherries, Chicory, Chillies, Courgettes, 
-  Cucumber, Elderflowers, Gooseberries, Lettuce, Marrow, New Potatoes, 
-  Peas, Peppers, Radishes, Raspberries, Redcurrants, Rhubarb, Rocket, 
-  Runner Beans, Samphire, Sorrel, Spring Greens, Spring Onions, 
+    <!-- Asparagus, Aubergine, Beetroot, Blackcurrants, Broad Beans,
+  Broccoli, Cauliflower, Cherries, Chicory, Chillies, Courgettes,
+  Cucumber, Elderflowers, Gooseberries, Lettuce, Marrow, New Potatoes,
+  Peas, Peppers, Radishes, Raspberries, Redcurrants, Rhubarb, Rocket,
+  Runner Beans, Samphire, Sorrel, Spring Greens, Spring Onions,
   Strawberries, Summer Squash, Swiss Chard, Tayberries, Turnips, Watercress.  -->
 
     <Recipe Title="Chicken Tagine" Meals="2">
@@ -1529,12 +1529,12 @@
   </Menu>
 
   <Menu Title="July">
-    <!-- Aubergine, Beetroot, Blackberries, Blackcurrants, Blueberries, 
-  Broad Beans, Broccoli, Carrots, Cauliflower, Cherries, Chicory, 
-  Chillies, Courgettes, Cucumber, Gooseberries, Greengages, Fennel, 
-  French Beans, Garlic, Kohlrabi, Loganberries, New Potatoes, Onions, 
-  Peas, Potatoes, Radishes, Raspberries, Redcurrants, Rhubarb, Rocket, 
-  Runner Beans, Samphire, Sorrel, Spring Greens, Spring Onions, 
+    <!-- Aubergine, Beetroot, Blackberries, Blackcurrants, Blueberries,
+  Broad Beans, Broccoli, Carrots, Cauliflower, Cherries, Chicory,
+  Chillies, Courgettes, Cucumber, Gooseberries, Greengages, Fennel,
+  French Beans, Garlic, Kohlrabi, Loganberries, New Potatoes, Onions,
+  Peas, Potatoes, Radishes, Raspberries, Redcurrants, Rhubarb, Rocket,
+  Runner Beans, Samphire, Sorrel, Spring Greens, Spring Onions,
   Strawberries, Summer Squash, Swish Chard, Tomatoes, Turnips, Watercress.  -->
 
     <Recipe Title="Tuna Bake" Meals="2">
@@ -1761,13 +1761,13 @@
   </Menu>
 
   <Menu Title="August">
-    <!-- Aubergine, Beetroot, Blackberries, Blackcurrants, Broad Beans, 
-  Broccoli, Carrots, Cauliflower, Cherries, Chicory, Chillies, Courgettes, 
-  Cucumber, Damsons, Fennel, French Beans, Garlic, Greengages, Kohlrabi, 
-  Leeks, Lettuce, Loganberries, Mangetout, Marrow, Mushrooms, Parsnips, 
-  Peas, Peppers, Potatoes, Plums, Pumpkin, Radishes, Raspberries, 
-  Redcurrants, Rhubarb, Rocket, Runner Beans, Samphire, Sorrel, 
-  Spring Greens, Spring Onions, Strawberries, Summer Squash, Sweetcorn, 
+    <!-- Aubergine, Beetroot, Blackberries, Blackcurrants, Broad Beans,
+  Broccoli, Carrots, Cauliflower, Cherries, Chicory, Chillies, Courgettes,
+  Cucumber, Damsons, Fennel, French Beans, Garlic, Greengages, Kohlrabi,
+  Leeks, Lettuce, Loganberries, Mangetout, Marrow, Mushrooms, Parsnips,
+  Peas, Peppers, Potatoes, Plums, Pumpkin, Radishes, Raspberries,
+  Redcurrants, Rhubarb, Rocket, Runner Beans, Samphire, Sorrel,
+  Spring Greens, Spring Onions, Strawberries, Summer Squash, Sweetcorn,
   Swiss Chard, Tomatoes, Watercress.  -->
 
     <Recipe Title="Chicken Pilaf" Meals="2">
@@ -2025,13 +2025,13 @@
   </Menu>
 
   <Menu Title="September">
-    <!-- Aubergine, Beetroot, Blackberries, Broccoli, Brussels Sprouts, 
-  Butternut Squash, Carrots, Cauliflower, Celery, Courgettes, Chicory, 
-  Chillies, Cucumber, Damsons, Garlic, Kale, Kohlrabi, Leeks, Lettuce, 
-  Mangetout, Marrow, Onions, Parsnips, Pears, Peas, Peppers, Plums, 
-  Potatoes, Pumpkin, Radishes, Raspberries, Rhubarb, Rocket, Runner Beans, 
-  Samphire, Sorrel, Spinach, Spring Greens, Spring Onions, Strawberries, 
-  Summer Squash, Sweetcorn, Swiss Chard, Tomatoes, Turnips, Watercress, 
+    <!-- Aubergine, Beetroot, Blackberries, Broccoli, Brussels Sprouts,
+  Butternut Squash, Carrots, Cauliflower, Celery, Courgettes, Chicory,
+  Chillies, Cucumber, Damsons, Garlic, Kale, Kohlrabi, Leeks, Lettuce,
+  Mangetout, Marrow, Onions, Parsnips, Pears, Peas, Peppers, Plums,
+  Potatoes, Pumpkin, Radishes, Raspberries, Rhubarb, Rocket, Runner Beans,
+  Samphire, Sorrel, Spinach, Spring Greens, Spring Onions, Strawberries,
+  Summer Squash, Sweetcorn, Swiss Chard, Tomatoes, Turnips, Watercress,
   Wild Mushrooms.  -->
 
     <Recipe Title="Lentils and Spicy Sausage" Meals="2">
@@ -2266,12 +2266,12 @@
   </Menu>
 
   <Menu Title="October">
-    <!-- Aubergine, Apples, Beetroot, Blackberries, Broccoli, 
-  Brussels Sprouts, Butternut Squash, Carrots, Cauliflower, Celeriac, 
-  Celery, Chestnuts, Chicory, Chillies, Courgette, Cucumber, Elderberries, 
-  Kale, Leeks, Lettuce, Marrow, Onions, Parsnips, Pears, Peas, Potatoes, 
-  Pumpkin, Radishes, Rocket, Runner Beans, Spinach, Spring Greens, 
-  Spring Onions, Summer Squash, Swede, Sweetcorn, Swiss Chard, Tomatoes, 
+    <!-- Aubergine, Apples, Beetroot, Blackberries, Broccoli,
+  Brussels Sprouts, Butternut Squash, Carrots, Cauliflower, Celeriac,
+  Celery, Chestnuts, Chicory, Chillies, Courgette, Cucumber, Elderberries,
+  Kale, Leeks, Lettuce, Marrow, Onions, Parsnips, Pears, Peas, Potatoes,
+  Pumpkin, Radishes, Rocket, Runner Beans, Spinach, Spring Greens,
+  Spring Onions, Summer Squash, Swede, Sweetcorn, Swiss Chard, Tomatoes,
   Turnips, Watercress, Wild Mushrooms, Winter Squash.  -->
 
     <Recipe Title="Shepherds Pie" Meals="2">
@@ -2530,10 +2530,10 @@
   </Menu>
 
   <Menu Title="November">
-    <!-- Apples, Beetroot, Brussels Sprouts, Butternut Squash, Cabbage, 
-  Carrots, Cauliflower, Celeriac, Celery, Chestnuts, Chicory, Cranberries, 
-  Elderberries, Jerusalem Artichokes, Kale, Leeks, Onions, Parsnips, Pears, 
-  Potatoes, Pumpkin, Swede, Swiss Chard, Turnips, Watercress, Wild Mushrooms, 
+    <!-- Apples, Beetroot, Brussels Sprouts, Butternut Squash, Cabbage,
+  Carrots, Cauliflower, Celeriac, Celery, Chestnuts, Chicory, Cranberries,
+  Elderberries, Jerusalem Artichokes, Kale, Leeks, Onions, Parsnips, Pears,
+  Potatoes, Pumpkin, Swede, Swiss Chard, Turnips, Watercress, Wild Mushrooms,
   Winter Squash.  -->
 
     <Recipe Title="German Sausages, Mash and Sauerkraut" Meals="2">
@@ -2780,9 +2780,9 @@
   </Menu>
 
   <Menu Title="December">
-    <!-- Apples, Beetroot, Brussels Sprouts, Carrots, Celeriac, Celery, 
-  Chestnuts, Chicory, Cranberries, Jerusalem Artichokes, Kale, Leeks, 
-  Mushrooms, Onions, Parsnips, Pears, Potatoes, Pumpkin, Red Cabbage, 
+    <!-- Apples, Beetroot, Brussels Sprouts, Carrots, Celeriac, Celery,
+  Chestnuts, Chicory, Cranberries, Jerusalem Artichokes, Kale, Leeks,
+  Mushrooms, Onions, Parsnips, Pears, Potatoes, Pumpkin, Red Cabbage,
   Swede, Swiss Chard, Turnips, Watercress, Winter Squash. -->
 
     <Recipe Title="Lamb Hotpot" Meals="2">

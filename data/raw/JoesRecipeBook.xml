@@ -56,9 +56,50 @@
 
 
   <Menu Title="Biscuits and Cakes">
-    <Recipe Title="Welsh Cakes">
+    <Recipe Title="St Lucia Saffron Buns">
       <Stage>
-
+        Put the
+        <Dairy Quantity="300" Unit="ml" Name="whole milk"/>
+        in a small
+        <Utensil Name="pan"/>
+        and gently heat until steaming. Use a pestle and mortar to prepare
+        <Check Quantity="0.5" Unit="g" Name="saffron" Process="ground"/>.
+        Add it to the milk with
+        <Dairy Quantity="75" Unit="g" Name="unsalted butter"/>.
+        Swirl to melt the butter, then set aside until lukewarm.
+      </Stage>
+      <Stage>
+        In a large
+        <Utensil Name="bowl"/>
+        mix
+        <Grocery Quantity="500" Unit="g" Name="strong white bread flour"/>,
+        <Check Quantity="100" Unit="g" Name="golden caster sugar"/>,
+        <Check Quantity="1" Unit="tsp" Name="salt"/> and
+        <Grocery Quantity="7" Unit="g" Name="fast-action yeast"/>.
+        Make a well in the middle and pour in the milk mixture and
+        <Dairy Quantity="1" Name="eggs" Process="beaten"/>.
+        Mix to form a sticky dough, then knead for about 10 minutes until smooth
+        and elastic. Put the dough into a lightly greased bowl and cover with cling
+        film lightly coated with a little
+        <Check Name="oil"/>.
+        Leave in a warm place for about 1 hour, until doubled in size.
+      </Stage>
+      <Stage>
+        Knock back the dough and divide into 12 equal portions. Cover the pieces with
+        oiled cling film while shaping. Roll each piece into a 30cm strand, then roll
+        each end into the middle to form an S-shape. Place on a parchment-lined baking
+        tray. Cover with oiled cling film and prove until almost doubled in size.
+        If making ahead, keep the dough in the fridge overnight and bake in the
+        morning. While the buns prove, heat the oven to 200C/180C fan/gas 6.
+      </Stage>
+      <Stage>
+        When ready to bake, brush the buns with extra
+        <Dairy Name="eggs" Process="beaten"/>
+        and press a currant from the
+        <Grocery Quantity="24" Name="currants"/>
+        into the centre of each spiral. Bake for about 15 minutes, then allow to
+        cool before serving. These are best eaten on the day they are made and will
+        keep for a couple of days.
       </Stage>
     </Recipe>
 

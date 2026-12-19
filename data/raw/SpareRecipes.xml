@@ -60,7 +60,7 @@
       <Stage>
         Serve with
         <Vegetable Quantity="50" Unit="g" Name="spring onions" Process="chopped"/>,
-        <Grocery Name="mayonaise"/>
+        <Grocery Name="mayonnaise"/>
         and
         <Check Name="lime pickle"/>.
       </Stage>
@@ -879,7 +879,7 @@
         <Dairy Quantity="2" Name="egg"/> and
         <Dairy Quantity="50" Unit="g" Name="parmesan" Process="grated" />.
         Stir into the tagliatelli and courgettes
-        and warm through.        
+        and warm through.
       </Stage>
     </Recipe>
 
@@ -1239,7 +1239,7 @@
         simmer for 15 minutes.
       </Stage>
       <Stage>
-        Stir in 
+        Stir in
         <Vegetable Quantity="800" Unit="g" Name="frozen peas" />
         and simmer for 5 minutes.
       </Stage>

@@ -1475,7 +1475,7 @@
         <Item Name="creamed coconut" Quantity="200" Unit="g" Meal="Lentil and Vegetable Curry" MealsCounter="6" MealsLabel="5-6"/>
         <Item Name="hazel nuts" Quantity="100" Unit="g" Meal="Parsnip and Barley Nut Roast" MealsCounter="11" MealsLabel="10-11"/>
         <Item Name="horseraddish sauce" Quantity="160" Unit="g" Meal="Vegetable Shepherds Pie" MealsCounter="4" MealsLabel="3-4"/>
-        <Item Name="mayonaise" Quantity="200" Unit="g" Meal="Vegetable Shepherds Pie" MealsCounter="4" MealsLabel="3-4"/>
+        <Item Name="mayonnaise" Quantity="200" Unit="g" Meal="Vegetable Shepherds Pie" MealsCounter="4" MealsLabel="3-4"/>
         <Item Name="noodles" Quantity="400" Unit="g" Meal="Tomato Tofu" MealsCounter="13" MealsLabel="12-13"/>
         <Item Name="pasta shapes" Quantity="400" Unit="g" Meal="Kale and Bacon Pasta" MealsCounter="2" MealsLabel="1-2"/>
         <Item Name="pearl barley" Quantity="200" Unit="g" Meal="Parsnip and Barley Nut Roast" MealsCounter="11" MealsLabel="10-11"/>
@@ -1623,7 +1623,7 @@
         <Item Quantity="300" Unit="g" Name="parsnips" Calories="225" Process="sliced"/>
         <Item Quantity="300" Unit="g" Name="swedes" Calories="114" Process="sliced"/>
         <Item Quantity="400" Unit="g" Name="can kidney beans" Calories="228" Process="undrained"/>
-        <Item Quantity="200" Unit="g" Name="mayonaise" Calories="1360"/>
+        <Item Quantity="200" Unit="g" Name="mayonnaise" Calories="1360"/>
         <Item Quantity="160" Unit="g" Name="horseraddish sauce" Calories="19.200000000000003"/>
         <Item Quantity="50" Unit="g" Name="sunflower seeds" Calories="292"/>
       </Ingredients>
@@ -1645,7 +1645,7 @@
       <Stage>
         Stir in
         <Grocery Quantity="400" Unit="g" Name="can kidney beans" Process="undrained" Calories="228" Fat="1.5"/>,
-        <Grocery Quantity="200" Unit="g" Name="mayonaise" Calories="1360" Fat="1.5"/>
+        <Grocery Quantity="200" Unit="g" Name="mayonnaise" Calories="1360" Fat="1.5"/>
         and
         <Grocery Quantity="160" Unit="g" Name="horseraddish sauce" Calories="19.200000000000003" Fat="1.5"/>.
         Spread the mashed potatoes on top,
@@ -4141,7 +4141,6 @@
     <Vegetable Process="washed" Name="baking potatoes" Unit="g" Quantity="1200" Calories="1632" Fat="1.5"/>
     at
     <Temperature Level="high"/> for 40 minutes.
-
         then slice.
       </Stage>
       <Stage>
@@ -4273,7 +4272,6 @@
     <Grocery Unit="g" Name="tagliatelle" Quantity="200" Calories="742" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="400"/> and continue boiling for 12 minutes then drain.
-
         save 150 ml of the water.
       </Stage>
       <Stage>

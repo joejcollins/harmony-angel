@@ -10,14 +10,15 @@
 	"customizations": {
 		"vscode": {
 			"extensions": [
-				"bierner.markdown-mermaid",
-				"charliermarsh.ruff",
-				"ms-vscode.makefile-tools",
-				"ms-python.mypy-type-checker",
-				"ms-python.python",
-				"James-Yu.latex-workshop",
-				"streetsidesoftware.code-spell-checker",
-				"tamasfe.even-better-toml"
+        "bierner.markdown-mermaid",
+        "charliermarsh.ruff",
+        "ms-vscode.makefile-tools",
+        "ms-python.mypy-type-checker",
+        "ms-python.python",
+        "mechatroner.rainbow-csv",
+        "James-Yu.latex-workshop",
+        "streetsidesoftware.code-spell-checker",
+        "tamasfe.even-better-toml"
 			]
 		},
 		"settings": {

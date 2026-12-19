@@ -47,8 +47,51 @@
     </Recipe>
   </Menu>
   <Menu Title="Biscuits and Cakes">
-    <Recipe Title="Welsh Cakes" Meals="" MealsCounter="0" MealsLabel="0">
-      <Stage/>
+    <Recipe Title="St Lucia Saffron Buns" Meals="" MealsCounter="0" MealsLabel="0">
+      <Stage>
+        Put the
+        <Dairy Quantity="300" Unit="ml" Name="whole milk" Calories="0" Fat="1.5"/>
+        in a small
+        sauce pan
+        and gently heat until steaming. Use a pestle and mortar to prepare
+        <Check Quantity="0.5" Unit="g" Name="saffron" Process="ground" Calories="0" Fat="1.5"/>.
+        Add it to the milk with
+        <Dairy Quantity="75" Unit="g" Name="unsalted butter" Calories="0" Fat="1.5"/>.
+        Swirl to melt the butter, then set aside until lukewarm.
+      </Stage>
+      <Stage>
+        In a large
+        mixing bowl
+        mix
+        <Grocery Quantity="500" Unit="g" Name="strong white bread flour" Calories="0" Fat="1.5"/>,
+        <Check Quantity="100" Unit="g" Name="golden caster sugar" Calories="0" Fat="1.5"/>,
+        <Check Quantity="1" Unit="tsp" Name="salt" Calories="0" Fat="1.5"/> and
+        <Grocery Quantity="7" Unit="g" Name="fast-action yeast" Calories="0" Fat="1.5"/>.
+        Make a well in the middle and pour in the milk mixture and
+        <Dairy Quantity="1" Name="eggs" Process="beaten" Calories="0" Fat="1.5"/>.
+        Mix to form a sticky dough, then knead for about 10 minutes until smooth
+        and elastic. Put the dough into a lightly greased bowl and cover with cling
+        film lightly coated with a little
+        <Check Name="oil" Calories="0" Fat="1.5"/>.
+        Leave in a warm place for about 1 hour, until doubled in size.
+      </Stage>
+      <Stage>
+        Knock back the dough and divide into 12 equal portions. Cover the pieces with
+        oiled cling film while shaping. Roll each piece into a 30cm strand, then roll
+        each end into the middle to form an S-shape. Place on a parchment-lined baking
+        tray. Cover with oiled cling film and prove until almost doubled in size.
+        If making ahead, keep the dough in the fridge overnight and bake in the
+        morning. While the buns prove, heat the oven to 200C/180C fan/gas 6.
+      </Stage>
+      <Stage>
+        When ready to bake, brush the buns with extra
+        <Dairy Name="eggs" Process="beaten" Calories="0" Fat="1.5"/>
+        and press a currant from the
+        <Grocery Quantity="24" Name="currants" Calories="0" Fat="1.5"/>
+        into the centre of each spiral. Bake for about 15 minutes, then allow to
+        cool before serving. These are best eaten on the day they are made and will
+        keep for a couple of days.
+      </Stage>
     </Recipe>
     <Recipe Title="Joe's Biscuits" Meals="" MealsCounter="0" MealsLabel="0">
       <Stage>
@@ -57,7 +100,7 @@
         mix together
         <Grocery Name="plain flour" Quantity="110" Unit="g" Calories="400.40000000000003" Fat="1.5"/>,
         <Grocery Name="plain flour" Quantity="110" Unit="g" Calories="400.40000000000003" Fat="1.5"/>,
-        <Grocery Name="oats" Quantity="110" Unit="g" Calories="0" Fat="1.5"/>
+        <Grocery Name="oats" Quantity="110" Unit="g" Calories="427.90000000000003" Fat="1.5"/>
         and
         <Grocery Name="sugar" Quantity="30" Unit="g" Calories="116.1" Fat="1.5"/>.
       </Stage>

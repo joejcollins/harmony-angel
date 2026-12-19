@@ -106,33 +106,100 @@
   </Menu>
   <Menu Title="Biscuits and Cakes">
     <RecipeList>
-      <Title MealsLabel="0">Welsh Cakes</Title>
+      <Title MealsLabel="0">St Lucia Saffron Buns</Title>
       <Title MealsLabel="0">Joe's Biscuits</Title>
     </RecipeList>
     <ShoppingLists>
       <Shopping Title="Vegetables"/>
       <Shopping Title="Groceries">
+        <Item Name="currants" Quantity="24" Unit="" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
+        <Item Name="fast-action yeast" Quantity="7" Unit="g" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
         <Item Name="oats" Quantity="110" Unit="g" Meal="Joe's Biscuits" MealsCounter="0" MealsLabel="0"/>
         <Item Name="plain flour" Quantity="110" Unit="g" Meal="Joe's Biscuits" MealsCounter="0" MealsLabel="0"/>
         <Item Name="plain flour" Quantity="110" Unit="g" Meal="Joe's Biscuits" MealsCounter="0" MealsLabel="0"/>
+        <Item Name="strong white bread flour" Quantity="500" Unit="g" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
         <Item Name="sugar" Quantity="30" Unit="g" Meal="Joe's Biscuits" MealsCounter="0" MealsLabel="0"/>
       </Shopping>
       <Shopping Title="Meat"/>
       <Shopping Title="Dairy">
         <Item Name="butter" Quantity="30" Unit="g" Meal="Joe's Biscuits" MealsCounter="0" MealsLabel="0"/>
+        <Item Name="eggs" Quantity="1" Unit="" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
+        <Item Name="eggs" Quantity="" Unit="" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
+        <Item Name="unsalted butter" Quantity="75" Unit="g" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
+        <Item Name="whole milk" Quantity="300" Unit="ml" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
       </Shopping>
-      <Shopping Title="Check"/>
+      <Shopping Title="Check">
+        <Item Name="golden caster sugar" Quantity="100" Unit="g" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
+        <Item Name="oil" Quantity="" Unit="" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
+        <Item Name="saffron" Quantity="0.5" Unit="g" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
+        <Item Name="salt" Quantity="1" Unit="tsp" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
+      </Shopping>
       <Shopping Title="Extra Vegetables"/>
     </ShoppingLists>
-    <Recipe Title="Welsh Cakes" Meals="">
-      <Ingredients/>
-      <Stage/>
+    <Recipe Title="St Lucia Saffron Buns" Meals="">
+      <Ingredients>
+        <Item Quantity="300" Unit="ml" Name="whole milk" Calories="0"/>
+        <Item Quantity="0.5" Unit="g" Name="saffron" Calories="0" Process="ground"/>
+        <Item Quantity="75" Unit="g" Name="unsalted butter" Calories="0"/>
+        <Item Quantity="500" Unit="g" Name="strong white bread flour" Calories="0"/>
+        <Item Quantity="100" Unit="g" Name="golden caster sugar" Calories="0"/>
+        <Item Quantity="1" Unit="tsp" Name="salt" Calories="0"/>
+        <Item Quantity="7" Unit="g" Name="fast-action yeast" Calories="0"/>
+        <Item Quantity="1" Unit="" Name="eggs" Calories="0" Process="beaten"/>
+        <Item Quantity="" Unit="" Name="oil" Calories="0"/>
+        <Item Quantity="" Unit="" Name="eggs" Calories="0" Process="beaten"/>
+        <Item Quantity="24" Unit="" Name="currants" Calories="0"/>
+      </Ingredients>
+      <Stage>
+        Put the
+        <Dairy Quantity="300" Unit="ml" Name="whole milk" Calories="0" Fat="1.5"/>
+        in a small
+        sauce pan
+        and gently heat until steaming. Use a pestle and mortar to prepare
+        <Check Quantity="0.5" Unit="g" Name="saffron" Process="ground" Calories="0" Fat="1.5"/>.
+        Add it to the milk with
+        <Dairy Quantity="75" Unit="g" Name="unsalted butter" Calories="0" Fat="1.5"/>.
+        Swirl to melt the butter, then set aside until lukewarm.
+      </Stage>
+      <Stage>
+        In a large
+        mixing bowl
+        mix
+        <Grocery Quantity="500" Unit="g" Name="strong white bread flour" Calories="0" Fat="1.5"/>,
+        <Check Quantity="100" Unit="g" Name="golden caster sugar" Calories="0" Fat="1.5"/>,
+        <Check Quantity="1" Unit="tsp" Name="salt" Calories="0" Fat="1.5"/> and
+        <Grocery Quantity="7" Unit="g" Name="fast-action yeast" Calories="0" Fat="1.5"/>.
+        Make a well in the middle and pour in the milk mixture and
+        <Dairy Quantity="1" Name="eggs" Process="beaten" Calories="0" Fat="1.5"/>.
+        Mix to form a sticky dough, then knead for about 10 minutes until smooth
+        and elastic. Put the dough into a lightly greased bowl and cover with cling
+        film lightly coated with a little
+        <Check Name="oil" Calories="0" Fat="1.5"/>.
+        Leave in a warm place for about 1 hour, until doubled in size.
+      </Stage>
+      <Stage>
+        Knock back the dough and divide into 12 equal portions. Cover the pieces with
+        oiled cling film while shaping. Roll each piece into a 30cm strand, then roll
+        each end into the middle to form an S-shape. Place on a parchment-lined baking
+        tray. Cover with oiled cling film and prove until almost doubled in size.
+        If making ahead, keep the dough in the fridge overnight and bake in the
+        morning. While the buns prove, heat the oven to 200C/180C fan/gas 6.
+      </Stage>
+      <Stage>
+        When ready to bake, brush the buns with extra
+        <Dairy Name="eggs" Process="beaten" Calories="0" Fat="1.5"/>
+        and press a currant from the
+        <Grocery Quantity="24" Name="currants" Calories="0" Fat="1.5"/>
+        into the centre of each spiral. Bake for about 15 minutes, then allow to
+        cool before serving. These are best eaten on the day they are made and will
+        keep for a couple of days.
+      </Stage>
     </Recipe>
     <Recipe Title="Joe's Biscuits" Meals="">
       <Ingredients>
         <Item Quantity="110" Unit="g" Name="plain flour" Calories="400.40000000000003"/>
         <Item Quantity="110" Unit="g" Name="plain flour" Calories="400.40000000000003"/>
-        <Item Quantity="110" Unit="g" Name="oats" Calories="0"/>
+        <Item Quantity="110" Unit="g" Name="oats" Calories="427.90000000000003"/>
         <Item Quantity="30" Unit="g" Name="sugar" Calories="116.1"/>
         <Item Quantity="30" Unit="g" Name="butter" Calories="215.1"/>
       </Ingredients>
@@ -142,7 +209,7 @@
         mix together
         <Grocery Name="plain flour" Quantity="110" Unit="g" Calories="400.40000000000003" Fat="1.5"/>,
         <Grocery Name="plain flour" Quantity="110" Unit="g" Calories="400.40000000000003" Fat="1.5"/>,
-        <Grocery Name="oats" Quantity="110" Unit="g" Calories="0" Fat="1.5"/>
+        <Grocery Name="oats" Quantity="110" Unit="g" Calories="427.90000000000003" Fat="1.5"/>
         and
         <Grocery Name="sugar" Quantity="30" Unit="g" Calories="116.1" Fat="1.5"/>.
       </Stage>
