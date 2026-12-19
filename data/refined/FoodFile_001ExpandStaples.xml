@@ -868,7 +868,7 @@
         <Grocery Quantity="400" Unit="g" Name="can kidney beans" Process="undrained"/>,
         <Grocery Quantity="200" Unit="g" Name="mayonnaise"/>
         and
-        <Grocery Quantity="160" Unit="g" Name="horseraddish sauce"/>.
+        <Grocery Quantity="160" Unit="g" Name="horseradish sauce"/>.
         Spread the mashed potatoes on top,
         sprinkle with
         <Check Quantity="50" Unit="g" Name="sunflower seeds"/>
