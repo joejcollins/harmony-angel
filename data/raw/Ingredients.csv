@@ -1,7 +1,7 @@
 IngredientName,IngredientType,CaloriesIn100g,ProteinIn100g,CarbsIn100g,FatIn100g,SpecificGravity
 anchovy fillets,Grocery,210,29,0,10,0.00
 apples,Vegetable,52,0,14,0,0.00
-asafoetida,Check,0,0,0,0,0.00
+assafoetida,Check,0,0,0,0,0.00
 aubergine,Vegetable,25,1,6,0,0.00
 bacon,Meat,548,37,1,42,0.00
 baked beans,Grocery,75,5,14,0,0.00
@@ -60,7 +60,7 @@ creamed coconut,Grocery,669,6,7,69,1.01
 creme fraiche,Dairy,175,3,5,16,0.00
 cumin seeds,Check,0,0,0,0,0.00
 curry powder,Check,0,0,0,0,0.00
-dessicated coconut,Grocery,354,3,15,33,0.00
+desiccated coconut,Grocery,354,3,15,33,0.00
 dried apricots,Grocery,241,3,63,0,0.00
 dried thyme,Check,0,0,0,0,0.00
 eggs,Dairy,147,13,0,11,0.00

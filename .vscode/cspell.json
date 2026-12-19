@@ -11,6 +11,8 @@
         "debugpy",
         "dotenv",
         "fastapi",
+        "garam",
+        "masala",
         "httpx",
         "joejcollins",
         "jsonschema",

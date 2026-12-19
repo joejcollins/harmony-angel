@@ -1805,7 +1805,7 @@
       <Stage>
         In a large wok heat
         <Check Quantity="4" Unit="tbsp" Name="oil" Calories="493.27" Fat="1.5"/>,
-        <Check Quantity="0.5" Unit="tsp" Name="asafoetida" Calories="0" Fat="1.5"/>,
+        <Check Quantity="0.5" Unit="tsp" Name="assafoetida" Calories="0" Fat="1.5"/>,
         <Check Quantity="0.5" Unit="tsp" Name="ground turmeric" Calories="0" Fat="1.5"/>,
         and
         <Check Quantity="2" Unit="tsp" Name="cumin seeds" Calories="0" Fat="1.5"/>
@@ -2885,7 +2885,7 @@
       </Stage>
       <Stage>
         In a large wok fry
-        <Grocery Quantity="100" Unit="g" Name="dessicated coconut" Calories="354" Fat="1.5"/>
+        <Grocery Quantity="100" Unit="g" Name="desiccated coconut" Calories="354" Fat="1.5"/>
         in
         <Check Quantity="1" Unit="tbsp" Name="oil" Calories="123.32" Fat="1.5"/>
         until it goes brown.

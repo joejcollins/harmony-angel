@@ -3019,7 +3019,7 @@
         <Item Name="yoghurt" Quantity="500" Unit="g" Meal="Indian Tomatoes" MealsCounter="11" MealsLabel="10-11"/>
       </Shopping>
       <Shopping Title="Check">
-        <Item Name="asafoetida" Quantity="0.5" Unit="tsp" Meal="Indian Tomatoes" MealsCounter="11" MealsLabel="10-11"/>
+        <Item Name="assafoetida" Quantity="0.5" Unit="tsp" Meal="Indian Tomatoes" MealsCounter="11" MealsLabel="10-11"/>
         <Item Name="cumin seeds" Quantity="2" Unit="tsp" Meal="Indian Tomatoes" MealsCounter="11" MealsLabel="10-11"/>
         <Item Name="curry powder" Quantity="2" Unit="tbsp" Meal="Chicken Curry" MealsCounter="9" MealsLabel="8-9"/>
         <Item Name="ground turmeric" Quantity="0.5" Unit="tsp" Meal="Indian Tomatoes" MealsCounter="11" MealsLabel="10-11"/>
@@ -3275,7 +3275,7 @@
       <Index>Vegetarian<Sub>Indian Tomatoes</Sub></Index>
       <Ingredients>
         <Item Quantity="4" Unit="tbsp" Name="oil" Calories="493.27"/>
-        <Item Quantity="0.5" Unit="tsp" Name="asafoetida" Calories="0"/>
+        <Item Quantity="0.5" Unit="tsp" Name="assafoetida" Calories="0"/>
         <Item Quantity="0.5" Unit="tsp" Name="ground turmeric" Calories="0"/>
         <Item Quantity="2" Unit="tsp" Name="cumin seeds" Calories="0"/>
         <Item Quantity="1" Unit="" Name="red chilli" Calories="0" Process="chopped"/>
@@ -3288,7 +3288,7 @@
       <Stage>
         In a large wok heat
         <Check Quantity="4" Unit="tbsp" Name="oil" Calories="493.27" Fat="1.5"/>,
-        <Check Quantity="0.5" Unit="tsp" Name="asafoetida" Calories="0" Fat="1.5"/>,
+        <Check Quantity="0.5" Unit="tsp" Name="assafoetida" Calories="0" Fat="1.5"/>,
         <Check Quantity="0.5" Unit="tsp" Name="ground turmeric" Calories="0" Fat="1.5"/>,
         and
         <Check Quantity="2" Unit="tsp" Name="cumin seeds" Calories="0" Fat="1.5"/>
@@ -4833,7 +4833,7 @@
         <Item Name="can sweetcorn" Quantity="200" Unit="g" Meal="Vegetables and Pasta" MealsCounter="4" MealsLabel="3-4"/>
         <Item Name="can tomatoes" Quantity="400" Unit="g" Meal="Sweet and Sour Celery" MealsCounter="6" MealsLabel="5-6"/>
         <Item Name="cous cous" Quantity="400" Unit="g" Meal="Chicken and Carrot Tagine" MealsCounter="9" MealsLabel="8-9"/>
-        <Item Name="dessicated coconut" Quantity="100" Unit="g" Meal="Coconut Dahl" MealsCounter="13" MealsLabel="12-13"/>
+        <Item Name="desiccated coconut" Quantity="100" Unit="g" Meal="Coconut Dahl" MealsCounter="13" MealsLabel="12-13"/>
         <Item Name="green lentils" Quantity="200" Unit="g" Meal="Green Lentil Lasagne" MealsCounter="11" MealsLabel="10-11"/>
         <Item Name="lasagna" Quantity="450" Unit="g" Meal="Green Lentil Lasagne" MealsCounter="11" MealsLabel="10-11"/>
         <Item Name="olives" Quantity="200" Unit="g" Meal="Sweet and Sour Celery" MealsCounter="6" MealsLabel="5-6"/>
@@ -5198,7 +5198,7 @@
         <Item Quantity="1" Unit="tbsp" Name="ground turmeric" Calories="0"/>
         <Item Quantity="60" Unit="g" Name="ginger" Calories="48" Process="chopped"/>
         <Item Quantity="200" Unit="g" Name="onions" Calories="72" Process="chopped"/>
-        <Item Quantity="100" Unit="g" Name="dessicated coconut" Calories="354"/>
+        <Item Quantity="100" Unit="g" Name="desiccated coconut" Calories="354"/>
         <Item Quantity="1" Unit="tbsp" Name="oil" Calories="123.32"/>
         <Item Quantity="1" Unit="" Name="lemon" Calories="0" Process="sliced"/>
       </Ingredients>
@@ -5226,7 +5226,7 @@
       </Stage>
       <Stage>
         In a large wok fry
-        <Grocery Quantity="100" Unit="g" Name="dessicated coconut" Calories="354" Fat="1.5"/>
+        <Grocery Quantity="100" Unit="g" Name="desiccated coconut" Calories="354" Fat="1.5"/>
         in
         <Check Quantity="1" Unit="tbsp" Name="oil" Calories="123.32" Fat="1.5"/>
         until it goes brown.

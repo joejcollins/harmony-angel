@@ -1685,7 +1685,7 @@
       <Stage>
         In a <Utensil Name="wok" /> heat
         <Check Quantity="4" Unit="tbsp" Name="oil" />,
-        <Check Quantity="0.5" Unit="tsp" Name="asafoetida" />,
+        <Check Quantity="0.5" Unit="tsp" Name="assafoetida" />,
         <Check Quantity="0.5" Unit="tsp" Name="ground turmeric" />,
         and
         <Check Quantity="2" Unit="tsp" Name="cumin seeds" />
@@ -2741,7 +2741,7 @@
       </Stage>
       <Stage>
         In a <Utensil Name="wok" /> fry
-        <Grocery Quantity="100" Unit="g" Name="dessicated coconut" />
+        <Grocery Quantity="100" Unit="g" Name="desiccated coconut" />
         in
         <Check Quantity="1" Unit="tbsp" Name="oil" />
         until it goes brown.
