@@ -12,7 +12,7 @@ from harmony_angel.config import (
     REFINE_ASSETS_DIR,
     REFINE_XSLT_FILES,
 )
-from harmony_angel.refine.schema import update_schema
+from harmony_angel.enhance.refine.schema import update_schema
 
 
 def _load_ingredients() -> list[dict[str, str]]:

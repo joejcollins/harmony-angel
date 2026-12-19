@@ -4,7 +4,7 @@ import pytest
 from lxml import etree
 
 from harmony_angel.config import XSD_NAMESPACE
-from harmony_angel.refine import schema
+from harmony_angel.enhance.refine import schema
 
 
 def test_update_schema_writes_ingredient_enumerations(tmp_path, monkeypatch):

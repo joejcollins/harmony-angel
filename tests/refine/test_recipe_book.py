@@ -6,7 +6,7 @@ import pytest
 from lxml import etree
 
 from harmony_angel.config import REFINE_XSLT_FILES
-from harmony_angel.refine import refinement
+from harmony_angel.enhance.refine import refinement
 
 
 def test_recipe_book_runs_shared_steps_and_keeps_intermediate_structure(

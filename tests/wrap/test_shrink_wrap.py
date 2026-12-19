@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from harmony_angel.wrap import shrink_wrap
+from harmony_angel.enhance.wrap import shrink_wrap
 
 
 def test_shrink_wrap_applies_stylesheets_to_refined_books(

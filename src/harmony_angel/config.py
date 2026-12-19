@@ -24,8 +24,8 @@ DATA_DIR = PROJ_ROOT / "data"
 RAW_DATA_DIR = DATA_DIR / "raw"
 INTERIM_DATA_DIR = DATA_DIR / "refined"
 PROCESSED_DATA_DIR = DATA_DIR / "wrapped"
-REFINE_ASSETS_DIR = files("harmony_angel.refine").joinpath("assets")
-WRAP_ASSETS_DIR = files("harmony_angel.wrap").joinpath("assets")
+REFINE_ASSETS_DIR = files("harmony_angel.enhance.refine").joinpath("assets")
+WRAP_ASSETS_DIR = files("harmony_angel.enhance.wrap").joinpath("assets")
 
 REPORTS_DIR = PROJ_ROOT / "reports"
 

@@ -50,9 +50,9 @@ package = true
 
 [tool.setuptools.package-data]
 harmony_angel = [
-    "refine/assets/*.xslt",
-    "refine/assets/*.xsd",
-    "wrap/assets/*.xslt",
+    "enhance/refine/assets/*.xslt",
+    "enhance/refine/assets/*.xsd",
+    "enhance/wrap/assets/*.xslt",
 ]
 
 [[tool.mypy.overrides]]

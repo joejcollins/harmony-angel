@@ -5,7 +5,7 @@ from pathlib import Path
 import pytest
 from lxml import etree
 
-from harmony_angel.refine import refinement
+from harmony_angel.enhance.refine import refinement
 
 
 def test_refine_writes_each_intermediate_result(

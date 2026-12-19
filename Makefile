@@ -39,8 +39,8 @@ venv:  # Create the virtual environment.
 
 .PHONY: books
 books: # Refine, shrink-wrap, and generate both book PDFs.
-	.venv/bin/python -m harmony_angel.refine.refinement
-	.venv/bin/python -m harmony_angel.wrap.shrink_wrap
+	.venv/bin/python -m harmony_angel.enhance.refine.refinement
+	.venv/bin/python -m harmony_angel.enhance.wrap.shrink_wrap
 	cd reports/FoodFile && \
 		pdflatex FoodFile.tex && \
 		makeindex FoodFile.tex && \
