@@ -2,7 +2,7 @@
 <xsl:stylesheet version="2.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" >
   <xsl:strip-space elements="*"/>
   <!--
-  Copy everything that has no other pattern defined 
+  Copy everything that has no other pattern defined
   -->
   <xsl:template match="*">
     <xsl:copy>
@@ -34,5 +34,5 @@
       </xsl:for-each>
     </Shopping>
   </xsl:template>
-    
+
 </xsl:stylesheet>

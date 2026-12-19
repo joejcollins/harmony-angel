@@ -8,7 +8,7 @@
 				1. the default namespace and the target namespase are the same.
 				2. version and id attributes have been used in the schema element.
 				3. version numbers must be included in instance messages.
-			
+
 			The guidelines also suggest:
 				1. a Russian Doll design is used for messaging schemas.
 		</xsd:documentation>

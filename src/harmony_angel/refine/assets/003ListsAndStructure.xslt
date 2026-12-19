@@ -3,8 +3,8 @@
                 xmlns:increment="urn:Increment"><!-- using an external class for incrementing -->
   <xsl:strip-space elements="*"/>
   <xsl:output method="xml" omit-xml-declaration="no" indent="yes"/>
-  <!-- 
-  Copy everything that has no other pattern defined 
+  <!--
+  Copy everything that has no other pattern defined
   -->
   <xsl:template match="Book">
     <Book>
@@ -66,7 +66,7 @@
       <xsl:apply-templates select="Recipe" />
     </xsl:element>
   </xsl:template>
-  
+
   <!--
   Shopping List
   -->
@@ -97,7 +97,7 @@
         </xsl:for-each>
   </xsl:template>
 
-  <!-- 
+  <!--
   Recipe layout
 	-->
   <xsl:template match="Recipe">
@@ -117,15 +117,15 @@
       <xsl:apply-templates select="Stage" />
     </Recipe>
   </xsl:template>
-  
-  <!-- 
+
+  <!--
 	The contents of the stage can be copied without any transformations.
 	-->
   <xsl:template match="Stage">
     <xsl:copy-of select="." />
   </xsl:template>
 
-  <!-- 
+  <!--
 	The contents of the index tag can be copied without any transformations.
 	-->
   <xsl:template match="Index">

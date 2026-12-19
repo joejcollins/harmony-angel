@@ -3,8 +3,8 @@
                 xmlns:ingredient="urn:Ingredient"
                 xmlns:increment="urn:Increment">
   <xsl:output method="xml" omit-xml-declaration="no" indent="yes"/>
-  <!-- 
-  Copy everything that has no other pattern defined 
+  <!--
+  Copy everything that has no other pattern defined
   -->
   <xsl:template match="*">
     <xsl:copy>
@@ -14,7 +14,7 @@
   </xsl:template>
 
   <!--
-	Expand the utensils, this is in the second step so they can get added to 
+	Expand the utensils, this is in the second step so they can get added to
   the expanded staples.
 	-->
   <xsl:template match="Utensil">
@@ -26,7 +26,7 @@
   </xsl:template>
 
   <!--
-  Reset the meal counter for each of the menus.  This is so that the 
+  Reset the meal counter for each of the menus.  This is so that the
   vegetable shopping list can be split between the first and second
   week.  The counter is provided by an extension function (increment).
   -->
@@ -40,8 +40,8 @@
     </xsl:element>
   </xsl:template>
 
-  <!-- 
-	Replace the Meals value with and incrementing value, then apply 
+  <!--
+	Replace the Meals value with and incrementing value, then apply
   any other templates.
 	-->
   <xsl:template match="Recipe">

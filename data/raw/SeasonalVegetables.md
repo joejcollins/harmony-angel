@@ -10,13 +10,13 @@ Artichoke, Beetroot, Cabbage, Carrots, Chicory, Cucumber, Leeks, Parsnip, Purple
 # April
 Artichoke, Beetroot, Cabbage, Carrots, Chicory, New Potatoes, Kale, Morel Mushrooms, Parsnips, Radishes, Rhubarb, Rocket, Sorrel, Spinach, Spring Greens, Spring Onions, Watercress.
 
-# May  
+# May
 Artichoke, Asparagus, Aubergine, Beetroot, Chicory, Chillies, Elderflowers, Lettuce, Marrow, New Potatoes, Peas, Peppers, Radishes, Rhubarb, Rocket, Samphire, Sorrel, Spinach, Spring Greens, Spring Onions, Strawberries, Watercress.
 
 # June
 Asparagus, Aubergine, Beetroot, Blackcurrants, Broad Beans, Broccoli, Cauliflower, Cherries, Chicory, Chillies, Courgettes, Cucumber, Elderflowers, Gooseberries, Lettuce, Marrow, New Potatoes, Peas, Peppers, Radishes, Raspberries, Redcurrants, Rhubarb, Rocket, Runner Beans, Samphire, Sorrel, Spring Greens, Spring Onions, Strawberries, Summer Squash, Swiss Chard, Tayberries, Turnips, Watercress.
 
-# July  
+# July
 Aubergine, Beetroot, Blackberries, Blackcurrants, Blueberries, Broad Beans, Broccoli, Carrots, Cauliflower, Cherries, Chicory, Chillies, Courgettes, Cucumber, Gooseberries, Greengages, Fennel, French Beans, Garlic, Kohlrabi, Loganberries, New Potatoes, Onions, Peas, Potatoes, Radishes, Raspberries, Redcurrants, Rhubarb, Rocket, Runner Beans, Samphire, Sorrel, Spring Greens, Spring Onions, Strawberries, Summer Squash, Swish Chard, Tomatoes, Turnips, Watercress.
 
 # August

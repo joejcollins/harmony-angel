@@ -1,16 +1,8 @@
 {
-    {
   "editor.rulers": [
     80
   ],
-    
-    "workbench.colorTheme": "Dark+",
-    "cSpell.words": [
-        "cous",
-        "gitpod",
-        "makeindex",
-        "pdflatex"
-    ],
-    "editor.minimap.enabled": false,
-    "latex-workshop.latex.autoBuild.run":"never"
+  "workbench.colorTheme": "Dark+",
+  "editor.minimap.enabled": false,
+  "latex-workshop.latex.autoBuild.run": "never"
 }

@@ -33,13 +33,14 @@ repos:
       - id: check-json
       - id: check-yaml
       - id: end-of-file-fixer
-        exclude_types: [jupyter]
+        exclude_types: [jupyter, tex]
       - id: trailing-whitespace
-        exclude_types: [jupyter]
+        exclude_types: [jupyter, tex]
       - id: check-ast
       - id: check-builtin-literals
       - id: detect-private-key
       - id: mixed-line-ending
+        exclude_types: [tex]
 
 
   - repo: https://github.com/pre-commit/pygrep-hooks
