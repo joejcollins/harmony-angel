@@ -13,10 +13,9 @@
 	Format for the book, and introduction
 	-->
 	<xsl:template match="Book">
-    % !TeX root = FoodFile.tex
-    % Content Begins
+    <xsl:text>% Content Begins&#10;</xsl:text>
     <xsl:apply-templates select="Menu" />
-    % Content Ends
+    <xsl:text>% Content Ends&#10;</xsl:text>
 	</xsl:template>
 
 	<!--

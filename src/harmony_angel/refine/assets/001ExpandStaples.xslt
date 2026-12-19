@@ -248,6 +248,14 @@
     </Water>
     boil for 5 minutes then drain.
   </xsl:template>
+  <!-- Remove source indentation after staples and keep the Stage boundary readable. -->
+  <xsl:template match="text()[preceding-sibling::*[1][self::cml:Staple]]">
+	  <xsl:text>      </xsl:text>
+    <xsl:value-of select="normalize-space(.)"/>
+    <xsl:if test="not(following-sibling::* or following-sibling::text()[normalize-space()])">
+      <xsl:text>&#10;      </xsl:text>
+    </xsl:if>
+  </xsl:template>
   <!--
   Remove all the namespaces (to make it easier to read).  The namespace is really
   only there in the first place to get the editor to respond to the xsd.  After this

@@ -27,6 +27,7 @@
         "setuptools",
         "Snakemake",
         "stephanvs",
+        "stylesheet",
         "tamasfe",
         "tasklist",
         "testpaths",
