@@ -39,7 +39,7 @@ venv:  # Create the virtual environment.
 
 .PHONY: ingredients
 ingredients: # Run the Streamlit ingredients editor app.
-	.venv/bin/streamlit run src/harmony_angel/record/ingredients_editor.py
+	.venv/bin/streamlit run src/harmony_angel/collect/record/ingredients_editor.py
 
 .PHONY: books
 books: # Refine, shrink-wrap, and generate both book PDFs.
