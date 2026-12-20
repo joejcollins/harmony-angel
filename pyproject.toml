@@ -11,6 +11,8 @@ dependencies = [
     "lxml",
     "lxml-stubs",
     "mypy",
+    "pandas",
+    "pandas-stubs",
     "pre-commit",
     "pydantic",
     "pytest-cov",
