@@ -17,37 +17,37 @@
   is 8 or more then the vegetables are for the second set of
   meals.
 	  -->
-  <xsl:template match="Shopping">
-    <Shopping Title="{@Title}">
+  <xsl:template match="shopping">
+    <shopping title="{@title}">
       <!-- First Week Vegetables -->
-      <xsl:if test="@Title = 'Vegetables'">
-        <xsl:for-each select="Item">
-          <xsl:if test="@MealsCounter &lt; 8">
+      <xsl:if test="@title = 'Vegetables'">
+        <xsl:for-each select="item">
+          <xsl:if test="@mealsCounter &lt; 8">
             <xsl:apply-templates select="."  />
           </xsl:if>
         </xsl:for-each>
       </xsl:if>
       <!-- Second Week Vegetables -->
-      <xsl:if test="@Title = 'Extra Vegetables'">
-        <xsl:for-each select="Item">
-          <xsl:if test="@MealsCounter &gt; 7">
+      <xsl:if test="@title = 'Extra Vegetables'">
+        <xsl:for-each select="item">
+          <xsl:if test="@mealsCounter &gt; 7">
             <xsl:apply-templates select="."  />
           </xsl:if>
         </xsl:for-each>
       </xsl:if>
       <!-- Other Groceries -->
-      <xsl:if test="not(contains(@Title, 'Vegetables'))">
-        <xsl:for-each select="Item">
+      <xsl:if test="not(contains(@title, 'Vegetables'))">
+        <xsl:for-each select="item">
           <xsl:apply-templates select="."  />
         </xsl:for-each>
       </xsl:if>
-    </Shopping>
+    </shopping>
   </xsl:template>
 
   <!--
   Output each item
   -->
-  <xsl:template match="Item">
+  <xsl:template match="item">
     <xsl:copy>
       <xsl:copy-of select="node() | @*"/>
     </xsl:copy>

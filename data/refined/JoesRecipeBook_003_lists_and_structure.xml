@@ -1,245 +1,245 @@
 <?xml version="1.0"?>
-<Book xmlns:increment="urn:Increment">
-  <Menu Title="Starters and Sides">
-    <RecipeList>
-      <Title MealsLabel="0">Swedish Pizza Salad</Title>
-    </RecipeList>
-    <ShoppingLists>
-      <Shopping Title="Vegetables">
-        <Item Name="cabbage" Quantity="500" Unit="g" Meal="Swedish Pizza Salad" MealsCounter="0" MealsLabel="0"/>
-      </Shopping>
-      <Shopping Title="Groceries"/>
-      <Shopping Title="Meat"/>
-      <Shopping Title="Dairy"/>
-      <Shopping Title="Check">
-        <Item Name="basil" Quantity="0.5" Unit="tsp" Meal="Swedish Pizza Salad" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="oil" Quantity="5" Unit="tsp" Meal="Swedish Pizza Salad" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="oregano" Quantity="0.5" Unit="tsp" Meal="Swedish Pizza Salad" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="pepper" Quantity="0.5" Unit="tsp" Meal="Swedish Pizza Salad" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="sugar" Quantity="2" Unit="tbsp" Meal="Swedish Pizza Salad" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="wine vinegar" Quantity="5" Unit="tsp" Meal="Swedish Pizza Salad" MealsCounter="0" MealsLabel="0"/>
-      </Shopping>
-      <Shopping Title="Extra Vegetables">
-        <Item Name="cabbage" Quantity="500" Unit="g" Meal="Swedish Pizza Salad" MealsCounter="0" MealsLabel="0"/>
-      </Shopping>
-    </ShoppingLists>
-    <Recipe Title="Swedish Pizza Salad" Meals="">
-      <Ingredients>
-        <Item Quantity="500" Unit="g" Name="cabbage" Calories="130" Process="sliced"/>
-        <Item Quantity="5" Unit="tsp" Name="wine vinegar" Calories="4.73"/>
-        <Item Quantity="5" Unit="tsp" Name="oil" Calories="205.53"/>
-        <Item Quantity="2" Unit="tbsp" Name="sugar" Calories="184.6"/>
-        <Item Quantity="0.5" Unit="tsp" Name="pepper" Calories="0"/>
-        <Item Quantity="0.5" Unit="tsp" Name="oregano" Calories="0"/>
-        <Item Quantity="0.5" Unit="tsp" Name="basil" Calories="0"/>
-      </Ingredients>
-      <Stage>
+<book xmlns:increment="urn:Increment">
+  <menu title="Starters and Sides">
+    <recipeList>
+      <title mealsLabel="0">Swedish Pizza Salad</title>
+    </recipeList>
+    <shoppingLists>
+      <shopping title="Vegetables">
+        <item name="cabbage" quantity="500" unit="g" meal="Swedish Pizza Salad" mealsCounter="0" mealsLabel="0"/>
+      </shopping>
+      <shopping title="Groceries"/>
+      <shopping title="Meat"/>
+      <shopping title="Dairy"/>
+      <shopping title="Check">
+        <item name="basil" quantity="0.5" unit="tsp" meal="Swedish Pizza Salad" mealsCounter="0" mealsLabel="0"/>
+        <item name="oil" quantity="5" unit="tsp" meal="Swedish Pizza Salad" mealsCounter="0" mealsLabel="0"/>
+        <item name="oregano" quantity="0.5" unit="tsp" meal="Swedish Pizza Salad" mealsCounter="0" mealsLabel="0"/>
+        <item name="pepper" quantity="0.5" unit="tsp" meal="Swedish Pizza Salad" mealsCounter="0" mealsLabel="0"/>
+        <item name="sugar" quantity="2" unit="tbsp" meal="Swedish Pizza Salad" mealsCounter="0" mealsLabel="0"/>
+        <item name="wine vinegar" quantity="5" unit="tsp" meal="Swedish Pizza Salad" mealsCounter="0" mealsLabel="0"/>
+      </shopping>
+      <shopping title="Extra Vegetables">
+        <item name="cabbage" quantity="500" unit="g" meal="Swedish Pizza Salad" mealsCounter="0" mealsLabel="0"/>
+      </shopping>
+    </shoppingLists>
+    <recipe title="Swedish Pizza Salad" meals="">
+      <ingredients>
+        <item quantity="500" unit="g" name="cabbage" calories="130" process="sliced"/>
+        <item quantity="5" unit="tsp" name="wine vinegar" calories="4.73"/>
+        <item quantity="5" unit="tsp" name="oil" calories="205.53"/>
+        <item quantity="2" unit="tbsp" name="sugar" calories="184.6"/>
+        <item quantity="0.5" unit="tsp" name="pepper" calories="0"/>
+        <item quantity="0.5" unit="tsp" name="oregano" calories="0"/>
+        <item quantity="0.5" unit="tsp" name="basil" calories="0"/>
+      </ingredients>
+      <stage>
         Finely slice
-        <Vegetable Quantity="500" Unit="g" Name="cabbage" Process="sliced" Calories="130" Fat="1.5"/>.
-      </Stage>
-      <Stage>
+        <vegetable quantity="500" unit="g" name="cabbage" process="sliced" calories="130" fat="1.5"/>.
+      </stage>
+      <stage>
         In a mixing bowl mix
-        <Check Quantity="5" Unit="tsp" Name="wine vinegar" Calories="4.73" Fat="1.5"/>,
-        <Check Quantity="5" Unit="tsp" Name="oil" Calories="205.53" Fat="1.5"/>,
-        <Check Quantity="2" Unit="tbsp" Name="sugar" Calories="184.6" Fat="1.5"/>,
-        <Check Quantity="0.5" Unit="tsp" Name="pepper" Calories="0" Fat="1.5"/>,
-        <Check Quantity="0.5" Unit="tsp" Name="oregano" Calories="0" Fat="1.5"/>
+        <check quantity="5" unit="tsp" name="wine vinegar" calories="4.73" fat="1.5"/>,
+        <check quantity="5" unit="tsp" name="oil" calories="205.53" fat="1.5"/>,
+        <check quantity="2" unit="tbsp" name="sugar" calories="184.6" fat="1.5"/>,
+        <check quantity="0.5" unit="tsp" name="pepper" calories="0" fat="1.5"/>,
+        <check quantity="0.5" unit="tsp" name="oregano" calories="0" fat="1.5"/>
         and
-        <Check Quantity="0.5" Unit="tsp" Name="basil" Calories="0" Fat="1.5"/>.
-      </Stage>
-      <Stage>
+        <check quantity="0.5" unit="tsp" name="basil" calories="0" fat="1.5"/>.
+      </stage>
+      <stage>
         Pour the dressing over the cabbage and toss thoroughly.
         Cover and
         refrigerate for one hour before serving.
-      </Stage>
-    </Recipe>
-  </Menu>
-  <Menu Title="Main Meals">
-    <RecipeList>
-      <Title MealsLabel="1-2">Sausage and potatoes German style</Title>
-    </RecipeList>
-    <ShoppingLists>
-      <Shopping Title="Vegetables">
-        <Item Name="apples" Quantity="500" Unit="g" Meal="Sausage and potatoes German style" MealsCounter="2" MealsLabel="1-2"/>
-        <Item Name="potatoes" Quantity="1500" Unit="g" Meal="Sausage and potatoes German style" MealsCounter="2" MealsLabel="1-2"/>
-      </Shopping>
-      <Shopping Title="Groceries"/>
-      <Shopping Title="Meat">
-        <Item Name="sausages" Quantity="500" Unit="g" Meal="Sausage and potatoes German style" MealsCounter="2" MealsLabel="1-2"/>
-      </Shopping>
-      <Shopping Title="Dairy">
-        <Item Name="butter" Quantity="25" Unit="g" Meal="Sausage and potatoes German style" MealsCounter="2" MealsLabel="1-2"/>
-      </Shopping>
-      <Shopping Title="Check"/>
-      <Shopping Title="Extra Vegetables">
-        <Item Name="apples" Quantity="500" Unit="g" Meal="Sausage and potatoes German style" MealsCounter="2" MealsLabel="1-2"/>
-        <Item Name="potatoes" Quantity="1500" Unit="g" Meal="Sausage and potatoes German style" MealsCounter="2" MealsLabel="1-2"/>
-      </Shopping>
-    </ShoppingLists>
-    <Recipe Title="Sausage and potatoes German style" Meals="2">
-      <Ingredients>
-        <Item Quantity="1500" Unit="g" Name="potatoes" Calories="1155" Process="chopped"/>
-        <Item Quantity="500" Unit="g" Name="apples" Calories="260"/>
-        <Item Quantity="25" Unit="g" Name="butter" Calories="179.25"/>
-        <Item Quantity="500" Unit="g" Name="sausages" Calories="1505"/>
-      </Ingredients>
-      <Stage>
+      </stage>
+    </recipe>
+  </menu>
+  <menu title="Main Meals">
+    <recipeList>
+      <title mealsLabel="1-2">Sausage and potatoes German style</title>
+    </recipeList>
+    <shoppingLists>
+      <shopping title="Vegetables">
+        <item name="apples" quantity="500" unit="g" meal="Sausage and potatoes German style" mealsCounter="2" mealsLabel="1-2"/>
+        <item name="potatoes" quantity="1500" unit="g" meal="Sausage and potatoes German style" mealsCounter="2" mealsLabel="1-2"/>
+      </shopping>
+      <shopping title="Groceries"/>
+      <shopping title="Meat">
+        <item name="sausages" quantity="500" unit="g" meal="Sausage and potatoes German style" mealsCounter="2" mealsLabel="1-2"/>
+      </shopping>
+      <shopping title="Dairy">
+        <item name="butter" quantity="25" unit="g" meal="Sausage and potatoes German style" mealsCounter="2" mealsLabel="1-2"/>
+      </shopping>
+      <shopping title="Check"/>
+      <shopping title="Extra Vegetables">
+        <item name="apples" quantity="500" unit="g" meal="Sausage and potatoes German style" mealsCounter="2" mealsLabel="1-2"/>
+        <item name="potatoes" quantity="1500" unit="g" meal="Sausage and potatoes German style" mealsCounter="2" mealsLabel="1-2"/>
+      </shopping>
+    </shoppingLists>
+    <recipe title="Sausage and potatoes German style" meals="2">
+      <ingredients>
+        <item quantity="1500" unit="g" name="potatoes" calories="1155" process="chopped"/>
+        <item quantity="500" unit="g" name="apples" calories="260"/>
+        <item quantity="25" unit="g" name="butter" calories="179.25"/>
+        <item quantity="500" unit="g" name="sausages" calories="1505"/>
+      </ingredients>
+      <stage>
         In a sauce pan boil
-        <Vegetable Quantity="1500" Unit="g" Name="potatoes" Process="chopped" Calories="1155" Fat="1.5"/>
+        <vegetable quantity="1500" unit="g" name="potatoes" process="chopped" calories="1155" fat="1.5"/>
         until nearly done.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Put in
-        <Vegetable Quantity="500" Unit="g" Name="apples" Calories="260" Fat="1.5"/>
+        <vegetable quantity="500" unit="g" name="apples" calories="260" fat="1.5"/>
         and simmer until apples soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Drain and mash with
-        <Dairy Quantity="25" Unit="g" Name="butter" Calories="179.25" Fat="1.5"/>.
-      </Stage>
-      <Stage>
+        <dairy quantity="25" unit="g" name="butter" calories="179.25" fat="1.5"/>.
+      </stage>
+      <stage>
         Grill
-        <Meat Quantity="500" Unit="g" Name="sausages" Calories="1505" Fat="1.5"/>
+        <meat quantity="500" unit="g" name="sausages" calories="1505" fat="1.5"/>
         and serve with the potatoes.
-      </Stage>
-    </Recipe>
-  </Menu>
-  <Menu Title="Biscuits and Cakes">
-    <RecipeList>
-      <Title MealsLabel="0">St Lucia Saffron Buns</Title>
-      <Title MealsLabel="0">Joe's Biscuits</Title>
-    </RecipeList>
-    <ShoppingLists>
-      <Shopping Title="Vegetables"/>
-      <Shopping Title="Groceries">
-        <Item Name="currants" Quantity="24" Unit="" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="fast-action yeast" Quantity="7" Unit="g" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="oats" Quantity="110" Unit="g" Meal="Joe's Biscuits" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="plain flour" Quantity="110" Unit="g" Meal="Joe's Biscuits" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="plain flour" Quantity="110" Unit="g" Meal="Joe's Biscuits" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="strong white bread flour" Quantity="500" Unit="g" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="sugar" Quantity="30" Unit="g" Meal="Joe's Biscuits" MealsCounter="0" MealsLabel="0"/>
-      </Shopping>
-      <Shopping Title="Meat"/>
-      <Shopping Title="Dairy">
-        <Item Name="butter" Quantity="30" Unit="g" Meal="Joe's Biscuits" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="eggs" Quantity="1" Unit="" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="eggs" Quantity="" Unit="" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="unsalted butter" Quantity="75" Unit="g" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="whole milk" Quantity="300" Unit="ml" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
-      </Shopping>
-      <Shopping Title="Check">
-        <Item Name="golden caster sugar" Quantity="100" Unit="g" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="oil" Quantity="" Unit="" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="saffron" Quantity="0.5" Unit="g" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
-        <Item Name="salt" Quantity="1" Unit="tsp" Meal="St Lucia Saffron Buns" MealsCounter="0" MealsLabel="0"/>
-      </Shopping>
-      <Shopping Title="Extra Vegetables"/>
-    </ShoppingLists>
-    <Recipe Title="St Lucia Saffron Buns" Meals="">
-      <Ingredients>
-        <Item Quantity="300" Unit="ml" Name="whole milk" Calories="0"/>
-        <Item Quantity="0.5" Unit="g" Name="saffron" Calories="0" Process="ground"/>
-        <Item Quantity="75" Unit="g" Name="unsalted butter" Calories="0"/>
-        <Item Quantity="500" Unit="g" Name="strong white bread flour" Calories="0"/>
-        <Item Quantity="100" Unit="g" Name="golden caster sugar" Calories="0"/>
-        <Item Quantity="1" Unit="tsp" Name="salt" Calories="0"/>
-        <Item Quantity="7" Unit="g" Name="fast-action yeast" Calories="0"/>
-        <Item Quantity="1" Unit="" Name="eggs" Calories="0" Process="beaten"/>
-        <Item Quantity="" Unit="" Name="oil" Calories="0"/>
-        <Item Quantity="" Unit="" Name="eggs" Calories="0" Process="beaten"/>
-        <Item Quantity="24" Unit="" Name="currants" Calories="0"/>
-      </Ingredients>
-      <Stage>
+      </stage>
+    </recipe>
+  </menu>
+  <menu title="Biscuits and Cakes">
+    <recipeList>
+      <title mealsLabel="0">St Lucia Saffron Buns</title>
+      <title mealsLabel="0">Joe's Biscuits</title>
+    </recipeList>
+    <shoppingLists>
+      <shopping title="Vegetables"/>
+      <shopping title="Groceries">
+        <item name="currants" quantity="24" unit="" meal="St Lucia Saffron Buns" mealsCounter="0" mealsLabel="0"/>
+        <item name="fast-action yeast" quantity="7" unit="g" meal="St Lucia Saffron Buns" mealsCounter="0" mealsLabel="0"/>
+        <item name="oats" quantity="110" unit="g" meal="Joe's Biscuits" mealsCounter="0" mealsLabel="0"/>
+        <item name="plain flour" quantity="110" unit="g" meal="Joe's Biscuits" mealsCounter="0" mealsLabel="0"/>
+        <item name="plain flour" quantity="110" unit="g" meal="Joe's Biscuits" mealsCounter="0" mealsLabel="0"/>
+        <item name="strong white bread flour" quantity="500" unit="g" meal="St Lucia Saffron Buns" mealsCounter="0" mealsLabel="0"/>
+        <item name="sugar" quantity="30" unit="g" meal="Joe's Biscuits" mealsCounter="0" mealsLabel="0"/>
+      </shopping>
+      <shopping title="Meat"/>
+      <shopping title="Dairy">
+        <item name="butter" quantity="30" unit="g" meal="Joe's Biscuits" mealsCounter="0" mealsLabel="0"/>
+        <item name="eggs" quantity="1" unit="" meal="St Lucia Saffron Buns" mealsCounter="0" mealsLabel="0"/>
+        <item name="eggs" quantity="" unit="" meal="St Lucia Saffron Buns" mealsCounter="0" mealsLabel="0"/>
+        <item name="unsalted butter" quantity="75" unit="g" meal="St Lucia Saffron Buns" mealsCounter="0" mealsLabel="0"/>
+        <item name="whole milk" quantity="300" unit="ml" meal="St Lucia Saffron Buns" mealsCounter="0" mealsLabel="0"/>
+      </shopping>
+      <shopping title="Check">
+        <item name="golden caster sugar" quantity="100" unit="g" meal="St Lucia Saffron Buns" mealsCounter="0" mealsLabel="0"/>
+        <item name="oil" quantity="" unit="" meal="St Lucia Saffron Buns" mealsCounter="0" mealsLabel="0"/>
+        <item name="saffron" quantity="0.5" unit="g" meal="St Lucia Saffron Buns" mealsCounter="0" mealsLabel="0"/>
+        <item name="salt" quantity="1" unit="tsp" meal="St Lucia Saffron Buns" mealsCounter="0" mealsLabel="0"/>
+      </shopping>
+      <shopping title="Extra Vegetables"/>
+    </shoppingLists>
+    <recipe title="St Lucia Saffron Buns" meals="">
+      <ingredients>
+        <item quantity="300" unit="ml" name="whole milk" calories="0"/>
+        <item quantity="0.5" unit="g" name="saffron" calories="0" process="ground"/>
+        <item quantity="75" unit="g" name="unsalted butter" calories="0"/>
+        <item quantity="500" unit="g" name="strong white bread flour" calories="0"/>
+        <item quantity="100" unit="g" name="golden caster sugar" calories="0"/>
+        <item quantity="1" unit="tsp" name="salt" calories="0"/>
+        <item quantity="7" unit="g" name="fast-action yeast" calories="0"/>
+        <item quantity="1" unit="" name="eggs" calories="0" process="beaten"/>
+        <item quantity="" unit="" name="oil" calories="0"/>
+        <item quantity="" unit="" name="eggs" calories="0" process="beaten"/>
+        <item quantity="24" unit="" name="currants" calories="0"/>
+      </ingredients>
+      <stage>
         Put the
-        <Dairy Quantity="300" Unit="ml" Name="whole milk" Calories="0" Fat="1.5"/>
+        <dairy quantity="300" unit="ml" name="whole milk" calories="0" fat="1.5"/>
         in a small
         sauce pan
         and gently heat until steaming. Use a pestle and mortar to prepare
-        <Check Quantity="0.5" Unit="g" Name="saffron" Process="ground" Calories="0" Fat="1.5"/>.
+        <check quantity="0.5" unit="g" name="saffron" process="ground" calories="0" fat="1.5"/>.
         Add it to the milk with
-        <Dairy Quantity="75" Unit="g" Name="unsalted butter" Calories="0" Fat="1.5"/>.
+        <dairy quantity="75" unit="g" name="unsalted butter" calories="0" fat="1.5"/>.
         Swirl to melt the butter, then set aside until lukewarm.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         In a large
         mixing bowl
         mix
-        <Grocery Quantity="500" Unit="g" Name="strong white bread flour" Calories="0" Fat="1.5"/>,
-        <Check Quantity="100" Unit="g" Name="golden caster sugar" Calories="0" Fat="1.5"/>,
-        <Check Quantity="1" Unit="tsp" Name="salt" Calories="0" Fat="1.5"/> and
-        <Grocery Quantity="7" Unit="g" Name="fast-action yeast" Calories="0" Fat="1.5"/>.
+        <grocery quantity="500" unit="g" name="strong white bread flour" calories="0" fat="1.5"/>,
+        <check quantity="100" unit="g" name="golden caster sugar" calories="0" fat="1.5"/>,
+        <check quantity="1" unit="tsp" name="salt" calories="0" fat="1.5"/> and
+        <grocery quantity="7" unit="g" name="fast-action yeast" calories="0" fat="1.5"/>.
         Make a well in the middle and pour in the milk mixture and
-        <Dairy Quantity="1" Name="eggs" Process="beaten" Calories="0" Fat="1.5"/>.
+        <dairy quantity="1" name="eggs" process="beaten" calories="0" fat="1.5"/>.
         Mix to form a sticky dough, then knead for about 10 minutes until smooth
         and elastic. Put the dough into a lightly greased bowl and cover with cling
         film lightly coated with a little
-        <Check Name="oil" Calories="0" Fat="1.5"/>.
+        <check name="oil" calories="0" fat="1.5"/>.
         Leave in a warm place for about 1 hour, until doubled in size.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Knock back the dough and divide into 12 equal portions. Cover the pieces with
         oiled cling film while shaping. Roll each piece into a 30cm strand, then roll
         each end into the middle to form an S-shape. Place on a parchment-lined baking
         tray. Cover with oiled cling film and prove until almost doubled in size.
         If making ahead, keep the dough in the fridge overnight and bake in the
         morning. While the buns prove, heat the oven to 200C/180C fan/gas 6.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         When ready to bake, brush the buns with extra
-        <Dairy Name="eggs" Process="beaten" Calories="0" Fat="1.5"/>
+        <dairy name="eggs" process="beaten" calories="0" fat="1.5"/>
         and press a currant from the
-        <Grocery Quantity="24" Name="currants" Calories="0" Fat="1.5"/>
+        <grocery quantity="24" name="currants" calories="0" fat="1.5"/>
         into the centre of each spiral. Bake for about 15 minutes, then allow to
         cool before serving. These are best eaten on the day they are made and will
         keep for a couple of days.
-      </Stage>
-    </Recipe>
-    <Recipe Title="Joe's Biscuits" Meals="">
-      <Ingredients>
-        <Item Quantity="110" Unit="g" Name="plain flour" Calories="400.40000000000003"/>
-        <Item Quantity="110" Unit="g" Name="plain flour" Calories="400.40000000000003"/>
-        <Item Quantity="110" Unit="g" Name="oats" Calories="427.90000000000003"/>
-        <Item Quantity="30" Unit="g" Name="sugar" Calories="116.1"/>
-        <Item Quantity="30" Unit="g" Name="butter" Calories="215.1"/>
-      </Ingredients>
-      <Stage>
+      </stage>
+    </recipe>
+    <recipe title="Joe's Biscuits" meals="">
+      <ingredients>
+        <item quantity="110" unit="g" name="plain flour" calories="400.40000000000003"/>
+        <item quantity="110" unit="g" name="plain flour" calories="400.40000000000003"/>
+        <item quantity="110" unit="g" name="oats" calories="427.90000000000003"/>
+        <item quantity="30" unit="g" name="sugar" calories="116.1"/>
+        <item quantity="30" unit="g" name="butter" calories="215.1"/>
+      </ingredients>
+      <stage>
         In a
         mixing bowl
         mix together
-        <Grocery Name="plain flour" Quantity="110" Unit="g" Calories="400.40000000000003" Fat="1.5"/>,
-        <Grocery Name="plain flour" Quantity="110" Unit="g" Calories="400.40000000000003" Fat="1.5"/>,
-        <Grocery Name="oats" Quantity="110" Unit="g" Calories="427.90000000000003" Fat="1.5"/>
+        <grocery name="plain flour" quantity="110" unit="g" calories="400.40000000000003" fat="1.5"/>,
+        <grocery name="plain flour" quantity="110" unit="g" calories="400.40000000000003" fat="1.5"/>,
+        <grocery name="oats" quantity="110" unit="g" calories="427.90000000000003" fat="1.5"/>
         and
-        <Grocery Name="sugar" Quantity="30" Unit="g" Calories="116.1" Fat="1.5"/>.
-      </Stage>
-      <Stage>
+        <grocery name="sugar" quantity="30" unit="g" calories="116.1" fat="1.5"/>.
+      </stage>
+      <stage>
         Rub in
-        <Dairy Name="butter" Quantity="30" Unit="g" Calories="215.1" Fat="1.5"/>.
-      </Stage>
-      <Stage/>
-    </Recipe>
-  </Menu>
-  <Menu Title="Pålegg">
-    <RecipeList>
-      <Title MealsLabel="0">Humous</Title>
-      <Title MealsLabel="0">Brown Cheese</Title>
-    </RecipeList>
-    <ShoppingLists>
-      <Shopping Title="Vegetables"/>
-      <Shopping Title="Groceries"/>
-      <Shopping Title="Meat"/>
-      <Shopping Title="Dairy"/>
-      <Shopping Title="Check"/>
-      <Shopping Title="Extra Vegetables"/>
-    </ShoppingLists>
-    <Recipe Title="Humous" Meals="">
-      <Ingredients/>
-      <Stage/>
-    </Recipe>
-    <Recipe Title="Brown Cheese" Meals="">
-      <Ingredients/>
-      <Stage/>
-    </Recipe>
-  </Menu>
-</Book>
+        <dairy name="butter" quantity="30" unit="g" calories="215.1" fat="1.5"/>.
+      </stage>
+      <stage/>
+    </recipe>
+  </menu>
+  <menu title="Pålegg">
+    <recipeList>
+      <title mealsLabel="0">Humous</title>
+      <title mealsLabel="0">Brown Cheese</title>
+    </recipeList>
+    <shoppingLists>
+      <shopping title="Vegetables"/>
+      <shopping title="Groceries"/>
+      <shopping title="Meat"/>
+      <shopping title="Dairy"/>
+      <shopping title="Check"/>
+      <shopping title="Extra Vegetables"/>
+    </shoppingLists>
+    <recipe title="Humous" meals="">
+      <ingredients/>
+      <stage/>
+    </recipe>
+    <recipe title="Brown Cheese" meals="">
+      <ingredients/>
+      <stage/>
+    </recipe>
+  </menu>
+</book>

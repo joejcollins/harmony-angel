@@ -16,7 +16,7 @@ def update_schema(ingredients: list[dict[str, str]]) -> None:
     """Write a CookML schema containing the database ingredient types."""
     parser = etree.XMLParser(remove_blank_text=False, resolve_entities=False)
     with as_file(
-        REFINE_ASSETS_DIR.joinpath("CookMLNoIngredients.xsd")
+        REFINE_ASSETS_DIR.joinpath("cookMLNoIngredients.xsd")
     ) as asset_path:
         schema = etree.parse(str(asset_path), parser)
     namespaces = {"xsd": XSD_NAMESPACE}

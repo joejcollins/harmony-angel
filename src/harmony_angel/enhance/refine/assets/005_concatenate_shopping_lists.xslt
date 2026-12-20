@@ -15,24 +15,24 @@
   Add up the shopping list items and concatenate the meal labels,
   so the shopping lists are slightly shorter.
 	-->
-  <xsl:template match="Shopping">
-    <Shopping Title="{@Title}">
-      <xsl:for-each select="Item">
-        <xsl:variable name="key" select="@Name" />
-        <xsl:if test="not(preceding-sibling::Item[@Name=$key])">
-          <Item Name="{@Name}"  Unit="{@Unit}">
-            <xsl:for-each select="../Item[@Name=$key]">
-              <Quantity>
-                <xsl:value-of select="@Quantity"/>
-              </Quantity>
-              <MealsLabel>
-                <xsl:value-of select="@MealsLabel"/>
-              </MealsLabel>
+  <xsl:template match="shopping">
+    <shopping title="{@title}">
+      <xsl:for-each select="item">
+        <xsl:variable name="key" select="@name" />
+        <xsl:if test="not(preceding-sibling::item[@name=$key])">
+          <item name="{@name}"  unit="{@unit}">
+            <xsl:for-each select="../item[@name=$key]">
+              <quantity>
+                <xsl:value-of select="@quantity"/>
+              </quantity>
+              <mealsLabel>
+                <xsl:value-of select="@mealsLabel"/>
+              </mealsLabel>
             </xsl:for-each>
-          </Item>
+          </item>
         </xsl:if>
       </xsl:for-each>
-    </Shopping>
+    </shopping>
   </xsl:template>
 
 </xsl:stylesheet>

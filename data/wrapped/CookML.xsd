@@ -13,90 +13,90 @@
 				1. a Russian Doll design is used for messaging schemas.
 		</xsd:documentation>
   </xsd:annotation>
-  <xsd:element name="Book">
+  <xsd:element name="book">
     <xsd:annotation>
       <xsd:documentation>A message structure cook books.</xsd:documentation>
     </xsd:annotation>
     <xsd:complexType>
       <xsd:sequence>
-        <xsd:element name="Menu" minOccurs="0" maxOccurs="unbounded">
+        <xsd:element name="menu" minOccurs="0" maxOccurs="unbounded">
           <xsd:complexType>
             <xsd:sequence>
-              <xsd:element name="Recipe" minOccurs="1" maxOccurs="unbounded">
+              <xsd:element name="recipe" minOccurs="1" maxOccurs="unbounded">
                 <xsd:complexType mixed="true">
                   <xsd:sequence>
-                    <xsd:element name="Index" minOccurs="0" maxOccurs="unbounded">
+                    <xsd:element name="index" minOccurs="0" maxOccurs="unbounded">
                       <xsd:complexType mixed="true">
                         <xsd:sequence>
-                          <xsd:element name="Sub" type="xsd:string" minOccurs="0"/>
+                          <xsd:element name="sub" type="xsd:string" minOccurs="0"/>
                         </xsd:sequence>
                       </xsd:complexType>
                     </xsd:element>
-                    <xsd:element name="Stage" minOccurs="1" maxOccurs="unbounded">
+                    <xsd:element name="stage" minOccurs="1" maxOccurs="unbounded">
                       <xsd:complexType mixed="true">
                         <xsd:sequence minOccurs="0">
                           <xsd:choice maxOccurs="unbounded">
-                            <xsd:element name="Staple" minOccurs="0" maxOccurs="unbounded">
+                            <xsd:element name="staple" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Name" form="unqualified" type="Staple"/>
+                                <xsd:attribute name="name" form="unqualified" type="Staple"/>
                               </xsd:complexType>
                             </xsd:element>
-                            <xsd:element name="Temperature" minOccurs="0" maxOccurs="unbounded">
+                            <xsd:element name="temperature" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Level" form="unqualified" type="Temperature"/>
+                                <xsd:attribute name="level" form="unqualified" type="Temperature"/>
                               </xsd:complexType>
                             </xsd:element>
-                            <xsd:element name="Utensil" minOccurs="0" maxOccurs="unbounded">
+                            <xsd:element name="utensil" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Name" form="unqualified" type="Utensil"/>
+                                <xsd:attribute name="name" form="unqualified" type="Utensil"/>
                               </xsd:complexType>
                             </xsd:element>
-                            <xsd:element name="Check" minOccurs="0" maxOccurs="unbounded">
+                            <xsd:element name="check" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float"/>
-                                <xsd:attribute name="Unit" form="unqualified" type="Unit"/>
-                                <xsd:attribute name="Name" form="unqualified" type="Check"/>
-                                <xsd:attribute name="Process" form="unqualified" type="Process"/>
+                                <xsd:attribute name="quantity" form="unqualified" type="xsd:float"/>
+                                <xsd:attribute name="unit" form="unqualified" type="Unit"/>
+                                <xsd:attribute name="name" form="unqualified" type="Check"/>
+                                <xsd:attribute name="process" form="unqualified" type="Process"/>
                               </xsd:complexType>
                             </xsd:element>
-                            <xsd:element name="Dairy" minOccurs="0" maxOccurs="unbounded">
+                            <xsd:element name="dairy" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float"/>
-                                <xsd:attribute name="Unit" form="unqualified" type="Unit"/>
-                                <xsd:attribute name="Name" form="unqualified" type="Dairy"/>
-                                <xsd:attribute name="Process" form="unqualified" type="Process"/>
+                                <xsd:attribute name="quantity" form="unqualified" type="xsd:float"/>
+                                <xsd:attribute name="unit" form="unqualified" type="Unit"/>
+                                <xsd:attribute name="name" form="unqualified" type="Dairy"/>
+                                <xsd:attribute name="process" form="unqualified" type="Process"/>
                               </xsd:complexType>
                             </xsd:element>
-                            <xsd:element name="Grocery" minOccurs="0" maxOccurs="unbounded">
+                            <xsd:element name="grocery" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float"/>
-                                <xsd:attribute name="Unit" form="unqualified" type="Unit"/>
-                                <xsd:attribute name="Name" form="unqualified" type="Grocery"/>
-                                <xsd:attribute name="Process" form="unqualified" type="Process"/>
+                                <xsd:attribute name="quantity" form="unqualified" type="xsd:float"/>
+                                <xsd:attribute name="unit" form="unqualified" type="Unit"/>
+                                <xsd:attribute name="name" form="unqualified" type="Grocery"/>
+                                <xsd:attribute name="process" form="unqualified" type="Process"/>
                               </xsd:complexType>
                             </xsd:element>
-                            <xsd:element name="Meat" minOccurs="0" maxOccurs="unbounded">
+                            <xsd:element name="meat" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float"/>
-                                <xsd:attribute name="Unit" form="unqualified" type="Unit"/>
-                                <xsd:attribute name="Name" form="unqualified" type="Meat"/>
-                                <xsd:attribute name="Process" form="unqualified" type="Process"/>
+                                <xsd:attribute name="quantity" form="unqualified" type="xsd:float"/>
+                                <xsd:attribute name="unit" form="unqualified" type="Unit"/>
+                                <xsd:attribute name="name" form="unqualified" type="Meat"/>
+                                <xsd:attribute name="process" form="unqualified" type="Process"/>
                               </xsd:complexType>
                             </xsd:element>
-                            <xsd:element name="Vegetable" minOccurs="0" maxOccurs="unbounded">
+                            <xsd:element name="vegetable" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float"/>
-                                <xsd:attribute name="Unit" form="unqualified" type="Unit"/>
-                                <xsd:attribute name="Name" form="unqualified" type="Vegetable"/>
-                                <xsd:attribute name="Process" form="unqualified" type="Process"/>
+                                <xsd:attribute name="quantity" form="unqualified" type="xsd:float"/>
+                                <xsd:attribute name="unit" form="unqualified" type="Unit"/>
+                                <xsd:attribute name="name" form="unqualified" type="Vegetable"/>
+                                <xsd:attribute name="process" form="unqualified" type="Process"/>
                               </xsd:complexType>
                             </xsd:element>
-                            <xsd:element name="Water" minOccurs="0" maxOccurs="unbounded">
+                            <xsd:element name="water" minOccurs="0" maxOccurs="unbounded">
                               <xsd:complexType>
-                                <xsd:attribute name="Quantity" form="unqualified" type="xsd:float"/>
-                                <xsd:attribute name="Unit" form="unqualified" type="Unit"/>
-                                <xsd:attribute name="Name" form="unqualified" type="Water"/>
-                                <xsd:attribute name="Process" form="unqualified" type="Process"/>
+                                <xsd:attribute name="quantity" form="unqualified" type="xsd:float"/>
+                                <xsd:attribute name="unit" form="unqualified" type="Unit"/>
+                                <xsd:attribute name="name" form="unqualified" type="Water"/>
+                                <xsd:attribute name="process" form="unqualified" type="Process"/>
                               </xsd:complexType>
                             </xsd:element>
                           </xsd:choice>
@@ -104,16 +104,16 @@
                       </xsd:complexType>
                     </xsd:element>
                   </xsd:sequence>
-                  <xsd:attribute name="Title" form="unqualified" type="xsd:string"/>
-                  <xsd:attribute name="Meals" type="Meals"/>
+                  <xsd:attribute name="title" form="unqualified" type="xsd:string"/>
+                  <xsd:attribute name="meals" type="Meals"/>
                 </xsd:complexType>
               </xsd:element>
             </xsd:sequence>
-            <xsd:attribute name="Title" form="unqualified" type="xsd:string"/>
+            <xsd:attribute name="title" form="unqualified" type="xsd:string"/>
           </xsd:complexType>
         </xsd:element>
       </xsd:sequence>
-      <xsd:attribute name="Title" form="unqualified" type="xsd:string"/>
+      <xsd:attribute name="title" form="unqualified" type="xsd:string"/>
     </xsd:complexType>
   </xsd:element>
   <!-- Global Definitions -->

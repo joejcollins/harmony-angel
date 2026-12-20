@@ -1,1290 +1,1290 @@
-﻿<Book xmlns="https://joejcollins.github.io/CookML.xsd">
-  <Menu Title="Spare Recipes">
+﻿<book xmlns="https://joejcollins.github.io/CookML.xsd">
+  <menu title="Spare Recipes">
 
-    <Recipe Title="Onion pizza" Meals="2">
-      <Index>
-        Pizza<Sub>Onion</Sub>
-      </Index>
-      <Stage>
-        In a <Utensil Name="wok" /> slowly fry
-        <Vegetable Quantity="1000" Unit="g" Name="onions" Process="chopped"/>
+    <recipe title="Onion pizza" meals="2">
+      <index>
+        Pizza<sub>Onion</sub>
+      </index>
+      <stage>
+        In a <utensil name="wok" /> slowly fry
+        <vegetable quantity="1000" unit="g" name="onions" process="chopped"/>
         and
-        <Vegetable Quantity="2" Unit="cloves" Name="garlic" Process="crushed"/>
+        <vegetable quantity="2" unit="cloves" name="garlic" process="crushed"/>
         in
-        <Check Quantity="3" Unit="tbsp" Name="oil" />
+        <check quantity="3" unit="tbsp" name="oil" />
         until brown.
-      </Stage>
-      <Stage>
-        Spread on <Grocery Quantity="2" Name="pizza bases" />
+      </stage>
+      <stage>
+        Spread on <grocery quantity="2" name="pizza bases" />
         then sprinkle with
-        <Grocery Quantity="200" Unit="g" Name="pitted olives" />,
-        <Grocery Quantity="100" Unit="g" Name="anchovy fillets" />
+        <grocery quantity="200" unit="g" name="pitted olives" />,
+        <grocery quantity="100" unit="g" name="anchovy fillets" />
         and
-        <Check Quantity="1" Unit="tsp" Name="mixed herbs" />.
-        Bake <Temperature Level="high" /> 20 minutes.
-      </Stage>
-    </Recipe>
+        <check quantity="1" unit="tsp" name="mixed herbs" />.
+        Bake <temperature level="high" /> 20 minutes.
+      </stage>
+    </recipe>
 
-    <Recipe Title="Okonomiyaki (untested)" Meals="2">
-      <Stage>
-        In a <Utensil Name="wok"/>
-        (in <Check Quantity="3" Name="oil" Unit="tbsp" />)
+    <recipe title="Okonomiyaki (untested)" meals="2">
+      <stage>
+        In a <utensil name="wok"/>
+        (in <check quantity="3" name="oil" unit="tbsp" />)
         fry
-        <Vegetable Quantity="200" Unit="g" Name="onions" Process="sliced"/>
+        <vegetable quantity="200" unit="g" name="onions" process="sliced"/>
         and
-        <Vegetable Quantity="3" Unit="cm" Name="ginger" Process="grated"/>
+        <vegetable quantity="3" unit="cm" name="ginger" process="grated"/>
         until the onions brown.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Check Quantity="1" Unit="cube" Name="stock" Process="crumbled"/>
+        <check quantity="1" unit="cube" name="stock" process="crumbled"/>
         and
-        <Water Quantity="100" Unit="ml" Name="boiling water"/>
+        <water quantity="100" unit="ml" name="boiling water"/>
         then cool.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         In a bowl mix
-        <Dairy Quantity="2" Name="eggs" Process="beaten"/>,
-        <Check Quantity="100" Unit="g" Name="flour"/>
+        <dairy quantity="2" name="eggs" process="beaten"/>,
+        <check quantity="100" unit="g" name="flour"/>
         and the cooled stock.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Vegetable Quantity="50" Unit="g" Name="potatoes" Process="grated" />,
-        <Vegetable Quantity="300" Unit="g" Name="cabbage" Process="shredded"/>,
+        <vegetable quantity="50" unit="g" name="potatoes" process="grated" />,
+        <vegetable quantity="300" unit="g" name="cabbage" process="shredded"/>,
         and
-        <Dairy Quantity="2" Name="eggs" />.
+        <dairy quantity="2" name="eggs" />.
         and fry as pancakes.
         Half way through make a dip in the pancakes and break in
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Serve with
-        <Vegetable Quantity="50" Unit="g" Name="spring onions" Process="chopped"/>,
-        <Grocery Name="mayonnaise"/>
+        <vegetable quantity="50" unit="g" name="spring onions" process="chopped"/>,
+        <grocery name="mayonnaise"/>
         and
-        <Check Name="lime pickle"/>.
-      </Stage>
-    </Recipe>
+        <check name="lime pickle"/>.
+      </stage>
+    </recipe>
 
-    <Recipe Title="Hangover Noodles" Meals="1">
-      <Stage>
-        In a <Utensil Name="pan" />
+    <recipe title="Hangover Noodles" meals="1">
+      <stage>
+        In a <utensil name="pan" />
         put
-        <Grocery Quantity="200" Unit="g" Name="noodles"/>,
-        <Vegetable Quantity="400" Unit="g" Name="broccoli" Process="flourettes"/>
-        <Vegetable Quantity="400" Unit="g" Name="chinese cabbage" Process="sliced"/>
-        <Vegetable Quantity="200" Unit="g" Name="mange tout" Process="halved"/>
-        pour on <Water Quantity="800" Unit="ml" Name="boiling water"/>,
+        <grocery quantity="200" unit="g" name="noodles"/>,
+        <vegetable quantity="400" unit="g" name="broccoli" process="flourettes"/>
+        <vegetable quantity="400" unit="g" name="chinese cabbage" process="sliced"/>
+        <vegetable quantity="200" unit="g" name="mange tout" process="halved"/>
+        pour on <water quantity="800" unit="ml" name="boiling water"/>,
         cover and simmer for 5 minutes, then drain.
-      </Stage>
-      <Stage>
-        In a <Utensil Name="bowl"/> mix
-        <Vegetable Quantity="2" Unit="cloves" Name="garlic" Process="crushed"/>,
-        <Vegetable Quantity="3" Unit="cm" Name="ginger" Process="grated"/>,
-        <Check Quantity="2" Unit="tbsp" Name="soy sauce" />,
-        <Check Quantity="3" Unit="tbsp" Name="sesame oil" /> and
-        <Check Quantity="3" Unit="tbsp" Name="wine vinegar" />.
-      </Stage>
-      <Stage>
-        In a <Utensil Name="frying"/> fry
-        <Dairy Quantity="2" Name="eggs" />
+      </stage>
+      <stage>
+        In a <utensil name="bowl"/> mix
+        <vegetable quantity="2" unit="cloves" name="garlic" process="crushed"/>,
+        <vegetable quantity="3" unit="cm" name="ginger" process="grated"/>,
+        <check quantity="2" unit="tbsp" name="soy sauce" />,
+        <check quantity="3" unit="tbsp" name="sesame oil" /> and
+        <check quantity="3" unit="tbsp" name="wine vinegar" />.
+      </stage>
+      <stage>
+        In a <utensil name="frying"/> fry
+        <dairy quantity="2" name="eggs" />
         in
-        <Check Quantity="1" Unit="tbsp" Name="sesame oil" />.
-      </Stage>
-      <Stage>
+        <check quantity="1" unit="tbsp" name="sesame oil" />.
+      </stage>
+      <stage>
         Toss the noodles in the soy sauce dressing.
         Serve with fried eggs on top.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Jungle Noodles" Meals="1">
-      <Stage>
-        <Staple Name="noodles"/>
-      </Stage>
-      <Stage>
+    <recipe title="Jungle Noodles" meals="1">
+      <stage>
+        <staple name="noodles"/>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="120" Unit="g" Name="can sardines" Process="mashed"/>
+        <grocery quantity="120" unit="g" name="can sardines" process="mashed"/>
         and
-        <Check Quantity="1" Unit="tsp" Name="soy sauce" />.
-      </Stage>
-    </Recipe>
+        <check quantity="1" unit="tsp" name="soy sauce" />.
+      </stage>
+    </recipe>
 
-    <Recipe Title="Aubergine and chickpeas" Meals="2">
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="700" Unit="g" Name="onions" Process="chopped"/> in
-        <Grocery Quantity="7" Unit="tbsp" Name="oil" />
+    <recipe title="Aubergine and chickpeas" meals="2">
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="700" unit="g" name="onions" process="chopped"/> in
+        <grocery quantity="7" unit="tbsp" name="oil" />
         until soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Vegetable Quantity="1000" Unit="g" Name="aubergine" Process="cubed"/>
+        <vegetable quantity="1000" unit="g" name="aubergine" process="cubed"/>
         and fry until aubergines are done.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="400" Unit="g" Name="canned ckickpeas" Process="drained"/>,
-        <Grocery Quantity="400" Unit="g" Name="canned tomatoes" Process="chopped"/>
+        <grocery quantity="400" unit="g" name="canned ckickpeas" process="drained"/>,
+        <grocery quantity="400" unit="g" name="canned tomatoes" process="chopped"/>
         and
-        <Grocery Quantity="1" Unit="" Name="stock cube" Process="crumbled"/>.
-        Put in <Utensil Name="casserole" /> and bake \med 40 minutes.
-      </Stage>
-      <Stage>
-        <Staple Name="white rice" />
-      </Stage>
-    </Recipe>
+        <grocery quantity="1" unit="" name="stock cube" process="crumbled"/>.
+        Put in <utensil name="casserole" /> and bake \med 40 minutes.
+      </stage>
+      <stage>
+        <staple name="white rice" />
+      </stage>
+    </recipe>
 
-    <Recipe Title="Mackerell Hash" Meals="2">
-      <Stage>
-        In a <Utensil Name="pan" /> boil
-        <Vegetable Quantity="1000" Unit="g" Name="potatoes" Process="diced" />
+    <recipe title="Mackerell Hash" meals="2">
+      <stage>
+        In a <utensil name="pan" /> boil
+        <vegetable quantity="1000" unit="g" name="potatoes" process="diced" />
         until done,
         then drain.
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> heat
-        <Check Quantity="3" Unit="tbsp" Name="oil" />
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> heat
+        <check quantity="3" unit="tbsp" name="oil" />
         and
-        <Check Quantity="1" Unit="tbsp" Name="mustard seeds" />
+        <check quantity="1" unit="tbsp" name="mustard seeds" />
         until they start to pop.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Vegetable Quantity="300" Unit="g" Name="red pepper" Process="sliced"/>,
-        <Vegetable Quantity="300" Unit="g" Name="mushrooms" Process="sliced"/>,
-        <Vegetable Quantity="250" Unit="g" Name="can mackerel" Process="chopped"/>
+        <vegetable quantity="300" unit="g" name="red pepper" process="sliced"/>,
+        <vegetable quantity="300" unit="g" name="mushrooms" process="sliced"/>,
+        <vegetable quantity="250" unit="g" name="can mackerel" process="chopped"/>
         and
-        <Vegetable Quantity="400" Unit="g" Name="onions" Process="chopped"/>
+        <vegetable quantity="400" unit="g" name="onions" process="chopped"/>
         and fry until done.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in the potatoes
         and warm through.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Garlic beans" Meals="1">
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="3" Unit="cloves" Name="garlic" Process="crushed"/>
+    <recipe title="Garlic beans" meals="1">
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="3" unit="cloves" name="garlic" process="crushed"/>
         in
-        <Check Quantity="1" Unit="tbsp" Name="oil" />
+        <check quantity="1" unit="tbsp" name="oil" />
         until soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="400" Unit="g" Name="can baked beans" />
+        <grocery quantity="400" unit="g" name="can baked beans" />
         and warm through.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Serve with
-        <Grocery Quantity="4" Unit="" Name="pita bread" Process="warmed"/>.
-      </Stage>
-    </Recipe>
+        <grocery quantity="4" unit="" name="pita bread" process="warmed"/>.
+      </stage>
+    </recipe>
 
-    <Recipe Title="Tomato spaghetti" Meals="2">
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="300" Unit="g" Name="onions" Process="chopped"/>
+    <recipe title="Tomato spaghetti" meals="2">
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="300" unit="g" name="onions" process="chopped"/>
         and
-        <Vegetable Quantity="3" Unit="cloves" Name="garlic" Process="crushed"/>
+        <vegetable quantity="3" unit="cloves" name="garlic" process="crushed"/>
         in
-        <Check Quantity="3" Unit="tbsp" Name="oil" />
+        <check quantity="3" unit="tbsp" name="oil" />
         for 1 minute.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="400" Unit="g" Name="can tomatoes"/>
-        <Grocery Quantity="2" Unit="tsp" Name="sugar" />,
-        the juice of <Vegetable Quantity="1" Unit="" Name="lemon" />,
-        <Check Quantity="1" Unit="tsp" Name="basil" />
+        <grocery quantity="400" unit="g" name="can tomatoes"/>
+        <grocery quantity="2" unit="tsp" name="sugar" />,
+        the juice of <vegetable quantity="1" unit="" name="lemon" />,
+        <check quantity="1" unit="tsp" name="basil" />
         and simmer for 30 minutes.
-      </Stage>
-      <Stage>
-        <Staple Name="spaghetti"/>
-      </Stage>
-    </Recipe>
+      </stage>
+      <stage>
+        <staple name="spaghetti"/>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Peas and bacon" Meals="1">
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="200" Unit="g" Name="onions" Process="chopped"/>,
-        <Meat Quantity="250" Unit="g" Name="bacon" Process="chopped"/>
+    <recipe title="Peas and bacon" meals="1">
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="200" unit="g" name="onions" process="chopped"/>,
+        <meat quantity="250" unit="g" name="bacon" process="chopped"/>
         in
-        <Grocery Quantity="1" Unit="tbsp" Name="oil" />
+        <grocery quantity="1" unit="tbsp" name="oil" />
         until browned.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Vegetable Quantity="800" Unit="g" Name="frozen peas" />
+        <vegetable quantity="800" unit="g" name="frozen peas" />
         and warm through.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Curry Ethiopian style" Meals="2">
-      <Stage>
-        <Staple Name="rice brown"/>
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="200" Unit="g" Name="onions" Process="chopped"/>
+    <recipe title="Curry Ethiopian style" meals="2">
+      <stage>
+        <staple name="rice brown"/>
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="200" unit="g" name="onions" process="chopped"/>
         and
-        <Vegetable Quantity="2" Unit="cloves" Name="garlic" Process="crushed"/>
+        <vegetable quantity="2" unit="cloves" name="garlic" process="crushed"/>
         in
-        <Check Quantity="2" Unit="tbsp" Name="oil" />
+        <check quantity="2" unit="tbsp" name="oil" />
         until brown.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Check Quantity="1" Unit="tsp" Name="paprika" />,
-        <Check Quantity="2" Unit="tbsp" Name="curry powder" />,
-        <Grocery Quantity="300" Unit="g" Name="red lentils" />
+        <check quantity="1" unit="tsp" name="paprika" />,
+        <check quantity="2" unit="tbsp" name="curry powder" />,
+        <grocery quantity="300" unit="g" name="red lentils" />
         and
-        <Water Quantity="1000" Unit="ml" Name="cold water" />
+        <water quantity="1000" unit="ml" name="cold water" />
         and simmer for 30 minutes.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Check Quantity="2" Unit="tbsp" Name="wine vinegar" />
+        <check quantity="2" unit="tbsp" name="wine vinegar" />
         and simmer for 5 minutes.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Tagliatelli and bacon" Meals="1">
-      <Stage>
-        <Staple Name="tagliatelli"/>
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Meat Quantity="50" Unit="g" Name="bacon" Process="chopped"/>
+    <recipe title="Tagliatelli and bacon" meals="1">
+      <stage>
+        <staple name="tagliatelli"/>
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> fry
+        <meat quantity="50" unit="g" name="bacon" process="chopped"/>
         without oil until brown.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Dairy Quantity="100" Unit="ml" Name="double cream" />,
+        <dairy quantity="100" unit="ml" name="double cream" />,
         warm
         and
         then add the drained pasta.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Warm and sprinkle with
-        <Grocery Quantity="50" Unit="g" Name="grated parmesan" />.
-      </Stage>
-    </Recipe>
+        <grocery quantity="50" unit="g" name="grated parmesan" />.
+      </stage>
+    </recipe>
 
-    <Recipe Title="Vegetable and butter bean pie" Meals="2">
-      <Stage>
-        <Staple Name="baked potatoes"/>
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="200" Unit="g" Name="onions" Process="chopped"/>,
-        <Vegetable Quantity="400" Unit="g" Name="carrots" Process="sliced"/>,
-        <Vegetable Quantity="400" Unit="g" Name="leeks" Process="sliced"/>,
-        <Vegetable Quantity="150" Unit="g" Name="mushrooms" Process="sliced"/>
+    <recipe title="Vegetable and butter bean pie" meals="2">
+      <stage>
+        <staple name="baked potatoes"/>
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="200" unit="g" name="onions" process="chopped"/>,
+        <vegetable quantity="400" unit="g" name="carrots" process="sliced"/>,
+        <vegetable quantity="400" unit="g" name="leeks" process="sliced"/>,
+        <vegetable quantity="150" unit="g" name="mushrooms" process="sliced"/>
         in
-        <Check Quantity="3" Unit="tbsp" Name="oil" />
+        <check quantity="3" unit="tbsp" name="oil" />
         until soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="400" Unit="g" Name="can butter beans" Process="drained"/>,
-        <Grocery Quantity="400" Unit="g" Name="can tomatoes" Process="chopped"/>,
-        <Check Quantity="1" Unit="tsp" Name="mixed herbs" />,
-        <Check Quantity="1" Unit="tbsp" Name="flour" />,
-        <Check Quantity="2" Name="stock cube" Process="crumbled"/>
+        <grocery quantity="400" unit="g" name="can butter beans" process="drained"/>,
+        <grocery quantity="400" unit="g" name="can tomatoes" process="chopped"/>,
+        <check quantity="1" unit="tsp" name="mixed herbs" />,
+        <check quantity="1" unit="tbsp" name="flour" />,
+        <check quantity="2" name="stock cube" process="crumbled"/>
         and
-        <Water Quantity="2" Unit="tbsp" Name="water cold" />
+        <water quantity="2" unit="tbsp" name="water cold" />
         and warm through.
-      </Stage>
-      <Stage>
-        Put in a <Utensil Name="casserole" />
+      </stage>
+      <stage>
+        Put in a <utensil name="casserole" />
         and
         cover with
-        <Grocery Quantity="1" Unit="pack" Name="flakey pastry" Process="rolled"/>
+        <grocery quantity="1" unit="pack" name="flakey pastry" process="rolled"/>
         and
         bake \med for 30 minutes.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Coconut chickpeas" Meals="2">
-      <Stage>
-        <Staple Name="rice brown"/>
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="200" Unit="g" Name="onions" Process="chopped"/>
+    <recipe title="Coconut chickpeas" meals="2">
+      <stage>
+        <staple name="rice brown"/>
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="200" unit="g" name="onions" process="chopped"/>
         in
-        <Check Quantity="2" Unit="tbsp" Name="oil" />
+        <check quantity="2" unit="tbsp" name="oil" />
         until soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="400" Unit="g" Name="can chickpeas" Process="undrained"/> (mashed),
-        <Vegetable Quantity="300" Unit="g" Name="tomatoes" Process="chopped"/>,
-        <Check Quantity="1" Unit="tsp" Name="ground coriander" />,
-        <Check Quantity="2" Unit="tsp" Name="ground turmeric" />,
-        <Check Quantity="50" Unit="g" Name="creamed coconut" Process="crumbled"/>
+        <grocery quantity="400" unit="g" name="can chickpeas" process="undrained"/> (mashed),
+        <vegetable quantity="300" unit="g" name="tomatoes" process="chopped"/>,
+        <check quantity="1" unit="tsp" name="ground coriander" />,
+        <check quantity="2" unit="tsp" name="ground turmeric" />,
+        <check quantity="50" unit="g" name="creamed coconut" process="crumbled"/>
         and
-        <Check Quantity="1" Unit="tsp" Name="chilli powder" />
+        <check quantity="1" unit="tsp" name="chilli powder" />
         and simmer for 10 minutes.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Meat and potatoes Mexican style" Meals="2">
-      <Stage>
-        In a <Utensil Name="wok" /> mix
-        <Meat Quantity="400" Unit="g" Name="minced meat" />,
-        <Vegetable Quantity="400" Unit="g" Name="onions" Process="chopped"/>
-        <Vegetable Quantity="150" Unit="g" Name="red peppers" Process="chopped"/>
+    <recipe title="Meat and potatoes Mexican style" meals="2">
+      <stage>
+        In a <utensil name="wok" /> mix
+        <meat quantity="400" unit="g" name="minced meat" />,
+        <vegetable quantity="400" unit="g" name="onions" process="chopped"/>
+        <vegetable quantity="150" unit="g" name="red peppers" process="chopped"/>
         and
-        <Vegetable Quantity="1" Unit="clove" Name="garlic" Process="crushed"/>
+        <vegetable quantity="1" unit="clove" name="garlic" process="crushed"/>
         and fry until done.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="400" Unit="g" Name="can tomatoes" Process="chopped"/>,
-        <Grocery Quantity="200" Unit="g" Name="can sweetcorn" Process="drained"/>,
-        <Check Quantity="1" Unit="tbsp" Name="honey" />
+        <grocery quantity="400" unit="g" name="can tomatoes" process="chopped"/>,
+        <grocery quantity="200" unit="g" name="can sweetcorn" process="drained"/>,
+        <check quantity="1" unit="tbsp" name="honey" />
         and
-        <Vegetable Quantity="2" Name="red chillis" Process="chopped"/>.
-      </Stage>
-      <Stage>
-        Put in a <Utensil Name="casserole" />
+        <vegetable quantity="2" name="red chillis" process="chopped"/>.
+      </stage>
+      <stage>
+        Put in a <utensil name="casserole" />
         and cover with a layer of
-        <Vegetable Quantity="1000" Unit="g" Name="potatoes" Process="sliced"/>
+        <vegetable quantity="1000" unit="g" name="potatoes" process="sliced"/>
         and sprinkle with
-        <Dairy Quantity="50" Unit="g" Name="cheese" Process="grated"/>.
+        <dairy quantity="50" unit="g" name="cheese" process="grated"/>.
         Cover and bake \med for 50 minutes.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Cashew curry" Meals="2">
-      <Stage>
-        <Staple Name="rice brown"/>
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="400" Unit="g" Name="onions" Process="sliced"/>
+    <recipe title="Cashew curry" meals="2">
+      <stage>
+        <staple name="rice brown"/>
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="400" unit="g" name="onions" process="sliced"/>
         and
-        <Vegetable Quantity="3" Unit="cloves" Name="garlic" Process="crushed"/>
+        <vegetable quantity="3" unit="cloves" name="garlic" process="crushed"/>
         in
-        <Check Quantity="3" Unit="tbsp" Name="oil" />
+        <check quantity="3" unit="tbsp" name="oil" />
         until soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Check Quantity="1" Unit="tbsp" Name="curry powder" />
+        <check quantity="1" unit="tbsp" name="curry powder" />
         and
-        <Grocery Quantity="250" Unit="g" Name="cashew nuts" />
+        <grocery quantity="250" unit="g" name="cashew nuts" />
         and simmer for 5 minutes.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="100" Unit="g" Name="creamed coconut" Process="crumbled"/>
+        <grocery quantity="100" unit="g" name="creamed coconut" process="crumbled"/>
         and
-        <Water Quantity="200" Unit="ml" Name="cold water" />
+        <water quantity="200" unit="ml" name="cold water" />
         and simmer for 10 minutes.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Kedgeree" Meals="2">
-      <Stage>
-        <Staple Name="rice brown"/>
-      </Stage>
-      <Stage>
+    <recipe title="Kedgeree" meals="2">
+      <stage>
+        <staple name="rice brown"/>
+      </stage>
+      <stage>
         Stir in
-        <Meat Quantity="400" Unit="g" Name="kippers" Process="chopped"/>,
-        <Dairy Quantity="25" Unit="g" Name="butter" />,
-        <Check Quantity="1" Unit="tsp" Name="mustard" />,
-        <Dairy Quantity="4" Unit="" Name="eggs" Process="soft boiled"/>
+        <meat quantity="400" unit="g" name="kippers" process="chopped"/>,
+        <dairy quantity="25" unit="g" name="butter" />,
+        <check quantity="1" unit="tsp" name="mustard" />,
+        <dairy quantity="4" unit="" name="eggs" process="soft boiled"/>
         and
-        <Check Quantity="0.5" Unit="tsp" Name="chilli powder" />.
-      </Stage>
-    </Recipe>
+        <check quantity="0.5" unit="tsp" name="chilli powder" />.
+      </stage>
+    </recipe>
 
-    <Recipe Title="Chilli bean stew" Meals="2">
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="400" Unit="g" Name="onions" Process="sliced"/>
+    <recipe title="Chilli bean stew" meals="2">
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="400" unit="g" name="onions" process="sliced"/>
         and
-        <Vegetable Quantity="4" Unit="cloves" Name="garlic" Process="crushed"/>
+        <vegetable quantity="4" unit="cloves" name="garlic" process="crushed"/>
         in
-        <Check Quantity="2" Unit="tbsp" Name="oil" />
+        <check quantity="2" unit="tbsp" name="oil" />
         until soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Vegetable Quantity="250" Unit="g" Name="celery" Process="chopped"/>
+        <vegetable quantity="250" unit="g" name="celery" process="chopped"/>
         and
-        <Vegetable Quantity="150" Unit="g" Name="red pepper" Process="chopped"/>
+        <vegetable quantity="150" unit="g" name="red pepper" process="chopped"/>
         and
         cook for 5 minutes.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="400" Unit="g" Name="can tomatoes" Process="chopped"/>,
-        <Grocery Quantity="400" Unit="g" Name="can red beans" />,
-        <Grocery Quantity="75" Unit="g" Name="tomato puree" />,
-        <Vegetable Quantity="1" Unit="" Name="green chilli" Process="chopped"/>,
-        <Check Quantity="1" Unit="cube" Name="stock" Process="crumbled"/>
+        <grocery quantity="400" unit="g" name="can tomatoes" process="chopped"/>,
+        <grocery quantity="400" unit="g" name="can red beans" />,
+        <grocery quantity="75" unit="g" name="tomato puree" />,
+        <vegetable quantity="1" unit="" name="green chilli" process="chopped"/>,
+        <check quantity="1" unit="cube" name="stock" process="crumbled"/>
         and
-        <Water Quantity="7" Unit="tbsp" Name="cold water" />.
+        <water quantity="7" unit="tbsp" name="cold water" />.
         and simmer for 5 minutes.
-      </Stage>
-      <Stage>
-        Put in a <Utensil Name="casserole" /> and layer with
-        <Vegetable Quantity="1000" Unit="g" Name="potatoes" Process="sliced"/>
+      </stage>
+      <stage>
+        Put in a <utensil name="casserole" /> and layer with
+        <vegetable quantity="1000" unit="g" name="potatoes" process="sliced"/>
         Sprinkle with
-        <Dairy Quantity="200" Unit="g" Name="cheddar cheese" Process="grated"/>.
+        <dairy quantity="200" unit="g" name="cheddar cheese" process="grated"/>.
         and bake \med for 60 minutes.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Potato and cheese bake" Meals="2">
-      <Stage>
-        In a <Utensil Name="pan" /> boil
-        <Vegetable Quantity="2000" Unit="g" Name="potatoes" Process="sliced"/>
+    <recipe title="Potato and cheese bake" meals="2">
+      <stage>
+        In a <utensil name="pan" /> boil
+        <vegetable quantity="2000" unit="g" name="potatoes" process="sliced"/>
         for 15 minutes,
         then drain.
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="800" Unit="g" Name="onions" Process="sliced"/>
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="800" unit="g" name="onions" process="sliced"/>
         and
-        <Meat Quantity="200" Unit="g" Name="bacon" Process="chopped"/>
+        <meat quantity="200" unit="g" name="bacon" process="chopped"/>
         in
-        <Check Quantity="4" Unit="tbsp" Name="oil" />
+        <check quantity="4" unit="tbsp" name="oil" />
         until bacon done.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Layer the potatoes, onions and
-        <Dairy Quantity="400" Unit="g" Name="cheese" Process="grated"/>
-        in a <Utensil Name="casserole" />
+        <dairy quantity="400" unit="g" name="cheese" process="grated"/>
+        in a <utensil name="casserole" />
         then bake \med for 30 minutes.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Peanut butter and black eyed bean stew" Meals="2">
-      <Stage>
-        <Staple Name="rice brown"/>
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" />,
-        fry, in <Check Quantity="2" Unit="tbsp" Name="oil" />
-        <Vegetable Quantity="200" Unit="g" Name="onion" Process="chopped"/>
+    <recipe title="Peanut butter and black eyed bean stew" meals="2">
+      <stage>
+        <staple name="rice brown"/>
+      </stage>
+      <stage>
+        In a <utensil name="wok" />,
+        fry, in <check quantity="2" unit="tbsp" name="oil" />
+        <vegetable quantity="200" unit="g" name="onion" process="chopped"/>
         until soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Check Quantity="2" Unit="tbsp" Name="flour" />,
-        <Grocery Quantity="400" Unit="g" Name="can black eyed beans" Process="undrained"/>,
-        <Grocery Quantity="2" Unit="tbsp" Name="peanut butter" />
+        <check quantity="2" unit="tbsp" name="flour" />,
+        <grocery quantity="400" unit="g" name="can black eyed beans" process="undrained"/>,
+        <grocery quantity="2" unit="tbsp" name="peanut butter" />
         and simmer for 5 minutes.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Vegetable Quantity="4" Unit="" Name="tomatoes" Process="chopped"/>
+        <vegetable quantity="4" unit="" name="tomatoes" process="chopped"/>
         the juice of
-        <Vegetable Quantity="1" Unit="" Name="lemon" />,
+        <vegetable quantity="1" unit="" name="lemon" />,
         and
         simmer for 15 minutes.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Vegetable crumble" Meals="2">
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="400" Unit="g" Name="onions" Process="chopped"/>,
-        <Vegetable Quantity="4" Unit="cloves" Name="garlic" Process="crushed"/>
+    <recipe title="Vegetable crumble" meals="2">
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="400" unit="g" name="onions" process="chopped"/>,
+        <vegetable quantity="4" unit="cloves" name="garlic" process="crushed"/>
         in
-        <Check Quantity="3" Unit="tbsp" Name="oil" />
+        <check quantity="3" unit="tbsp" name="oil" />
         until soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Check Quantity="3" Unit="tsp" Name="miso" />,
-        <Check Quantity="1" Unit="" Name="stock cube" Process="crumbled"/>,
-        <Water Quantity="300" Unit="ml" Name="water" />,
-        <Vegetable Quantity="1000" Unit="g" Name="potatoes" Process="chopped"/>,
-        <Vegetable Quantity="500" Unit="g" Name="parsnips" Process="chopped"/>,
-        <Vegetable Quantity="500" Unit="g" Name="carrots" Process="chopped"/>
+        <check quantity="3" unit="tsp" name="miso" />,
+        <check quantity="1" unit="" name="stock cube" process="crumbled"/>,
+        <water quantity="300" unit="ml" name="water" />,
+        <vegetable quantity="1000" unit="g" name="potatoes" process="chopped"/>,
+        <vegetable quantity="500" unit="g" name="parsnips" process="chopped"/>,
+        <vegetable quantity="500" unit="g" name="carrots" process="chopped"/>
         and
-        <Grocery Quantity="400" Unit="g" Name="canned tomatoes" Process="chopped"/>
-        then put in a <Utensil Name="casserole" />.
-      </Stage>
-      <Stage>
-        In a <Utensil Name="bowl" /> mix
-        <Check Quantity="300" Unit="g" Name="flour" />,
-        <Dairy Quantity="150" Unit="g" Name="margarine" />,
-        <Check Quantity="100" Unit="g" Name="chopped nuts" />,
+        <grocery quantity="400" unit="g" name="canned tomatoes" process="chopped"/>
+        then put in a <utensil name="casserole" />.
+      </stage>
+      <stage>
+        In a <utensil name="bowl" /> mix
+        <check quantity="300" unit="g" name="flour" />,
+        <dairy quantity="150" unit="g" name="margarine" />,
+        <check quantity="100" unit="g" name="chopped nuts" />,
         and
-        <Check Quantity="100" Unit="g" Name="sunflower seeds" />
-        and layer on top of <Utensil Name="casserole" />,
+        <check quantity="100" unit="g" name="sunflower seeds" />
+        and layer on top of <utensil name="casserole" />,
         then bake \med for 60 minutes.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Tagliatelli and mushrooms" Meals="1">
-      <Stage>
-        <Staple Name="tagliatelli"/>
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="150" Unit="g" Name="onion" Process="chopped"/>
+    <recipe title="Tagliatelli and mushrooms" meals="1">
+      <stage>
+        <staple name="tagliatelli"/>
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="150" unit="g" name="onion" process="chopped"/>
         without oil until soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Vegetable Quantity="150" Unit="g" Name="mushrooms" Process="chopped"/>
+        <vegetable quantity="150" unit="g" name="mushrooms" process="chopped"/>
         and
         fry until soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Dairy Quantity="100" Unit="ml" Name="double cream" />,
+        <dairy quantity="100" unit="ml" name="double cream" />,
         warm
         and
         then add the drained pasta.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Warm and sprinkle with
-        <Grocery Quantity="50" Unit="g" Name="grated parmesan" />.
-      </Stage>
-    </Recipe>
+        <grocery quantity="50" unit="g" name="grated parmesan" />.
+      </stage>
+    </recipe>
 
-    <Recipe Title="Tuna and rice" Meals="2">
-      <Stage>
-        <Staple Name="rice brown"/>
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="400" Unit="g" Name="onions" Process="chopped"/>
-        <Vegetable Quantity="150" Unit="g" Name="red peppers" Process="chopped"/>,
+    <recipe title="Tuna and rice" meals="2">
+      <stage>
+        <staple name="rice brown"/>
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="400" unit="g" name="onions" process="chopped"/>
+        <vegetable quantity="150" unit="g" name="red peppers" process="chopped"/>,
         and
-        <Vegetable Quantity="150" Unit="g" Name="green peppers" Process="chopped"/>
+        <vegetable quantity="150" unit="g" name="green peppers" process="chopped"/>
         until done.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="150" Unit="g" Name="canned tuna fish" />
+        <grocery quantity="150" unit="g" name="canned tuna fish" />
         and the rice.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Smash and cheese" Meals="1">
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Meat Quantity="100" Unit="g" Name="bacon" Process="chopped"/>.
-      </Stage>
-      <Stage>
-        In a <Utensil Name="pan" /> mix
-        <Grocery Quantity="175" Unit="g" Name="smash" />
+    <recipe title="Smash and cheese" meals="1">
+      <stage>
+        In a <utensil name="wok" /> fry
+        <meat quantity="100" unit="g" name="bacon" process="chopped"/>.
+      </stage>
+      <stage>
+        In a <utensil name="pan" /> mix
+        <grocery quantity="175" unit="g" name="smash" />
         and
-        <Water Quantity="800" Unit="ml" Name="water" Process="boiling"/>.
-      </Stage>
-      <Stage>
+        <water quantity="800" unit="ml" name="water" process="boiling"/>.
+      </stage>
+      <stage>
         Stir in
-        <Dairy Quantity="100" Unit="g" Name="cheese" Process="grated"/>
+        <dairy quantity="100" unit="g" name="cheese" process="grated"/>
         and
         the bacon.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Vegetable pizza" Meals="2">
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="200" Unit="g" Name="carrots" Process="chopped"/>,
-        <Vegetable Quantity="200" Unit="g" Name="leeks" Process="chopped"/>
+    <recipe title="Vegetable pizza" meals="2">
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="200" unit="g" name="carrots" process="chopped"/>,
+        <vegetable quantity="200" unit="g" name="leeks" process="chopped"/>
         and
-        <Vegetable Quantity="250" Unit="g" Name="courgettes" Process="chopped"/>
+        <vegetable quantity="250" unit="g" name="courgettes" process="chopped"/>
         in
-        <Check Quantity="2" Unit="tbsp" Name="oil" />
+        <check quantity="2" unit="tbsp" name="oil" />
         until soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="75" Unit="g" Name="tomato puree" />
+        <grocery quantity="75" unit="g" name="tomato puree" />
         and warm through.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Layer on
         \gr{4*9}{inch}{pizza bases}{}
         and
-        <Dairy Quantity="50" Unit="g" Name="mature cheese" Process="grated"/>
+        <dairy quantity="50" unit="g" name="mature cheese" process="grated"/>
         and bake \med for 20 minutes.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Gammon rice" Meals="2">
+    <recipe title="Gammon rice" meals="2">
 
 
-      <Stage>
-        In a <Utensil Name="pan" /> fry in
-        <Check Quantity="2" Unit="tbsp" Name="oil" />,
-        <Vegetable Quantity="400" Unit="g" Name="onions" />
+      <stage>
+        In a <utensil name="pan" /> fry in
+        <check quantity="2" unit="tbsp" name="oil" />,
+        <vegetable quantity="400" unit="g" name="onions" />
         until soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Meat Quantity="225" Unit="g" Name="smoked gammon" Process="shredded"/>
+        <meat quantity="225" unit="g" name="smoked gammon" process="shredded"/>
         and cook until brown.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="350" Unit="g" Name="rice" />,
-        <Check Quantity="1" Unit="" Name="stock cube" />,
-        <Water Quantity="900" Unit="ml" Name="water" />,
-        <Grocery Quantity="325" Unit="g" Name="canned sweetcorn" />,
-        <Check Quantity="1" Unit="tsp" Name="ground turmeric" />,
+        <grocery quantity="350" unit="g" name="rice" />,
+        <check quantity="1" unit="" name="stock cube" />,
+        <water quantity="900" unit="ml" name="water" />,
+        <grocery quantity="325" unit="g" name="canned sweetcorn" />,
+        <check quantity="1" unit="tsp" name="ground turmeric" />,
         boil,
         then simmer for 15 minutes.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="175" Unit="g" Name="frozen peas" />
+        <grocery quantity="175" unit="g" name="frozen peas" />
         and simmer for 5 minutes.
-      </Stage>
-      <Stage>
-        In a dry <Utensil Name="wok" /> roast
-        <Grocery Quantity="50" Unit="g" Name="unsalted peanuts" />
+      </stage>
+      <stage>
+        In a dry <utensil name="wok" /> roast
+        <grocery quantity="50" unit="g" name="unsalted peanuts" />
         until brown,
         and sprinkle on top before serving.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Tagliatelle and cheese" Meals="1">
-      <Stage>
-        <Staple Name="tagliatelli"/>
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="2" Unit="cloves" Name="garlic" Process="crushed"/>
+    <recipe title="Tagliatelle and cheese" meals="1">
+      <stage>
+        <staple name="tagliatelli"/>
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="2" unit="cloves" name="garlic" process="crushed"/>
         and
-        <Vegetable Quantity="150" Unit="g" Name="green peppers" Process="chopped"/>
+        <vegetable quantity="150" unit="g" name="green peppers" process="chopped"/>
         until soft,
         then mash.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Dairy Quantity="200" Unit="g" Name="cottage cheese" />,
-        <Dairy Quantity="200" Unit="g" Name="gorgonzola" Process="grated"/>
+        <dairy quantity="200" unit="g" name="cottage cheese" />,
+        <dairy quantity="200" unit="g" name="gorgonzola" process="grated"/>
         and
-        <Check Quantity="50" Unit="g" Name="grated parmesan" />
+        <check quantity="50" unit="g" name="grated parmesan" />
         and warm.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Spaghetti bolognese" Meals="2">
-      <Stage>
-        In a <Utensil Name="wok" /> fry in <Check Quantity="2" Unit="tbsp" Name="oil"/>
-        <Meat Quantity="200" Unit="g" Name="minced meat" />,
-        <Meat Quantity="100" Unit="g" Name="bacon" Process="chopped"/>,
-        <Vegetable Quantity="200" Unit="g" Name="onions" Process="chopped"/>
+    <recipe title="Spaghetti bolognese" meals="2">
+      <stage>
+        In a <utensil name="wok" /> fry in <check quantity="2" unit="tbsp" name="oil"/>
+        <meat quantity="200" unit="g" name="minced meat" />,
+        <meat quantity="100" unit="g" name="bacon" process="chopped"/>,
+        <vegetable quantity="200" unit="g" name="onions" process="chopped"/>
         and
-        <Vegetable Quantity="200" Unit="g" Name="leeks" Process="chopped"/>
+        <vegetable quantity="200" unit="g" name="leeks" process="chopped"/>
         until the meat is done.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Check Quantity="1" Unit="cube" Name="stock" Process="crumbled"/>,
-        <Check Quantity="1" Unit="tsp" Name="oregano" />,
-        <Vegetable Quantity="200" Unit="g" Name="tomatoes" Process="chopped"/>,
-        <Grocery Quantity="400" Unit="g" Name="can tomatoes" Process="chopped"/>
-        <Grocery Quantity="75" Unit="g" Name="tomato puree" />
-        <Vegetable Quantity="150" Unit="g" Name="red pepper" Process="chopped"/>,
-        <Vegetable Quantity="150" Unit="g" Name="green pepper" Process="chopped"/>,
-        <Vegetable Quantity="200" Unit="g" Name="carrots" Process="chopped"/>
-        <Vegetable Quantity="250" Unit="g" Name="courgette" Process="chopped"/>
+        <check quantity="1" unit="cube" name="stock" process="crumbled"/>,
+        <check quantity="1" unit="tsp" name="oregano" />,
+        <vegetable quantity="200" unit="g" name="tomatoes" process="chopped"/>,
+        <grocery quantity="400" unit="g" name="can tomatoes" process="chopped"/>
+        <grocery quantity="75" unit="g" name="tomato puree" />
+        <vegetable quantity="150" unit="g" name="red pepper" process="chopped"/>,
+        <vegetable quantity="150" unit="g" name="green pepper" process="chopped"/>,
+        <vegetable quantity="200" unit="g" name="carrots" process="chopped"/>
+        <vegetable quantity="250" unit="g" name="courgette" process="chopped"/>
         simmer 40 minutes.
-      </Stage>
-      <Stage>
-        <Staple Name="spaghetti"/>
-      </Stage>
-    </Recipe>
+      </stage>
+      <stage>
+        <staple name="spaghetti"/>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Pepper risotto" Meals="2">
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="1" Unit="" Name="red chilli" Process="chopped"/>,
-        <Vegetable Quantity="150" Unit="g" Name="red peppers" Process="chopped"/>,
-        <Vegetable Quantity="150" Unit="g" Name="green peppers" Process="chopped"/>,
-        <Vegetable Quantity="400" Unit="g" Name="onion" Process="chopped"/>
+    <recipe title="Pepper risotto" meals="2">
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="1" unit="" name="red chilli" process="chopped"/>,
+        <vegetable quantity="150" unit="g" name="red peppers" process="chopped"/>,
+        <vegetable quantity="150" unit="g" name="green peppers" process="chopped"/>,
+        <vegetable quantity="400" unit="g" name="onion" process="chopped"/>
         in
-        <Check Quantity="2" Unit="tbsp" Name="oil" />
+        <check quantity="2" unit="tbsp" name="oil" />
         until onions soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Check Quantity="75" Unit="ml" Name="sherry" />,
-        <Vegetable Quantity="150" Unit="g" Name="tomatoes" Process="chopped"/>,
-        <Check Quantity="1" Unit="" Name="stock cube" Process="crumbled"/>,
-        <Grocery Quantity="2" Unit="tbsp" Name="grated parmesan" />,
-        <Grocery Quantity="400" Unit="g" Name="rice" />
+        <check quantity="75" unit="ml" name="sherry" />,
+        <vegetable quantity="150" unit="g" name="tomatoes" process="chopped"/>,
+        <check quantity="1" unit="" name="stock cube" process="crumbled"/>,
+        <grocery quantity="2" unit="tbsp" name="grated parmesan" />,
+        <grocery quantity="400" unit="g" name="rice" />
         and
-        <Water Quantity="750" Unit="ml" Name="water" />.
+        <water quantity="750" unit="ml" name="water" />.
         Bring to a boil and stand until rice done.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Cashew and pea curry" Meals="2">
-      <Stage>
-        <Staple Name="rice brown"/>
-      </Stage>
-      <Stage>
-        In a <Utensil Name="bowl" /> blend
-        <Check Quantity="5" Unit="" Name="cloves" />,
-        <Check Quantity="1" Unit="tbsp" Name="curry powder" />,
-        <Vegetable Quantity="4" Unit="cm" Name="ginger" Process="chopped"/>,
-        <Grocery Quantity="125" Unit="g" Name="cashew nuts" Process="chopped" />,
-        <Check Quantity="2" Unit="tbsp" Name="poppy seeds" />,
-        <Water Quantity="150" Unit="ml" Name="water" />
+    <recipe title="Cashew and pea curry" meals="2">
+      <stage>
+        <staple name="rice brown"/>
+      </stage>
+      <stage>
+        In a <utensil name="bowl" /> blend
+        <check quantity="5" unit="" name="cloves" />,
+        <check quantity="1" unit="tbsp" name="curry powder" />,
+        <vegetable quantity="4" unit="cm" name="ginger" process="chopped"/>,
+        <grocery quantity="125" unit="g" name="cashew nuts" process="chopped" />,
+        <check quantity="2" unit="tbsp" name="poppy seeds" />,
+        <water quantity="150" unit="ml" name="water" />
         and
-        <Vegetable Quantity="1" Unit="" Name="green chilli" Process="chopped"/>.
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="200" Unit="g" Name="onions" Process="chopped"/>,
+        <vegetable quantity="1" unit="" name="green chilli" process="chopped"/>.
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="200" unit="g" name="onions" process="chopped"/>,
         and
-        <Vegetable Quantity="2" Unit="cloves" Name="garlic" Process="crushed"/>
+        <vegetable quantity="2" unit="cloves" name="garlic" process="crushed"/>
         in
-        <Check Quantity="3" Unit="tbsp" Name="oil" />
+        <check quantity="3" unit="tbsp" name="oil" />
         until soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in the blended spices
         and
-        <Grocery Quantity="1" Unit="tbsp" Name="raisins" />
+        <grocery quantity="1" unit="tbsp" name="raisins" />
         and warm through.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="110" Unit="g" Name="frozen peas" />,
-        <Vegetable Quantity="100" Unit="g" Name="mushrooms" />,
-        <Dairy Quantity="200" Unit="ml" Name="creme fraiche" />,
-        <Dairy Quantity="4" Unit="tbsp" Name="yoghurt" />
+        <grocery quantity="110" unit="g" name="frozen peas" />,
+        <vegetable quantity="100" unit="g" name="mushrooms" />,
+        <dairy quantity="200" unit="ml" name="creme fraiche" />,
+        <dairy quantity="4" unit="tbsp" name="yoghurt" />
         and
-        <Water Quantity="150" Unit="ml" Name="water" />
+        <water quantity="150" unit="ml" name="water" />
         and simmer for 5 minutes.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Sprinkle
-        <Grocery Quantity="125" Unit="g" Name="cashew nuts" Process="chopped" />
+        <grocery quantity="125" unit="g" name="cashew nuts" process="chopped" />
         on top.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Meat and bean stew" Meals="2">
-      <Stage>
-        In a <Utensil Name="wok" /> in
-        <Check Quantity="2" Unit="tbsp" Name="oil" />
+    <recipe title="Meat and bean stew" meals="2">
+      <stage>
+        In a <utensil name="wok" /> in
+        <check quantity="2" unit="tbsp" name="oil" />
         fry
-        <Vegetable Quantity="200" Unit="g" Name="onions" Process="chopped"/>,
-        <Vegetable Quantity="4" Unit="cloves" Name="garlic" Process="crushed"/>
+        <vegetable quantity="200" unit="g" name="onions" process="chopped"/>,
+        <vegetable quantity="4" unit="cloves" name="garlic" process="crushed"/>
         and
-        <Meat Quantity="400" Unit="g" Name="minced meat" />
+        <meat quantity="400" unit="g" name="minced meat" />
         until meat is done.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="400" Unit="g" Name="canned kidney beans" Process="drained"/>,
-        <Grocery Quantity="400" Unit="g" Name="canned chickpeas" Process="drained"/>,
-        <Check Quantity="1" Unit="tsp" Name="mustard" />,
-        <Grocery Quantity="150" Unit="g" Name="tomato puree" />,
-        <Check Quantity="1" Unit="tsp" Name="ground cumin" />
+        <grocery quantity="400" unit="g" name="canned kidney beans" process="drained"/>,
+        <grocery quantity="400" unit="g" name="canned chickpeas" process="drained"/>,
+        <check quantity="1" unit="tsp" name="mustard" />,
+        <grocery quantity="150" unit="g" name="tomato puree" />,
+        <check quantity="1" unit="tsp" name="ground cumin" />
         and
-        <Check Quantity="75" Unit="ml" Name="sherry" />.
-        Put in a <Utensil Name="casserole" />
+        <check quantity="75" unit="ml" name="sherry" />.
+        Put in a <utensil name="casserole" />
         cover and bake \med for 30 minutes.
-      </Stage>
-      <Stage>
-        <Staple Name="potatoes"/>
-      </Stage>
-    </Recipe>
+      </stage>
+      <stage>
+        <staple name="potatoes"/>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Cheesey beans in pitta" Meals="1">
-      <Stage>
-        <Grocery Quantity="400" Unit="g" Name="baked beans" />,
-        <Grocery Quantity="4" Name="pitta bread" Process="warmed"/>
+    <recipe title="Cheesey beans in pitta" meals="1">
+      <stage>
+        <grocery quantity="400" unit="g" name="baked beans" />,
+        <grocery quantity="4" name="pitta bread" process="warmed"/>
         and
-        <Dairy Quantity="50" Unit="g" Name="cheese" Process="grated"/>.
-      </Stage>
-    </Recipe>
+        <dairy quantity="50" unit="g" name="cheese" process="grated"/>.
+      </stage>
+    </recipe>
 
-    <Recipe Title="Carrot and parsnip curry" Meals="2">
-      <Stage>
-        <Staple Name="rice brown"/>
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="2" Unit="cloves" Name="garlic" Process="crushed"/>,
-        <Vegetable Quantity="200" Unit="g" Name="onions" Process="chopped"/>
+    <recipe title="Carrot and parsnip curry" meals="2">
+      <stage>
+        <staple name="rice brown"/>
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="2" unit="cloves" name="garlic" process="crushed"/>,
+        <vegetable quantity="200" unit="g" name="onions" process="chopped"/>
         and
-        <Vegetable Quantity="1" Unit="" Name="green chilli" Process="chopped"/>
+        <vegetable quantity="1" unit="" name="green chilli" process="chopped"/>
         in
-        <Check Quantity="4" Unit="tbsp" Name="oil" />
+        <check quantity="4" unit="tbsp" name="oil" />
         until soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Vegetable Quantity="250" Unit="g" Name="cauliflower" Process="flourettes"/>,
-        <Vegetable Quantity="350" Unit="g" Name="carrots" Process="sliced"/>
+        <vegetable quantity="250" unit="g" name="cauliflower" process="flourettes"/>,
+        <vegetable quantity="350" unit="g" name="carrots" process="sliced"/>
         and
-        <Vegetable Quantity="300" Unit="g" Name="parsnips" Process="chopped"/>
+        <vegetable quantity="300" unit="g" name="parsnips" process="chopped"/>
         and simmer until soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Check Quantity="2" Unit="tbsp" Name="curry powder" />,
-        <Check Quantity="1" Unit="tsp" Name="ground turmeric" />
+        <check quantity="2" unit="tbsp" name="curry powder" />,
+        <check quantity="1" unit="tsp" name="ground turmeric" />
         and
-        <Vegetable Quantity="4" Unit="cm" Name="ginger" Process="chopped"/>
+        <vegetable quantity="4" unit="cm" name="ginger" process="chopped"/>
         and
         cook for 2 minutes.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Dairy Quantity="300" Unit="ml" Name="greek yoghurt" />,
-        <Water Quantity="200" Unit="ml" Name="water" />
+        <dairy quantity="300" unit="ml" name="greek yoghurt" />,
+        <water quantity="200" unit="ml" name="water" />
         and
-        <Grocery Quantity="50" Unit="g" Name="ground almonds" />
+        <grocery quantity="50" unit="g" name="ground almonds" />
         and warm through.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Courgette tagliatelli" Meals="2">
-      <Stage>
-        In a <Utensil Name="wok" /> in
-        <Check Quantity="2" Unit="tbsp" Name="oil" />
+    <recipe title="Courgette tagliatelli" meals="2">
+      <stage>
+        In a <utensil name="wok" /> in
+        <check quantity="2" unit="tbsp" name="oil" />
         slowly fry
-        <Vegetable Quantity="200" Unit="g" Name="onions" Process="chopped"/>
+        <vegetable quantity="200" unit="g" name="onions" process="chopped"/>
         until done.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Vegetable Quantity="400" Unit="g" Name="courgette" Process="sliced"/>
+        <vegetable quantity="400" unit="g" name="courgette" process="sliced"/>
         and cook slowly for 20 minutes.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="400" Unit="g" Name="frozen peas" />
+        <grocery quantity="400" unit="g" name="frozen peas" />
         and warm through.
-      </Stage>
-      <Stage>
-        <Staple Name="tagliatelli"/>
+      </stage>
+      <stage>
+        <staple name="tagliatelli"/>
         Add to the onions and courgettes.
-      </Stage>
-      <Stage>
-        In a <Utensil Name="bowl" /> beat
-        <Dairy Quantity="2" Name="egg"/> and
-        <Dairy Quantity="50" Unit="g" Name="parmesan" Process="grated" />.
+      </stage>
+      <stage>
+        In a <utensil name="bowl" /> beat
+        <dairy quantity="2" name="egg"/> and
+        <dairy quantity="50" unit="g" name="parmesan" process="grated" />.
         Stir into the tagliatelli and courgettes
         and warm through.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Muffin pizzas" Meals="1">
-      <Stage>
+    <recipe title="Muffin pizzas" meals="1">
+      <stage>
         Grill
-        <Grocery Quantity="8" Unit="" Name="muffins" />
+        <grocery quantity="8" unit="" name="muffins" />
         until brown.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Top with
-        <Grocery Quantity="75" Unit="g" Name="tomato puree" />,
-        <Vegetable Quantity="100" Unit="g" Name="mushrooms" Process="sliced"/>,
-        <Grocery Quantity="150" Unit="g" Name="sweet corn" />,
-        <Grocery Quantity="150" Unit="g" Name="canned tuna fish" />
+        <grocery quantity="75" unit="g" name="tomato puree" />,
+        <vegetable quantity="100" unit="g" name="mushrooms" process="sliced"/>,
+        <grocery quantity="150" unit="g" name="sweet corn" />,
+        <grocery quantity="150" unit="g" name="canned tuna fish" />
         and
-        <Dairy Quantity="100" Unit="g" Name="cheese" Process="grated"/>.
-      </Stage>
-    </Recipe>
+        <dairy quantity="100" unit="g" name="cheese" process="grated"/>.
+      </stage>
+    </recipe>
 
-    <Recipe Title="Potato and bacon omelette" Meals="2">
+    <recipe title="Potato and bacon omelette" meals="2">
 
-      <Stage>
-        In a <Utensil Name="pan" /> boil
-        <Vegetable Quantity="1200" Unit="g" Name="potato" Process="sliced"/> then drain.
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="350" Unit="g" Name="onions" Process="chopped"/>
+      <stage>
+        In a <utensil name="pan" /> boil
+        <vegetable quantity="1200" unit="g" name="potato" process="sliced"/> then drain.
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="350" unit="g" name="onions" process="chopped"/>
         and
-        <Meat Quantity="150" Unit="g" Name="bacon" Process="chopped"/>
+        <meat quantity="150" unit="g" name="bacon" process="chopped"/>
         in
-        <Check Quantity="2" Unit="tbsp" Name="oil" />.
-      </Stage>
-      <Stage>
+        <check quantity="2" unit="tbsp" name="oil" />.
+      </stage>
+      <stage>
         Stir in the potatoes
         and
-        <Dairy Quantity="50" Unit="g" Name="gruyere cheese" Process="grated"/>.
-      </Stage>
-      <Stage>
+        <dairy quantity="50" unit="g" name="gruyere cheese" process="grated"/>.
+      </stage>
+      <stage>
         Stir in
-        <Dairy Quantity="4" Unit="" Name="eggs" Process="beaten"/>
+        <dairy quantity="4" unit="" name="eggs" process="beaten"/>
         and cook until nearly done.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Sprinkle on
-        <Dairy Quantity="50" Unit="g" Name="cheddar cheese" Process="grated"/>
+        <dairy quantity="50" unit="g" name="cheddar cheese" process="grated"/>
         and grill.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Chicken and cauliflower" Meals="2">
-      <Stage>
-        In a <Utensil Name="casserole" /> bake
-        <Meat Quantity="400" Unit="g" Name="chicken pieces" />
+    <recipe title="Chicken and cauliflower" meals="2">
+      <stage>
+        In a <utensil name="casserole" /> bake
+        <meat quantity="400" unit="g" name="chicken pieces" />
         until done.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Cover with
-        <Vegetable Quantity="700" Unit="g" Name="cauliflower" Process="chopped"/>.
-      </Stage>
-      <Stage>
-        In a <Utensil Name="bowl" /> mix
-        <Grocery Quantity="400" Unit="g" Name="can chicken soup" />,
-        <Grocery Quantity="0.5" Unit="cup" Name="sherry" />,
-        <Check Quantity="1" Unit="tsp" Name="curry powder" />
+        <vegetable quantity="700" unit="g" name="cauliflower" process="chopped"/>.
+      </stage>
+      <stage>
+        In a <utensil name="bowl" /> mix
+        <grocery quantity="400" unit="g" name="can chicken soup" />,
+        <grocery quantity="0.5" unit="cup" name="sherry" />,
+        <check quantity="1" unit="tsp" name="curry powder" />
         and
         juice of
-        <Vegetable Quantity="1" Unit="" Name="lemon" />
+        <vegetable quantity="1" unit="" name="lemon" />
         and pour over the cauliflower
         and bake \med for 30 minutes.
-      </Stage>
-      <Stage>
-        <Staple Name="rice brown"/>
-      </Stage>
-    </Recipe>
+      </stage>
+      <stage>
+        <staple name="rice brown"/>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Cheese and tomato omelette" Meals="1">
-      <Stage>
-        <Dairy Quantity="4" Unit="" Name="eggs" Process="beaten"/>,
-        <Vegetable Quantity="6" Unit="" Name="tomatoes" Process="chopped"/>
+    <recipe title="Cheese and tomato omelette" meals="1">
+      <stage>
+        <dairy quantity="4" unit="" name="eggs" process="beaten"/>,
+        <vegetable quantity="6" unit="" name="tomatoes" process="chopped"/>
         and
-        <Dairy Quantity="50" Unit="g" Name="mature cheese" Process="grated"/>.
-      </Stage>
-    </Recipe>
+        <dairy quantity="50" unit="g" name="mature cheese" process="grated"/>.
+      </stage>
+    </recipe>
 
-    <Recipe Title="Spaghetti and rocket" Meals="1">
-      <Stage>
-        <Staple Name="spaghetti"/>
-      </Stage>
-      <Stage>
+    <recipe title="Spaghetti and rocket" meals="1">
+      <stage>
+        <staple name="spaghetti"/>
+      </stage>
+      <stage>
         Stir in
-        <Vegetable Quantity="200" Unit="g" Name="rocket" Process="chopped"/>
+        <vegetable quantity="200" unit="g" name="rocket" process="chopped"/>
         and
-        <Dairy Quantity="50" Unit="g" Name="butter" />.
-      </Stage>
-      <Stage>
+        <dairy quantity="50" unit="g" name="butter" />.
+      </stage>
+      <stage>
         Sprinkle on
-        <Check Quantity="20" Unit="g" Name="grated parmesan" />.
-      </Stage>
-    </Recipe>
+        <check quantity="20" unit="g" name="grated parmesan" />.
+      </stage>
+    </recipe>
 
-    <Recipe Title="Liver and sausage casserole" Meals="2">
-      <Stage>
-        In a <Utensil Name="casserole" /> mix
-        <Meat Quantity="125" Unit="g" Name="sausages" Process="chopped"/>,
-        <Meat Quantity="350" Unit="g" Name="liver" Process="chopped"/>,
-        <Vegetable Quantity="200" Unit="g" Name="onions" Process="chopped"/>,
-        <Grocery Quantity="300" Unit="g" Name="canned tomato soup" />,
-        <Check Quantity="2" Unit="tbsp" Name="worcestershire sauce" />,
-        <Check Quantity="1" Unit="tsp" Name="vinegar" />,
-        <Check Quantity="1" Unit="tsp" Name="mustard" />
+    <recipe title="Liver and sausage casserole" meals="2">
+      <stage>
+        In a <utensil name="casserole" /> mix
+        <meat quantity="125" unit="g" name="sausages" process="chopped"/>,
+        <meat quantity="350" unit="g" name="liver" process="chopped"/>,
+        <vegetable quantity="200" unit="g" name="onions" process="chopped"/>,
+        <grocery quantity="300" unit="g" name="canned tomato soup" />,
+        <check quantity="2" unit="tbsp" name="worcestershire sauce" />,
+        <check quantity="1" unit="tsp" name="vinegar" />,
+        <check quantity="1" unit="tsp" name="mustard" />
         and
-        bake <Temperature Level="medium"/> for 60 minutes.
-      </Stage>
-      <Stage>
-        <Staple Name="rice brown"/>
-      </Stage>
-    </Recipe>
+        bake <temperature level="medium"/> for 60 minutes.
+      </stage>
+      <stage>
+        <staple name="rice brown"/>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Fish chowder" Meals="2">
-      <Stage>
-        In a <Utensil Name="pan" /> in
-        <Water Quantity="400" Unit="ml" Name="water" />
+    <recipe title="Fish chowder" meals="2">
+      <stage>
+        In a <utensil name="pan" /> in
+        <water quantity="400" unit="ml" name="water" />
         boil
-        <Vegetable Quantity="1000" Unit="g" Name="potatoes" Process="cubed"/>
+        <vegetable quantity="1000" unit="g" name="potatoes" process="cubed"/>
         for 10 minutes,
         then drain.
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Meat Quantity="100" Unit="g" Name="bacon" />
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> fry
+        <meat quantity="100" unit="g" name="bacon" />
         and
-        <Vegetable Quantity="500" Unit="g" Name="onions" Process="chopped"/>
+        <vegetable quantity="500" unit="g" name="onions" process="chopped"/>
         until bacon done.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Meat Quantity="300" Unit="g" Name="fish" Process="chopped"/>
+        <meat quantity="300" unit="g" name="fish" process="chopped"/>
         and
-        <Grocery Quantity="400" Unit="g" Name="sweet corn" />
+        <grocery quantity="400" unit="g" name="sweet corn" />
         and simmer for 10 minutes.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Check Quantity="2" Unit="tbsp" Name="flour" />
+        <check quantity="2" unit="tbsp" name="flour" />
         until absorbed
         and then stir in
-        <Dairy Quantity="500" Unit="ml" Name="milk" />
+        <dairy quantity="500" unit="ml" name="milk" />
         to make a sauce.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Then stir the potatoes into the sauce.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Scramble egg and peppers" Meals="2">
-      <Stage>
-        <Staple Name="rice brown"/>
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="2" Unit="cloves" Name="garlic" Process="crushed"/>,
-        <Vegetable Quantity="500" Unit="g" Name="onions" Process="chopped"/>,
-        <Vegetable Quantity="300" Unit="g" Name="green peppers" Process="sliced"/>
+    <recipe title="Scramble egg and peppers" meals="2">
+      <stage>
+        <staple name="rice brown"/>
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="2" unit="cloves" name="garlic" process="crushed"/>,
+        <vegetable quantity="500" unit="g" name="onions" process="chopped"/>,
+        <vegetable quantity="300" unit="g" name="green peppers" process="sliced"/>
         and
-        <Meat Quantity="200" Unit="g" Name="bacon" Process="chopped"/>
+        <meat quantity="200" unit="g" name="bacon" process="chopped"/>
         in
-        <Dairy Quantity="20" Unit="g" Name="butter" />
+        <dairy quantity="20" unit="g" name="butter" />
         and
-        <Check Quantity="2" Unit="tbsp" Name="oil" />
+        <check quantity="2" unit="tbsp" name="oil" />
         until onions are soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="400" Unit="g" Name="canned tomatoes" Process="chopped"/>,
-        <Check Quantity="2" Unit="tbsp" Name="dried basil" />
+        <grocery quantity="400" unit="g" name="canned tomatoes" process="chopped"/>,
+        <check quantity="2" unit="tbsp" name="dried basil" />
         and
         simmer for 5 minutes.
-      </Stage>
-      <Stage>
-        Place in a <Utensil Name="casserole"/>,
-        then pour on <Dairy Quantity="4" Name="eggs" Process="beaten"/>
-        and bake <Temperature Level="medium"/> for 20 minutes.
-      </Stage>
-    </Recipe>
+      </stage>
+      <stage>
+        Place in a <utensil name="casserole"/>,
+        then pour on <dairy quantity="4" name="eggs" process="beaten"/>
+        and bake <temperature level="medium"/> for 20 minutes.
+      </stage>
+    </recipe>
 
-    <Recipe Title="Paprika pork" Meals="2">
-      <Stage>
-        <Staple Name="rice brown"/>
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> in
-        <Check Quantity="2" Unit="tbsp" Name="oil" />
+    <recipe title="Paprika pork" meals="2">
+      <stage>
+        <staple name="rice brown"/>
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> in
+        <check quantity="2" unit="tbsp" name="oil" />
         fry
-        <Vegetable Quantity="400" Unit="g" Name="onions" Process="chopped"/>,
-        <Vegetable Quantity="3" Unit="cloves" Name="garlic" Process="crushed"/>
+        <vegetable quantity="400" unit="g" name="onions" process="chopped"/>,
+        <vegetable quantity="3" unit="cloves" name="garlic" process="crushed"/>
         and
-        <Meat Quantity="400" Unit="g" Name="pork" Process="cubed"/>
+        <meat quantity="400" unit="g" name="pork" process="cubed"/>
         until the pork is done.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Check Quantity="2" Unit="tbsp" Name="flour" />
+        <check quantity="2" unit="tbsp" name="flour" />
         and
-        <Check Quantity="2" Unit="tsp" Name="paprika" />.
-      </Stage>
-      <Stage>
+        <check quantity="2" unit="tsp" name="paprika" />.
+      </stage>
+      <stage>
         Stir in
-        <Vegetable Quantity="2" Unit="" Name="red peppers" Process="chopped"/>,
-        <Check Quantity="1" Unit="cube" Name="stock" Process="crumbled"/>,
+        <vegetable quantity="2" unit="" name="red peppers" process="chopped"/>,
+        <check quantity="1" unit="cube" name="stock" process="crumbled"/>,
         and
-        <Water Quantity="500" Unit="ml" Name="water" />
+        <water quantity="500" unit="ml" name="water" />
         and simmer until done.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Pour on
-        <Dairy Quantity="150" Unit="ml" Name="natural yoghurt" />
+        <dairy quantity="150" unit="ml" name="natural yoghurt" />
         before serving.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Potatoes Swedish style" Meals="2">
-      <Stage>
-        In a <Utensil Name="casserole" /> layer
-        <Vegetable Quantity="2000" Unit="g" Name="potatoes" Process="sliced"/>,
-        <Vegetable Quantity="350" Unit="g" Name="onions" Process="chopped"/>,
-        <Grocery Quantity="50" Unit="g" Name="capers" />,
-        <Grocery Quantity="200" Unit="g" Name="anchovy fillets" />,
-        <Vegetable Quantity="50" Unit="g" Name="spring onions" Process="chopped"/>
+    <recipe title="Potatoes Swedish style" meals="2">
+      <stage>
+        In a <utensil name="casserole" /> layer
+        <vegetable quantity="2000" unit="g" name="potatoes" process="sliced"/>,
+        <vegetable quantity="350" unit="g" name="onions" process="chopped"/>,
+        <grocery quantity="50" unit="g" name="capers" />,
+        <grocery quantity="200" unit="g" name="anchovy fillets" />,
+        <vegetable quantity="50" unit="g" name="spring onions" process="chopped"/>
         and
-        <Vegetable Quantity="25" Unit="g" Name="butter" />.
-      </Stage>
-      <Stage>
+        <vegetable quantity="25" unit="g" name="butter" />.
+      </stage>
+      <stage>
         Pour over
-        <Dairy Quantity="300" Unit="ml" Name="single cream" />.
-      </Stage>
-      <Stage>
+        <dairy quantity="300" unit="ml" name="single cream" />.
+      </stage>
+      <stage>
         Sprinkle with
-        <Grocery Quantity="4" Unit="tbsp" Name="bread crumbs" />.
-      </Stage>
-      <Stage>	Bake <Temperature Level="medium"/> for 50 minutes.</Stage>
-    </Recipe>
+        <grocery quantity="4" unit="tbsp" name="bread crumbs" />.
+      </stage>
+      <stage>	Bake <temperature level="medium"/> for 50 minutes.</stage>
+    </recipe>
 
-    <Recipe Title="Spaghetti Hoops" Meals="1">
-      <Stage>
-        In a <Utensil Name="pan" /> warm
-        <Grocery Quantity="400" Unit="g" Name="canned spaghetti hoops" />
+    <recipe title="Spaghetti Hoops" meals="1">
+      <stage>
+        In a <utensil name="pan" /> warm
+        <grocery quantity="400" unit="g" name="canned spaghetti hoops" />
         and serve on
-        <Grocery Quantity="4" Unit="slices" Name="granary bread" />.
-      </Stage>
-    </Recipe>
+        <grocery quantity="4" unit="slices" name="granary bread" />.
+      </stage>
+    </recipe>
 
-    <Recipe Title="Fish Curry" Meals="2">
-      <Stage>
-        In a <Utensil Name="casserole" /> mix
-        <Meat Quantity="500" Unit="g" Name="fish" Process="chopped"/>,
-        <Vegetable Quantity="350" Unit="g" Name="onions" Process="chopped"/>,
-        <Vegetable Quantity="200" Unit="g" Name="apples" Process="chopped"/>,
-        <Grocery Quantity="2" Unit="tbsp" Name="tomato puree" />,
+    <recipe title="Fish Curry" meals="2">
+      <stage>
+        In a <utensil name="casserole" /> mix
+        <meat quantity="500" unit="g" name="fish" process="chopped"/>,
+        <vegetable quantity="350" unit="g" name="onions" process="chopped"/>,
+        <vegetable quantity="200" unit="g" name="apples" process="chopped"/>,
+        <grocery quantity="2" unit="tbsp" name="tomato puree" />,
         \gr{2}{tbsp}{pickle/chutney}{},
-        <Grocery Quantity="400" Unit="g" Name="canned tomatoes" Process="chopped"/>
+        <grocery quantity="400" unit="g" name="canned tomatoes" process="chopped"/>
         and
-        <Check Quantity="1" Unit="tbsp" Name="curry powder" />,
+        <check quantity="1" unit="tbsp" name="curry powder" />,
         bake \med for 30 minutes.
-      </Stage>
-      <Stage>
-        <Staple Name="couscous"/>
-      </Stage>
-    </Recipe>
+      </stage>
+      <stage>
+        <staple name="couscous"/>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Penang Rice Noodles" Meals="2">
-      <Stage>
+    <recipe title="Penang Rice Noodles" meals="2">
+      <stage>
         In a pan soak
-        <Grocery Quantity="400" Unit="g" Name="rice noodles" />
+        <grocery quantity="400" unit="g" name="rice noodles" />
         in
-        <Water Quantity="1" Unit="l" Name="water" Process="warm"/>
+        <water quantity="1" unit="l" name="water" process="warm"/>
         for 25 minutes then drain.
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> in
-        <Grocery Quantity="2" Unit="tbsp" Name="oil" />
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> in
+        <grocery quantity="2" unit="tbsp" name="oil" />
         fry
-        <Vegetable Quantity="2" Unit="cloves" Name="garlic" Process="crushed"/>,
-        <Vegetable Quantity="300" Unit="g" Name="onions" Process="sliced"/>,
-        <Vegetable Quantity="100" Unit="g" Name="spring onions" Process="chopped"/>,
-        <Vegetable Quantity="200" Unit="g" Name="chinese green leafs" Process="hacked"/>
+        <vegetable quantity="2" unit="cloves" name="garlic" process="crushed"/>,
+        <vegetable quantity="300" unit="g" name="onions" process="sliced"/>,
+        <vegetable quantity="100" unit="g" name="spring onions" process="chopped"/>,
+        <vegetable quantity="200" unit="g" name="chinese green leafs" process="hacked"/>
         and
-        <Vegetable Quantity="100" Unit="g" Name="chives" Process="chopped"/>
+        <vegetable quantity="100" unit="g" name="chives" process="chopped"/>
         until wilted.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Add the noodles,
-        <Grocery Quantity="2" Unit="tbsp" Name="soy sauce" />,
-        <Grocery Quantity="1" Unit="tbsp" Name="dry sherry" />,
-        <Grocery Quantity="2" Unit="tbsp" Name="oyster sauce" />
+        <grocery quantity="2" unit="tbsp" name="soy sauce" />,
+        <grocery quantity="1" unit="tbsp" name="dry sherry" />,
+        <grocery quantity="2" unit="tbsp" name="oyster sauce" />
         and
-        <Grocery Quantity="1" Unit="tbsp" Name="sesame oil" />
+        <grocery quantity="1" unit="tbsp" name="sesame oil" />
         and warm through.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Egg Curry" Meals="2">
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="350" Unit="g" Name="onions" Process="chopped"/>
+    <recipe title="Egg Curry" meals="2">
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="350" unit="g" name="onions" process="chopped"/>
         and
-        <Vegetable Quantity="3" Unit="cloves" Name="garlic" Process="crushed"/>
+        <vegetable quantity="3" unit="cloves" name="garlic" process="crushed"/>
         in
-        <Check Quantity="2" Unit="tbsp" Name="oil" />
+        <check quantity="2" unit="tbsp" name="oil" />
         until soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Check Quantity="1" Unit="tbsp" Name="curry powder" />
+        <check quantity="1" unit="tbsp" name="curry powder" />
         and warm through.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="150" Unit="g" Name="tomato puree" />,
-        <Water Quantity="350" Unit="ml" Name="cold water"/>
+        <grocery quantity="150" unit="g" name="tomato puree" />,
+        <water quantity="350" unit="ml" name="cold water"/>
         and
-        <Grocery Quantity="400" Unit="g" Name="canned tomatoes" Process="chopped"/>
+        <grocery quantity="400" unit="g" name="canned tomatoes" process="chopped"/>
         and simmer 20 minutes.
-      </Stage>
-      <Stage>
-        <Staple Name="rice brown"/>
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
+        <staple name="rice brown"/>
+      </stage>
+      <stage>
         Break
-        <Dairy Quantity="4" Unit="" Name="eggs" />
+        <dairy quantity="4" unit="" name="eggs" />
         into the curry and simmer until set.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Meat and Pasta Stew" Meals="2">
-      <Stage>
-        In a <Utensil Name="pan" /> fry
-        <Meat Quantity="400" Unit="g" Name="meat" Process="chopped"/>
+    <recipe title="Meat and Pasta Stew" meals="2">
+      <stage>
+        In a <utensil name="pan" /> fry
+        <meat quantity="400" unit="g" name="meat" process="chopped"/>
         in
-        <Check Quantity="2" Unit="tbsp" Name="oil" />
+        <check quantity="2" unit="tbsp" name="oil" />
         until done.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="400" Unit="g" Name="canned tomatoes" Process="chopped"/>,
-        <Vegetable Quantity="400" Unit="g" Name="carrots" Process="chopped"/>,
-        <Water Quantity="500" Unit="ml" Name="water" />,
-        <Check Quantity="10" Unit="tbsp" Name="sherry" />
+        <grocery quantity="400" unit="g" name="canned tomatoes" process="chopped"/>,
+        <vegetable quantity="400" unit="g" name="carrots" process="chopped"/>,
+        <water quantity="500" unit="ml" name="water" />,
+        <check quantity="10" unit="tbsp" name="sherry" />
         and
-        <Check Quantity="1" Unit="" Name="stock cube" Process="crumbled"/>
+        <check quantity="1" unit="" name="stock cube" process="crumbled"/>
         and simmer for 20 minutes.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Grocery Quantity="400" Unit="g" Name="pasta shells" />
+        <grocery quantity="400" unit="g" name="pasta shells" />
         simmer for 15 minutes.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
-        <Vegetable Quantity="800" Unit="g" Name="frozen peas" />
+        <vegetable quantity="800" unit="g" name="frozen peas" />
         and simmer for 5 minutes.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Sausage Spaghetti" Meals="2">
-      <Stage>
-        <Staple Name="spaghetti"/>
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> simmer
-        <Vegetable Quantity="1" Unit="clove" Name="garlic" Process="crushed"/>,
-        <Check Quantity="2" Unit="tbsp" Name="oil" />,
-        <Grocery Quantity="150" Unit="ml" Name="wine" />,
-        <Grocery Quantity="150" Unit="g" Name="tomato puree" />,
-        <Check Quantity="1" Unit="tsp" Name="mixed herbs" />,
-        <Grocery Quantity="400" Unit="g" Name="canned tomatoes" Process="chopped"/>
+    <recipe title="Sausage Spaghetti" meals="2">
+      <stage>
+        <staple name="spaghetti"/>
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> simmer
+        <vegetable quantity="1" unit="clove" name="garlic" process="crushed"/>,
+        <check quantity="2" unit="tbsp" name="oil" />,
+        <grocery quantity="150" unit="ml" name="wine" />,
+        <grocery quantity="150" unit="g" name="tomato puree" />,
+        <check quantity="1" unit="tsp" name="mixed herbs" />,
+        <grocery quantity="400" unit="g" name="canned tomatoes" process="chopped"/>
         and
-        <Meat Quantity="400" Unit="g" Name="sausages" Process="chopped"/>
+        <meat quantity="400" unit="g" name="sausages" process="chopped"/>
         until sausages done.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Chilli Spaghetti" Meals="1">
-      <Stage>
-        <Staple Name="spaghetti"/>
-      </Stage>
-      <Stage>
-        In a <Utensil Name="wok" /> fry
-        <Vegetable Quantity="1" Unit="" Name="chilli" Process="chopped"/>,
-        <Vegetable Quantity="1" Unit="clove" Name="garlic" Process="crushed"/>
+    <recipe title="Chilli Spaghetti" meals="1">
+      <stage>
+        <staple name="spaghetti"/>
+      </stage>
+      <stage>
+        In a <utensil name="wok" /> fry
+        <vegetable quantity="1" unit="" name="chilli" process="chopped"/>,
+        <vegetable quantity="1" unit="clove" name="garlic" process="crushed"/>
         in
-        <Vegetable Quantity="1" Unit="tbsp" Name="olive oil" />
+        <vegetable quantity="1" unit="tbsp" name="olive oil" />
         and
-        <Vegetable Quantity="25" Unit="g" Name="butter" />
+        <vegetable quantity="25" unit="g" name="butter" />
         for 1 minute.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Stir in
         the juice of
-        <Vegetable Quantity="1" Unit="" Name="lemon" />
+        <vegetable quantity="1" unit="" name="lemon" />
         and
-        <Check Quantity="1" Unit="tsp" Name="basil" />.
-      </Stage>
-    </Recipe>
+        <check quantity="1" unit="tsp" name="basil" />.
+      </stage>
+    </recipe>
 
-  </Menu>
-</Book>
+  </menu>
+</book>

@@ -17,12 +17,12 @@
 	Expand the utensils, this is in the second step so they can get added to
   the expanded staples.
 	-->
-  <xsl:template match="Utensil">
-    <xsl:if test="@Name='bowl'">mixing bowl</xsl:if>
-    <xsl:if test="@Name='casserole'">casserole dish</xsl:if>
-    <xsl:if test="@Name='frying'">frying pan</xsl:if>
-    <xsl:if test="@Name='pan'">sauce pan</xsl:if>
-    <xsl:if test="@Name='wok'">large wok</xsl:if>
+  <xsl:template match="utensil">
+    <xsl:if test="@name='bowl'">mixing bowl</xsl:if>
+    <xsl:if test="@name='casserole'">casserole dish</xsl:if>
+    <xsl:if test="@name='frying'">frying pan</xsl:if>
+    <xsl:if test="@name='pan'">sauce pan</xsl:if>
+    <xsl:if test="@name='wok'">large wok</xsl:if>
   </xsl:template>
 
   <!--
@@ -30,13 +30,13 @@
   vegetable shopping list can be split between the first and second
   week.  The counter is provided by an extension function (increment).
   -->
-  <xsl:template match="Menu">
-    <xsl:element name="Menu">
-      <xsl:attribute name="Title">
-        <xsl:value-of select="@Title" />
+  <xsl:template match="menu">
+    <xsl:element name="menu">
+      <xsl:attribute name="title">
+        <xsl:value-of select="@title" />
       </xsl:attribute>
       <xsl:variable name="reset" select="increment:Reset(0)" />
-      <xsl:apply-templates select="Recipe" />
+      <xsl:apply-templates select="recipe" />
     </xsl:element>
   </xsl:template>
 
@@ -44,21 +44,21 @@
 	Replace the Meals value with and incrementing value, then apply
   any other templates.
 	-->
-  <xsl:template match="Recipe">
+  <xsl:template match="recipe">
     <xsl:copy>
-      <xsl:attribute name="Title">
-        <xsl:value-of select="@Title" />
+      <xsl:attribute name="title">
+        <xsl:value-of select="@title" />
       </xsl:attribute>
-      <xsl:attribute name="Meals">
-        <xsl:value-of select="@Meals" />
+      <xsl:attribute name="meals">
+        <xsl:value-of select="@meals" />
       </xsl:attribute>
-      <xsl:variable name="MealsCounter" select="increment:Counter(@Meals)" />
-      <xsl:attribute name="MealsCounter">
+      <xsl:variable name="MealsCounter" select="increment:Counter(@meals)" />
+      <xsl:attribute name="mealsCounter">
         <xsl:value-of select="$MealsCounter" />
       </xsl:attribute>
-      <xsl:attribute name="MealsLabel">
+      <xsl:attribute name="mealsLabel">
         <xsl:choose>
-          <xsl:when test="@Meals = 2">
+          <xsl:when test="@meals = 2">
             <xsl:value-of select="$MealsCounter - 1" />-<xsl:value-of select="$MealsCounter" />
           </xsl:when>
           <xsl:otherwise>
@@ -74,7 +74,7 @@
   Add the calorie and fat values to each ingredient so they can be summed
   later on.
   -->
-  <xsl:template match="Check|Dairy|Grocery|Meat|Vegetable">
+  <xsl:template match="check|dairy|grocery|meat|vegetable">
     <xsl:element name="{name(.)}">
       <!-- copy the other attributes -->
       <xsl:for-each select="@*">
@@ -83,11 +83,11 @@
         </xsl:attribute>
       </xsl:for-each>
       <!-- add data attributes -->
-      <xsl:attribute name="Calories">
-        <xsl:value-of select="ingredient:portionCalories(@Quantity, @Unit, @Name)"/>
+      <xsl:attribute name="calories">
+        <xsl:value-of select="ingredient:portionCalories(@quantity, @unit, @name)"/>
       </xsl:attribute>
-      <xsl:attribute name="Fat">
-        <xsl:value-of select="ingredient:portionFat(@Quantity, @Unit, @Name)"/>
+      <xsl:attribute name="fat">
+        <xsl:value-of select="ingredient:portionFat(@quantity, @unit, @name)"/>
       </xsl:attribute>
     </xsl:element>
   </xsl:template>

@@ -12,17 +12,17 @@
 	<!--
 	Format for the book, and introduction
 	-->
-	<xsl:template match="Book">
+	<xsl:template match="book">
     <xsl:text>% Content Begins&#10;</xsl:text>
-    <xsl:apply-templates select="Menu" />
+    <xsl:apply-templates select="menu" />
     <xsl:text>% Content Ends&#10;</xsl:text>
 	</xsl:template>
 
 	<!--
   Format for the menu
 	-->
-	<xsl:template match="Menu">
-		\begin{menu}{<xsl:value-of select="@Title" />}
+	<xsl:template match="menu">
+		\begin{menu}{<xsl:value-of select="@title" />}
     <xsl:apply-templates />
     \clearpage
     \end{menu}
@@ -31,18 +31,18 @@
   <!--
   Recipe List
   -->
-  <xsl:template match="RecipeList">
+  <xsl:template match="recipeList">
     \begin{recipelist}
-    <xsl:for-each select="./Title">
+    <xsl:for-each select="./title">
       <xsl:if test="(position() > 0 and position() &lt; 5)">
-        {\scriptsize[<xsl:value-of select="@MealsLabel" />]} <xsl:value-of select="." />\\<xsl:if test="position() = 4">%</xsl:if>
+        {\scriptsize[<xsl:value-of select="@mealsLabel" />]} <xsl:value-of select="." />\\<xsl:if test="position() = 4">%</xsl:if>
       </xsl:if>
     </xsl:for-each>
     \end{recipelist}%
     \begin{recipelist}
-    <xsl:for-each select="./Title">
+    <xsl:for-each select="./title">
       <xsl:if test="position() > 4">
-        {\scriptsize[<xsl:value-of select="@MealsLabel" />]} <xsl:value-of select="." />\\<xsl:if test="position() = 8">%</xsl:if>
+        {\scriptsize[<xsl:value-of select="@mealsLabel" />]} <xsl:value-of select="." />\\<xsl:if test="position() = 8">%</xsl:if>
       </xsl:if>
     </xsl:for-each>
     \end{recipelist}\par%
@@ -53,18 +53,18 @@
   Be aware that LaTeX is sensitive to white space, specifically there must be no
   new paragraphs between the minipages, for them to end up side by side.
 	-->
-  <xsl:template match="ShoppingLists">
+  <xsl:template match="shoppingLists">
     \subsection*{Shopping Lists}
-    <xsl:for-each select="./Shopping">%
-      \begin{shoppinglist}{<xsl:value-of select="@Title" />}
-      <xsl:for-each select="./Item">
-        <xsl:if test="number(sum(./Quantity)) = number(sum(./Quantity))"><!-- Sometimes there isn't an amount -->
-          <xsl:value-of select="sum(./Quantity)" />
+    <xsl:for-each select="./shopping">%
+      \begin{shoppinglist}{<xsl:value-of select="@title" />}
+      <xsl:for-each select="./item">
+        <xsl:if test="number(sum(./quantity)) = number(sum(./quantity))"><!-- Sometimes there isn't an amount -->
+          <xsl:value-of select="sum(./quantity)" />
           <xsl:text> </xsl:text>
         </xsl:if>
-        <xsl:value-of select="@Unit" /><xsl:text> </xsl:text>
-        <xsl:value-of select="@Name" /><xsl:text> </xsl:text>
-        <xsl:if test="../@Title != 'Check'">{\scriptsize[<xsl:call-template name="join"><xsl:with-param name="valueList" select="./MealsLabel"/></xsl:call-template>]}</xsl:if>\\
+        <xsl:value-of select="@unit" /><xsl:text> </xsl:text>
+        <xsl:value-of select="@name" /><xsl:text> </xsl:text>
+        <xsl:if test="../@title != 'check'">{\scriptsize[<xsl:call-template name="join"><xsl:with-param name="valueList" select="./mealsLabel"/></xsl:call-template>]}</xsl:if>\\
       </xsl:for-each>%
       \end{shoppinglist}%
       <xsl:if test="(position() mod 2) != 1">\par\vfil </xsl:if>%
@@ -99,12 +99,12 @@
 	Format for the recipe using the recipe environment, if it is an odd
 	number in the menu then clear the page before you begin.
 	-->
-	<xsl:template match="Recipe">
-    \begin{recipe}{<xsl:value-of select="@Meals" />}{<xsl:value-of select="@Title" />}% Calories: <xsl:value-of select="format-number(sum(./Ingredients/Item/@Calories),'##0' )" />
-    <xsl:apply-templates select="Ingredients" />
-    <xsl:apply-templates select="Index" />
+	<xsl:template match="recipe">
+    \begin{recipe}{<xsl:value-of select="@meals" />}{<xsl:value-of select="@title" />}% Calories: <xsl:value-of select="format-number(sum(./ingredients/item/@calories),'##0' )" />
+    <xsl:apply-templates select="ingredients" />
+    <xsl:apply-templates select="index" />
     \begin{instructions}
-    <xsl:apply-templates select="Stage" />
+    <xsl:apply-templates select="stage" />
     \end{instructions}
     \end{recipe}%
   </xsl:template>
@@ -112,42 +112,42 @@
   <!--
 		Format for the index markers
 	-->
-  <xsl:template match="Index">
-		\index{<xsl:value-of select="normalize-space(text())" /><xsl:if test="./Sub != ''">!<xsl:value-of select="./Sub" /></xsl:if>}
+  <xsl:template match="index">
+		\index{<xsl:value-of select="normalize-space(text())" /><xsl:if test="./sub != ''">!<xsl:value-of select="./sub" /></xsl:if>}
 	</xsl:template>
 
   <!--
 		Format for the ingredients list in the ingredients environment
 	-->
-	<xsl:template match="Ingredients">
+	<xsl:template match="ingredients">
 		\begin{ingredients}
-		<xsl:apply-templates select="Item" />
+		<xsl:apply-templates select="item" />
 		\end{ingredients}
 	</xsl:template>
-	<xsl:template match="Item">
-		<xsl:value-of select="@Quantity" /><xsl:text> </xsl:text>
-		<xsl:value-of select="@Unit" /><xsl:text> </xsl:text>
-		<xsl:value-of select="@Name" /><xsl:text> </xsl:text>
-		<xsl:if test="@Process != ''">(<xsl:value-of select="@Process" />)</xsl:if> \\
+	<xsl:template match="item">
+		<xsl:value-of select="@quantity" /><xsl:text> </xsl:text>
+		<xsl:value-of select="@unit" /><xsl:text> </xsl:text>
+		<xsl:value-of select="@name" /><xsl:text> </xsl:text>
+		<xsl:if test="@process != ''">(<xsl:value-of select="@process" />)</xsl:if> \\
 	</xsl:template>
 
   <!--
 		Format for the stage and layout the ingredient within the stage
 	-->
-	<xsl:template match="Stage">\item <xsl:apply-templates /></xsl:template>
-	<xsl:template match="Vegetable|Grocery|Meat|Dairy|Check|Water">
-		<xsl:value-of select="@Quantity" />
-    <xsl:if test="@Unit">
+	<xsl:template match="stage">\item <xsl:apply-templates /></xsl:template>
+	<xsl:template match="vegetable|grocery|meat|dairy|check|water">
+		<xsl:value-of select="@quantity" />
+    <xsl:if test="@unit">
       <xsl:text>~</xsl:text>
     </xsl:if>
-		<xsl:value-of select="@Unit" /><xsl:text> </xsl:text>
-		<xsl:value-of select="@Process" /><xsl:text> </xsl:text>
-		<xsl:value-of select="@Name" />
+		<xsl:value-of select="@unit" /><xsl:text> </xsl:text>
+		<xsl:value-of select="@process" /><xsl:text> </xsl:text>
+		<xsl:value-of select="@name" />
 	</xsl:template>
-  <xsl:template match="Temperature">
-    <xsl:if test="@Level='low'">(160$^{\circ}$C, Gas 3, 325$^{\circ}$F)</xsl:if>
-    <xsl:if test="@Level='medium'">(200$^{\circ}$C, Gas 5, 380$^{\circ}$F)</xsl:if>
-    <xsl:if test="@Level='high'">(240$^{\circ}$C, Gas 9, 475$^{\circ}$F)</xsl:if>
+  <xsl:template match="temperature">
+    <xsl:if test="@level='low'">(160$^{\circ}$C, Gas 3, 325$^{\circ}$F)</xsl:if>
+    <xsl:if test="@level='medium'">(200$^{\circ}$C, Gas 5, 380$^{\circ}$F)</xsl:if>
+    <xsl:if test="@level='high'">(240$^{\circ}$C, Gas 9, 475$^{\circ}$F)</xsl:if>
   </xsl:template>
 
 </xsl:stylesheet>

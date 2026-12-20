@@ -22,6 +22,14 @@ def test_update_schema_writes_ingredient_enumerations(tmp_path, monkeypatch):
 
     # ASSERT
     output = etree.parse(str(tmp_path / "CookML.xsd"))
+    assert output.xpath(
+        "//xsd:element[@name='book']",
+        namespaces={"xsd": XSD_NAMESPACE},
+    )
+    assert output.xpath(
+        "//xsd:attribute[@name='title']",
+        namespaces={"xsd": XSD_NAMESPACE},
+    )
     grocery = output.xpath(
         "//xsd:simpleType[@name='Grocery']/xsd:restriction/xsd:enumeration/"
         "@value",

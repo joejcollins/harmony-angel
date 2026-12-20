@@ -15,34 +15,34 @@ def test_shrink_wrap_applies_stylesheets_to_refined_books(
     interim_data_dir = tmp_path / "refined"
     interim_data_dir.mkdir()
     processed_data_dir = tmp_path / "wrapped"
-    source = """<Book>
-      <Menu Title="First menu">
-        <RecipeList>
-          <Title MealsLabel="1">Recipe one</Title>
-          <Title MealsLabel="0">Recipe without servings</Title>
-        </RecipeList>
-        <ShoppingLists>
-          <Shopping Title="Groceries">
-            <Item Name="flour" Unit="g" Meal="Recipe one"
-                  MealsCounter="1" MealsLabel="1">
-              <Quantity>100</Quantity>
-              <MealsLabel>1</MealsLabel>
-            </Item>
-          </Shopping>
-        </ShoppingLists>
-        <Recipe Title="Recipe one" Meals="1">
-          <Ingredients>
-            <Item Quantity="100" Unit="g" Name="flour"/>
-          </Ingredients>
-          <Index>Category<Sub>Recipe one</Sub></Index>
-          <Stage>Mix ingredients.</Stage>
-        </Recipe>
-        <Recipe Title="Recipe without servings" Meals="">
-          <Ingredients/>
-          <Stage>Serve.</Stage>
-        </Recipe>
-      </Menu>
-    </Book>"""
+    source = """<book>
+      <menu title="First menu">
+        <recipeList>
+          <title mealsLabel="1">Recipe one</title>
+          <title mealsLabel="0">Recipe without servings</title>
+        </recipeList>
+        <shoppingLists>
+          <shopping title="Groceries">
+            <item name="flour" unit="g" meal="Recipe one"
+                  mealsCounter="1" mealsLabel="1">
+              <quantity>100</quantity>
+              <mealsLabel>1</mealsLabel>
+            </item>
+          </shopping>
+        </shoppingLists>
+        <recipe title="Recipe one" meals="1">
+          <ingredients>
+            <item quantity="100" unit="g" name="flour"/>
+          </ingredients>
+          <index>Category<sub>Recipe one</sub></index>
+          <stage>Mix ingredients.</stage>
+        </recipe>
+        <recipe title="Recipe without servings" meals="">
+          <ingredients/>
+          <stage>Serve.</stage>
+        </recipe>
+      </menu>
+    </book>"""
     for prefix in ("FoodFile", "JoesRecipeBook"):
         source_filename = (
             f"{prefix}_005_concatenate_shopping_lists.xml"

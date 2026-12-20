@@ -6,64 +6,64 @@
   <!--
   Copy everything that has no other pattern defined
   -->
-  <xsl:template match="Book">
-    <Book>
-      <xsl:apply-templates select="Menu" />
-    </Book>
+  <xsl:template match="book">
+    <book>
+      <xsl:apply-templates select="menu" />
+    </book>
   </xsl:template>
   <!--
   Format the Menu and select the ingredients into separate shopping lists.
   The vegetables are listed twice so they can be filtered at a later stage
   into lists for the first and second week.
 	-->
-  <xsl:template match="Menu">
-    <xsl:element name="Menu">
-      <xsl:attribute name="Title">
-        <xsl:value-of select="@Title" />
+  <xsl:template match="menu">
+    <xsl:element name="menu">
+      <xsl:attribute name="title">
+        <xsl:value-of select="@title" />
       </xsl:attribute>
-      <RecipeList>
-        <xsl:for-each select="Recipe">
-          <xsl:element name="Title">
-            <xsl:attribute name="MealsLabel">
-              <xsl:value-of select="@MealsLabel" />
+      <recipeList>
+        <xsl:for-each select="recipe">
+          <xsl:element name="title">
+            <xsl:attribute name="mealsLabel">
+              <xsl:value-of select="@mealsLabel" />
             </xsl:attribute>
-            <xsl:value-of select="@Title" />
+            <xsl:value-of select="@title" />
           </xsl:element>
         </xsl:for-each>
-      </RecipeList>
-      <ShoppingLists>
-        <Shopping Title="Vegetables">
+      </recipeList>
+      <shoppingLists>
+        <shopping title="Vegetables">
           <xsl:call-template name="ShoppingList" >
-            <xsl:with-param name="List" select="'Vegetable'"/>
+            <xsl:with-param name="List" select="'vegetable'"/>
           </xsl:call-template>
-        </Shopping>
-        <Shopping Title="Groceries">
+        </shopping>
+        <shopping title="Groceries">
           <xsl:call-template name="ShoppingList" >
-            <xsl:with-param name="List" select="'Grocery'"/>
+            <xsl:with-param name="List" select="'grocery'"/>
           </xsl:call-template>
-        </Shopping>
-        <Shopping Title="Meat">
+        </shopping>
+        <shopping title="Meat">
           <xsl:call-template name="ShoppingList" >
-            <xsl:with-param name="List" select="'Meat'"/>
+            <xsl:with-param name="List" select="'meat'"/>
           </xsl:call-template>
-        </Shopping>
-        <Shopping Title="Dairy">
+        </shopping>
+        <shopping title="Dairy">
           <xsl:call-template name="ShoppingList" >
-            <xsl:with-param name="List" select="'Dairy'"/>
+            <xsl:with-param name="List" select="'dairy'"/>
           </xsl:call-template>
-        </Shopping>
-        <Shopping Title="Check">
+        </shopping>
+        <shopping title="Check">
           <xsl:call-template name="ShoppingList" >
-            <xsl:with-param name="List" select="'Check'"/>
+            <xsl:with-param name="List" select="'check'"/>
           </xsl:call-template>
-        </Shopping>
-        <Shopping Title="Extra Vegetables">
+        </shopping>
+        <shopping title="Extra Vegetables">
           <xsl:call-template name="ShoppingList" >
-            <xsl:with-param name="List" select="'Vegetable'"/>
+            <xsl:with-param name="List" select="'vegetable'"/>
           </xsl:call-template>
-        </Shopping>
-      </ShoppingLists>
-      <xsl:apply-templates select="Recipe" />
+        </shopping>
+      </shoppingLists>
+      <xsl:apply-templates select="recipe" />
     </xsl:element>
   </xsl:template>
 
@@ -72,26 +72,26 @@
   -->
   <xsl:template name="ShoppingList">
     <xsl:param name="List" />
-        <xsl:for-each select="Recipe/Stage/*[name() = $List]">
-          <xsl:sort select="@Name" />
-          <xsl:element name="Item">
-            <xsl:attribute name="Name">
-              <xsl:value-of select="@Name" />
+        <xsl:for-each select="recipe/stage/*[name() = $List]">
+          <xsl:sort select="@name" />
+          <xsl:element name="item">
+            <xsl:attribute name="name">
+              <xsl:value-of select="@name" />
             </xsl:attribute>
-            <xsl:attribute name="Quantity">
-              <xsl:value-of select="@Quantity" />
+            <xsl:attribute name="quantity">
+              <xsl:value-of select="@quantity" />
             </xsl:attribute>
-            <xsl:attribute name="Unit">
-              <xsl:value-of select="@Unit" />
+            <xsl:attribute name="unit">
+              <xsl:value-of select="@unit" />
             </xsl:attribute>
-            <xsl:attribute name="Meal">
-              <xsl:value-of select="../../@Title" />
+            <xsl:attribute name="meal">
+              <xsl:value-of select="../../@title" />
             </xsl:attribute>
-            <xsl:attribute name="MealsCounter">
-              <xsl:value-of select="../../@MealsCounter" />
+            <xsl:attribute name="mealsCounter">
+              <xsl:value-of select="../../@mealsCounter" />
             </xsl:attribute>
-            <xsl:attribute name="MealsLabel">
-              <xsl:value-of select="../../@MealsLabel" />
+            <xsl:attribute name="mealsLabel">
+              <xsl:value-of select="../../@mealsLabel" />
             </xsl:attribute>
           </xsl:element>
         </xsl:for-each>
@@ -100,35 +100,35 @@
   <!--
   Recipe layout
 	-->
-  <xsl:template match="Recipe">
-    <Recipe Title="{@Title}" Meals="{@Meals}">
-      <xsl:apply-templates select="Index" />
-      <xsl:element name="Ingredients">
-        <xsl:for-each select="Stage/Vegetable|Stage/Grocery|Stage/Dairy|Stage/Meat|Stage/Check">
-          <Item Quantity="{@Quantity}" Unit="{@Unit}" Name="{@Name}" Calories="{@Calories}">
-            <xsl:if test ="(@Process != '')">
-              <xsl:attribute name="Process">
-                <xsl:value-of select="@Process" />
+  <xsl:template match="recipe">
+    <recipe title="{@title}" meals="{@meals}">
+      <xsl:apply-templates select="index" />
+      <xsl:element name="ingredients">
+        <xsl:for-each select="stage/vegetable|stage/grocery|stage/dairy|stage/meat|stage/check">
+          <item quantity="{@quantity}" unit="{@unit}" name="{@name}" calories="{@calories}">
+            <xsl:if test ="(@process != '')">
+              <xsl:attribute name="process">
+                <xsl:value-of select="@process" />
               </xsl:attribute>
             </xsl:if>
-          </Item>
+          </item>
         </xsl:for-each>
       </xsl:element>
-      <xsl:apply-templates select="Stage" />
-    </Recipe>
+      <xsl:apply-templates select="stage" />
+    </recipe>
   </xsl:template>
 
   <!--
 	The contents of the stage can be copied without any transformations.
 	-->
-  <xsl:template match="Stage">
+  <xsl:template match="stage">
     <xsl:copy-of select="." />
   </xsl:template>
 
   <!--
 	The contents of the index tag can be copied without any transformations.
 	-->
-  <xsl:template match="Index">
+  <xsl:template match="index">
     <xsl:copy-of select="." />
   </xsl:template>
 

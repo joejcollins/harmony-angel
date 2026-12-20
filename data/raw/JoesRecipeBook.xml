@@ -1,136 +1,136 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Book xmlns="https://joejcollins.github.io/CookML.xsd"
+<book xmlns="https://joejcollins.github.io/CookML.xsd"
       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
       xsi:schemaLocation="https://joejcollins.github.io/CookML.xsd ../wrapped/CookML.xsd">
 
-  <Menu Title="Starters and Sides">
+  <menu title="Starters and Sides">
 
 
-    <Recipe Title="Swedish Pizza Salad">
-      <Stage>
+    <recipe title="Swedish Pizza Salad">
+      <stage>
         Finely slice
-        <Vegetable Quantity="500" Unit="g" Name="cabbage" Process="sliced"/>.
-      </Stage>
-      <Stage>
-        In a <Utensil Name="bowl"/> mix
-        <Check Quantity="5" Unit="tsp" Name="wine vinegar"/>,
-        <Check Quantity="5" Unit="tsp" Name="oil"/>,
-        <Check Quantity="2" Unit="tbsp" Name="sugar"/>,
-        <Check Quantity="0.5" Unit="tsp" Name="pepper"/>,
-        <Check Quantity="0.5" Unit="tsp" Name="oregano"/>
+        <vegetable quantity="500" unit="g" name="cabbage" process="sliced"/>.
+      </stage>
+      <stage>
+        In a <utensil name="bowl"/> mix
+        <check quantity="5" unit="tsp" name="wine vinegar"/>,
+        <check quantity="5" unit="tsp" name="oil"/>,
+        <check quantity="2" unit="tbsp" name="sugar"/>,
+        <check quantity="0.5" unit="tsp" name="pepper"/>,
+        <check quantity="0.5" unit="tsp" name="oregano"/>
         and
-        <Check Quantity="0.5" Unit="tsp" Name="basil"/>.
-      </Stage>
-      <Stage>
+        <check quantity="0.5" unit="tsp" name="basil"/>.
+      </stage>
+      <stage>
         Pour the dressing over the cabbage and toss thoroughly.
         Cover and
         refrigerate for one hour before serving.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-  </Menu>
+  </menu>
 
-  <Menu Title="Main Meals">
-    <Recipe Title="Sausage and potatoes German style" Meals="2">
-      <Stage>
-        In a <Utensil Name="pan" /> boil
-        <Vegetable Quantity="1500" Unit="g" Name="potatoes" Process="chopped"/>
+  <menu title="Main Meals">
+    <recipe title="Sausage and potatoes German style" meals="2">
+      <stage>
+        In a <utensil name="pan" /> boil
+        <vegetable quantity="1500" unit="g" name="potatoes" process="chopped"/>
         until nearly done.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Put in
-        <Vegetable Quantity="500" Unit="g" Name="apples" />
+        <vegetable quantity="500" unit="g" name="apples" />
         and simmer until apples soft.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Drain and mash with
-        <Dairy Quantity="25" Unit="g" Name="butter" />.
-      </Stage>
-      <Stage>
+        <dairy quantity="25" unit="g" name="butter" />.
+      </stage>
+      <stage>
         Grill
-        <Meat Quantity="500" Unit="g" Name="sausages" />
+        <meat quantity="500" unit="g" name="sausages" />
         and serve with the potatoes.
-      </Stage>
-    </Recipe>
-  </Menu>
+      </stage>
+    </recipe>
+  </menu>
 
 
-  <Menu Title="Biscuits and Cakes">
-    <Recipe Title="St Lucia Saffron Buns">
-      <Stage>
+  <menu title="Biscuits and Cakes">
+    <recipe title="St Lucia Saffron Buns">
+      <stage>
         Put the
-        <Dairy Quantity="300" Unit="ml" Name="whole milk"/>
+        <dairy quantity="300" unit="ml" name="whole milk"/>
         in a small
-        <Utensil Name="pan"/>
+        <utensil name="pan"/>
         and gently heat until steaming. Use a pestle and mortar to prepare
-        <Check Quantity="0.5" Unit="g" Name="saffron" Process="ground"/>.
+        <check quantity="0.5" unit="g" name="saffron" process="ground"/>.
         Add it to the milk with
-        <Dairy Quantity="75" Unit="g" Name="unsalted butter"/>.
+        <dairy quantity="75" unit="g" name="unsalted butter"/>.
         Swirl to melt the butter, then set aside until lukewarm.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         In a large
-        <Utensil Name="bowl"/>
+        <utensil name="bowl"/>
         mix
-        <Grocery Quantity="500" Unit="g" Name="strong white bread flour"/>,
-        <Check Quantity="100" Unit="g" Name="golden caster sugar"/>,
-        <Check Quantity="1" Unit="tsp" Name="salt"/> and
-        <Grocery Quantity="7" Unit="g" Name="fast-action yeast"/>.
+        <grocery quantity="500" unit="g" name="strong white bread flour"/>,
+        <check quantity="100" unit="g" name="golden caster sugar"/>,
+        <check quantity="1" unit="tsp" name="salt"/> and
+        <grocery quantity="7" unit="g" name="fast-action yeast"/>.
         Make a well in the middle and pour in the milk mixture and
-        <Dairy Quantity="1" Name="eggs" Process="beaten"/>.
+        <dairy quantity="1" name="eggs" process="beaten"/>.
         Mix to form a sticky dough, then knead for about 10 minutes until smooth
         and elastic. Put the dough into a lightly greased bowl and cover with cling
         film lightly coated with a little
-        <Check Name="oil"/>.
+        <check name="oil"/>.
         Leave in a warm place for about 1 hour, until doubled in size.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         Knock back the dough and divide into 12 equal portions. Cover the pieces with
         oiled cling film while shaping. Roll each piece into a 30cm strand, then roll
         each end into the middle to form an S-shape. Place on a parchment-lined baking
         tray. Cover with oiled cling film and prove until almost doubled in size.
         If making ahead, keep the dough in the fridge overnight and bake in the
         morning. While the buns prove, heat the oven to 200C/180C fan/gas 6.
-      </Stage>
-      <Stage>
+      </stage>
+      <stage>
         When ready to bake, brush the buns with extra
-        <Dairy Name="eggs" Process="beaten"/>
+        <dairy name="eggs" process="beaten"/>
         and press a currant from the
-        <Grocery Quantity="24" Name="currants"/>
+        <grocery quantity="24" name="currants"/>
         into the centre of each spiral. Bake for about 15 minutes, then allow to
         cool before serving. These are best eaten on the day they are made and will
         keep for a couple of days.
-      </Stage>
-    </Recipe>
+      </stage>
+    </recipe>
 
-    <Recipe Title="Joe's Biscuits">
-      <Stage>
+    <recipe title="Joe's Biscuits">
+      <stage>
         In a
-        <Utensil Name="bowl" />
+        <utensil name="bowl" />
         mix together
-        <Grocery Name="plain flour" Quantity="110" Unit="g" />,
-        <Grocery Name="plain flour" Quantity="110" Unit="g" />,
-        <Grocery Name="oats" Quantity="110" Unit="g" />
+        <grocery name="plain flour" quantity="110" unit="g" />,
+        <grocery name="plain flour" quantity="110" unit="g" />,
+        <grocery name="oats" quantity="110" unit="g" />
         and
-        <Grocery Name="sugar" Quantity="30" Unit="g" />.
-      </Stage>
-      <Stage>
+        <grocery name="sugar" quantity="30" unit="g" />.
+      </stage>
+      <stage>
         Rub in
-        <Dairy Name="butter" Quantity="30" Unit="g" />.
-      </Stage>
-      <Stage></Stage>
-    </Recipe>
-  </Menu>
+        <dairy name="butter" quantity="30" unit="g" />.
+      </stage>
+      <stage></stage>
+    </recipe>
+  </menu>
 
-  <Menu Title="Pålegg">
-    <Recipe Title="Humous">
-      <Stage>
-      </Stage>
-    </Recipe>
-    <Recipe Title="Brown Cheese">
-      <Stage>
-      </Stage>
-    </Recipe>
-  </Menu>
+  <menu title="Pålegg">
+    <recipe title="Humous">
+      <stage>
+      </stage>
+    </recipe>
+    <recipe title="Brown Cheese">
+      <stage>
+      </stage>
+    </recipe>
+  </menu>
 
-</Book>
+</book>
