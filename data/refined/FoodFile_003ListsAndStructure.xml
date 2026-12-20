@@ -43,8 +43,8 @@
         <Item Name="can chick peas" Quantity="400" Unit="g" Meal="Chick Pea and Tomato Curry" MealsCounter="6" MealsLabel="5-6"/>
         <Item Name="can curry" Quantity="400" Unit="g" Meal="Curry and Couscous" MealsCounter="7" MealsLabel="7"/>
         <Item Name="can tomatoes" Quantity="400" Unit="g" Meal="Chick Pea and Tomato Curry" MealsCounter="6" MealsLabel="5-6"/>
-        <Item Name="cous cous" Quantity="200" Unit="g" Meal="Curry and Couscous" MealsCounter="7" MealsLabel="7"/>
-        <Item Name="cous cous" Quantity="400" Unit="g" Meal="Tofu and Peppers" MealsCounter="13" MealsLabel="12-13"/>
+        <Item Name="couscous" Quantity="200" Unit="g" Meal="Curry and Couscous" MealsCounter="7" MealsLabel="7"/>
+        <Item Name="couscous" Quantity="400" Unit="g" Meal="Tofu and Peppers" MealsCounter="13" MealsLabel="12-13"/>
         <Item Name="frozen peas" Quantity="400" Unit="g" Meal="Stir Fried Egg Rice" MealsCounter="11" MealsLabel="10-11"/>
         <Item Name="pasta shapes" Quantity="400" Unit="g" Meal="Pasta and Bacon in White Sauce" MealsCounter="9" MealsLabel="8-9"/>
         <Item Name="plain flour" Quantity="2" Unit="tbsp" Meal="Pasta and Bacon in White Sauce" MealsCounter="9" MealsLabel="8-9"/>
@@ -307,7 +307,7 @@
       <Index>Curry<Sub>Curry and Couscous</Sub></Index>
       <Ingredients>
         <Item Quantity="400" Unit="g" Name="can curry" Calories="360"/>
-        <Item Quantity="200" Unit="g" Name="cous cous" Calories="352"/>
+        <Item Quantity="200" Unit="g" Name="couscous" Calories="352"/>
       </Ingredients>
       <Stage>
         In a sauce pan warm
@@ -317,7 +317,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="200" Calories="352" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="200" Calories="352" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="300"/>,
     and cover, leave to stand for 10 minutes.
@@ -436,7 +436,7 @@
     <Recipe Title="Tofu and Peppers" Meals="2">
       <Index>Vegan<Sub>Tofu and Peppers</Sub></Index>
       <Ingredients>
-        <Item Quantity="400" Unit="g" Name="cous cous" Calories="704"/>
+        <Item Quantity="400" Unit="g" Name="couscous" Calories="704"/>
         <Item Quantity="1" Unit="" Name="red chilli" Calories="0" Process="chopped"/>
         <Item Quantity="1" Unit="" Name="green chilli" Calories="0" Process="chopped"/>
         <Item Quantity="150" Unit="g" Name="red pepper" Calories="60" Process="sliced"/>
@@ -449,7 +449,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -972,7 +972,7 @@
         <Item Name="can tomatoes" Quantity="400" Unit="g" Meal="Green Shakshuka" MealsCounter="11" MealsLabel="10-11"/>
         <Item Name="can tuna fish" Quantity="150" Unit="g" Meal="Pasta and Pesto" MealsCounter="7" MealsLabel="7"/>
         <Item Name="cashew nuts" Quantity="200" Unit="g" Meal="Carrot Curry" MealsCounter="6" MealsLabel="5-6"/>
-        <Item Name="cous cous" Quantity="400" Unit="g" Meal="Parsnip and Carrot Couscous" MealsCounter="13" MealsLabel="12-13"/>
+        <Item Name="couscous" Quantity="400" Unit="g" Meal="Parsnip and Carrot Couscous" MealsCounter="13" MealsLabel="12-13"/>
         <Item Name="frozen peas" Quantity="200" Unit="g" Meal="Carrot Curry" MealsCounter="6" MealsLabel="5-6"/>
         <Item Name="frozen peas" Quantity="400" Unit="g" Meal="Green Shakshuka" MealsCounter="11" MealsLabel="10-11"/>
         <Item Name="olives" Quantity="200" Unit="g" Meal="Parsnip and Carrot Couscous" MealsCounter="13" MealsLabel="12-13"/>
@@ -1339,7 +1339,7 @@
         <Item Quantity="0.5" Unit="tsp" Name="ground ginger" Calories="0"/>
         <Item Quantity="0.5" Unit="tsp" Name="ground turmeric" Calories="0"/>
         <Item Quantity="0.5" Unit="tsp" Name="ground cardamom" Calories="0"/>
-        <Item Quantity="400" Unit="g" Name="cous cous" Calories="704"/>
+        <Item Quantity="400" Unit="g" Name="couscous" Calories="704"/>
         <Item Quantity="200" Unit="g" Name="olives" Calories="300" Process="chopped"/>
         <Item Quantity="1" Unit="" Name="lemon" Calories="0" Process="juiced"/>
         <Item Quantity="500" Unit="g" Name="yoghurt" Calories="295"/>
@@ -1368,7 +1368,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -1471,7 +1471,7 @@
         <Item Name="can tomatoes" Quantity="800" Unit="g" Meal="Chicken and Tomato Curry" MealsCounter="9" MealsLabel="8-9"/>
         <Item Name="can tomatoes" Quantity="400" Unit="g" Meal="Tomato Tofu" MealsCounter="13" MealsLabel="12-13"/>
         <Item Name="cashew nuts" Quantity="150" Unit="g" Meal="Lentil and Vegetable Curry" MealsCounter="6" MealsLabel="5-6"/>
-        <Item Name="cous cous" Quantity="400" Unit="g" Meal="Lentil and Vegetable Curry" MealsCounter="6" MealsLabel="5-6"/>
+        <Item Name="couscous" Quantity="400" Unit="g" Meal="Lentil and Vegetable Curry" MealsCounter="6" MealsLabel="5-6"/>
         <Item Name="creamed coconut" Quantity="200" Unit="g" Meal="Lentil and Vegetable Curry" MealsCounter="6" MealsLabel="5-6"/>
         <Item Name="hazel nuts" Quantity="100" Unit="g" Meal="Parsnip and Barley Nut Roast" MealsCounter="11" MealsLabel="10-11"/>
         <Item Name="horseradish sauce" Quantity="160" Unit="g" Meal="Vegetable Shepherds Pie" MealsCounter="4" MealsLabel="3-4"/>
@@ -1675,7 +1675,7 @@
         <Item Quantity="200" Unit="g" Name="raisins" Calories="598"/>
         <Item Quantity="150" Unit="g" Name="cashew nuts" Calories="829.5" Process="chopped"/>
         <Item Quantity="1" Unit="" Name="lemon" Calories="0" Process="juiced"/>
-        <Item Quantity="400" Unit="g" Name="cous cous" Calories="704"/>
+        <Item Quantity="400" Unit="g" Name="couscous" Calories="704"/>
       </Ingredients>
       <Stage>
         In a sauce pan in
@@ -1722,7 +1722,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -2004,7 +2004,7 @@
         <Item Name="can kidney beans" Quantity="800" Unit="g" Meal="Beans and Bulgur Wheat" MealsCounter="13" MealsLabel="12-13"/>
         <Item Name="can tomatoes" Quantity="400" Unit="g" Meal="Hungarian Goulash" MealsCounter="2" MealsLabel="1-2"/>
         <Item Name="can tomatoes" Quantity="400" Unit="g" Meal="Beans and Bulgur Wheat" MealsCounter="13" MealsLabel="12-13"/>
-        <Item Name="cous cous" Quantity="400" Unit="g" Meal="Hungarian Goulash" MealsCounter="2" MealsLabel="1-2"/>
+        <Item Name="couscous" Quantity="400" Unit="g" Meal="Hungarian Goulash" MealsCounter="2" MealsLabel="1-2"/>
         <Item Name="oven ready chips" Quantity="800" Unit="g" Meal="Egg and Chips" MealsCounter="14" MealsLabel="14"/>
         <Item Name="peanuts" Quantity="100" Unit="g" Meal="Bean and Nut Roast" MealsCounter="6" MealsLabel="5-6"/>
         <Item Name="plain flour" Quantity="1" Unit="tbsp" Meal="Hungarian Goulash" MealsCounter="2" MealsLabel="1-2"/>
@@ -2089,7 +2089,7 @@
         <Item Quantity="1" Unit="tsp" Name="paprika" Calories="0"/>
         <Item Quantity="400" Unit="g" Name="can tomatoes" Calories="64" Process="chopped"/>
         <Item Quantity="150" Unit="g" Name="red pepper" Calories="60" Process="sliced"/>
-        <Item Quantity="400" Unit="g" Name="cous cous" Calories="704"/>
+        <Item Quantity="400" Unit="g" Name="couscous" Calories="704"/>
         <Item Quantity="150" Unit="ml" Name="soured cream" Calories="316.73"/>
       </Ingredients>
       <Stage>
@@ -2117,7 +2117,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -2459,8 +2459,8 @@
         <Item Name="can sweetcorn" Quantity="800" Unit="g" Meal="Sweet Corn and Bacon" MealsCounter="14" MealsLabel="14"/>
         <Item Name="can tomatoes" Quantity="300" Unit="g" Meal="Aubergine and Beans" MealsCounter="4" MealsLabel="3-4"/>
         <Item Name="capers" Quantity="50" Unit="g" Meal="Halloumi Couscous" MealsCounter="6" MealsLabel="5-6"/>
-        <Item Name="cous cous" Quantity="400" Unit="g" Meal="Chicken Tagine" MealsCounter="2" MealsLabel="1-2"/>
-        <Item Name="cous cous" Quantity="400" Unit="g" Meal="Halloumi Couscous" MealsCounter="6" MealsLabel="5-6"/>
+        <Item Name="couscous" Quantity="400" Unit="g" Meal="Chicken Tagine" MealsCounter="2" MealsLabel="1-2"/>
+        <Item Name="couscous" Quantity="400" Unit="g" Meal="Halloumi Couscous" MealsCounter="6" MealsLabel="5-6"/>
         <Item Name="creamed coconut" Quantity="25" Unit="g" Meal="Tarka Dhal" MealsCounter="13" MealsLabel="12-13"/>
         <Item Name="dried apricots" Quantity="150" Unit="g" Meal="Chicken Tagine" MealsCounter="2" MealsLabel="1-2"/>
         <Item Name="flaked almonds" Quantity="100" Unit="g" Meal="Chicken Tagine" MealsCounter="2" MealsLabel="1-2"/>
@@ -2566,7 +2566,7 @@
         <Item Quantity="1" Unit="" Name="lemon" Calories="0" Process="juiced"/>
         <Item Quantity="2" Unit="tbsp" Name="honey" Calories="129.5"/>
         <Item Quantity="1" Unit="cube" Name="stock" Calories="0" Process="crumbled"/>
-        <Item Quantity="400" Unit="g" Name="cous cous" Calories="704"/>
+        <Item Quantity="400" Unit="g" Name="couscous" Calories="704"/>
         <Item Quantity="100" Unit="g" Name="flaked almonds" Calories="630" Process="toasted"/>
         <Item Quantity="" Unit="" Name="fresh coriander" Calories="0" Process="chopped"/>
       </Ingredients>
@@ -2603,7 +2603,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -2668,7 +2668,7 @@
         <Item Quantity="50" Unit="g" Name="capers" Calories="11.5"/>
         <Item Quantity="200" Unit="g" Name="halloumi cheese" Calories="632" Process="chopped"/>
         <Item Quantity="100" Unit="g" Name="olives" Calories="150" Process="chopped"/>
-        <Item Quantity="400" Unit="g" Name="cous cous" Calories="704"/>
+        <Item Quantity="400" Unit="g" Name="couscous" Calories="704"/>
         <Item Quantity="2" Unit="tbsp" Name="olive oil" Calories="243.98"/>
         <Item Quantity="1" Unit="" Name="lime" Calories="0"/>
         <Item Quantity="1" Unit="tbsp" Name="ground cumin" Calories="0"/>
@@ -2699,7 +2699,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -2715,7 +2715,7 @@
         and warm through.
       </Stage>
       <Stage>
-        Put the vegetables on to the cous cous.
+        Put the vegetables on to the couscous.
         Then a layer of
         <Vegetable Quantity="1" Name="lettuce" Process="chopped" Calories="0" Fat="1.5"/>.
         Then the olive oil mixture.
@@ -2998,8 +2998,8 @@
         <Item Name="can tomatoes" Quantity="400" Unit="g" Meal="Onion and Tomato Lasagna" MealsCounter="4" MealsLabel="3-4"/>
         <Item Name="can tuna fish" Quantity="150" Unit="g" Meal="Tuna Bake" MealsCounter="2" MealsLabel="1-2"/>
         <Item Name="corn flour" Quantity="1" Unit="tbsp" Meal="Tofu and Runner Bean Stir Fry" MealsCounter="6" MealsLabel="5-6"/>
-        <Item Name="cous cous" Quantity="200" Unit="g" Meal="Quick Dummy" MealsCounter="7" MealsLabel="7"/>
-        <Item Name="cous cous" Quantity="200" Unit="g" Meal="Quick Dummy" MealsCounter="14" MealsLabel="14"/>
+        <Item Name="couscous" Quantity="200" Unit="g" Meal="Quick Dummy" MealsCounter="7" MealsLabel="7"/>
+        <Item Name="couscous" Quantity="200" Unit="g" Meal="Quick Dummy" MealsCounter="14" MealsLabel="14"/>
         <Item Name="frozen peas" Quantity="200" Unit="g" Meal="Tuna Bake" MealsCounter="2" MealsLabel="1-2"/>
         <Item Name="lasagna" Quantity="200" Unit="g" Meal="Onion and Tomato Lasagna" MealsCounter="4" MealsLabel="3-4"/>
         <Item Name="naan bread" Quantity="4" Unit="" Meal="Indian Tomatoes" MealsCounter="11" MealsLabel="10-11"/>
@@ -3217,13 +3217,13 @@
     <Recipe Title="Quick Dummy" Meals="1">
       <Index>Quick<Sub>Quick Dummy</Sub></Index>
       <Ingredients>
-        <Item Quantity="200" Unit="g" Name="cous cous" Calories="352"/>
+        <Item Quantity="200" Unit="g" Name="couscous" Calories="352"/>
       </Ingredients>
       <Stage>
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="200" Calories="352" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="200" Calories="352" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="300"/>,
     and cover, leave to stand for 10 minutes.
@@ -3366,13 +3366,13 @@
     <Recipe Title="Quick Dummy" Meals="1">
       <Index>Quick<Sub>Quick Dummy</Sub></Index>
       <Ingredients>
-        <Item Quantity="200" Unit="g" Name="cous cous" Calories="352"/>
+        <Item Quantity="200" Unit="g" Name="couscous" Calories="352"/>
       </Ingredients>
       <Stage>
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="200" Calories="352" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="200" Calories="352" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="300"/>,
     and cover, leave to stand for 10 minutes.
@@ -3426,7 +3426,7 @@
         <Item Name="can tomatoes" Quantity="400" Unit="g" Meal="Lentil Dhansak" MealsCounter="13" MealsLabel="12-13"/>
         <Item Name="cashew nuts" Quantity="150" Unit="g" Meal="Lentil Dhansak" MealsCounter="13" MealsLabel="12-13"/>
         <Item Name="cider" Quantity="400" Unit="ml" Meal="Sausages in Cider" MealsCounter="9" MealsLabel="8-9"/>
-        <Item Name="cous cous" Quantity="400" Unit="g" Meal="Lentil Dhansak" MealsCounter="13" MealsLabel="12-13"/>
+        <Item Name="couscous" Quantity="400" Unit="g" Meal="Lentil Dhansak" MealsCounter="13" MealsLabel="12-13"/>
         <Item Name="creamed coconut" Quantity="100" Unit="g" Meal="Egg Curry" MealsCounter="11" MealsLabel="10-11"/>
         <Item Name="creamed coconut" Quantity="200" Unit="ml" Meal="Lentil Dhansak" MealsCounter="13" MealsLabel="12-13"/>
         <Item Name="flaked almonds" Quantity="100" Unit="g" Meal="Chicken Pilaf" MealsCounter="2" MealsLabel="1-2"/>
@@ -3779,7 +3779,7 @@
         <Item Quantity="150" Unit="g" Name="cashew nuts" Calories="829.5"/>
         <Item Quantity="200" Unit="ml" Name="creamed coconut" Calories="1351.38"/>
         <Item Quantity="150" Unit="g" Name="red pepper" Calories="60" Process="chopped"/>
-        <Item Quantity="400" Unit="g" Name="cous cous" Calories="704"/>
+        <Item Quantity="400" Unit="g" Name="couscous" Calories="704"/>
         <Item Quantity="1" Unit="" Name="lemon" Calories="0" Process="juiced"/>
       </Ingredients>
       <Stage>
@@ -3818,7 +3818,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -4349,9 +4349,9 @@
         <Item Name="can tomatoes" Quantity="400" Unit="g" Meal="Sausage and Beans" MealsCounter="9" MealsLabel="8-9"/>
         <Item Name="can tomatoes" Quantity="400" Unit="g" Meal="Red Pepper Pasta" MealsCounter="11" MealsLabel="10-11"/>
         <Item Name="can tomatoes" Quantity="800" Unit="g" Meal="Vegetable Cous Cous" MealsCounter="13" MealsLabel="12-13"/>
-        <Item Name="cous cous" Quantity="200" Unit="g" Meal="Quick Dummy" MealsCounter="7" MealsLabel="7"/>
-        <Item Name="cous cous" Quantity="400" Unit="g" Meal="Vegetable Cous Cous" MealsCounter="13" MealsLabel="12-13"/>
-        <Item Name="cous cous" Quantity="200" Unit="g" Meal="Quick Dummy" MealsCounter="14" MealsLabel="14"/>
+        <Item Name="couscous" Quantity="200" Unit="g" Meal="Quick Dummy" MealsCounter="7" MealsLabel="7"/>
+        <Item Name="couscous" Quantity="400" Unit="g" Meal="Vegetable Cous Cous" MealsCounter="13" MealsLabel="12-13"/>
+        <Item Name="couscous" Quantity="200" Unit="g" Meal="Quick Dummy" MealsCounter="14" MealsLabel="14"/>
         <Item Name="flaked almonds" Quantity="100" Unit="g" Meal="Vegetable Cous Cous" MealsCounter="13" MealsLabel="12-13"/>
         <Item Name="frozen peas" Quantity="400" Unit="g" Meal="Red Pepper Pasta" MealsCounter="11" MealsLabel="10-11"/>
         <Item Name="gravy granules" Quantity="4" Unit="tsp" Meal="Shepherds Pie" MealsCounter="2" MealsLabel="1-2"/>
@@ -4608,13 +4608,13 @@
     <Recipe Title="Quick Dummy" Meals="1">
       <Index>Quick<Sub>Quick Dummy</Sub></Index>
       <Ingredients>
-        <Item Quantity="200" Unit="g" Name="cous cous" Calories="352"/>
+        <Item Quantity="200" Unit="g" Name="couscous" Calories="352"/>
       </Ingredients>
       <Stage>
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="200" Calories="352" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="200" Calories="352" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="300"/>,
     and cover, leave to stand for 10 minutes.
@@ -4733,7 +4733,7 @@
         <Item Quantity="1" Unit="cube" Name="stock" Calories="0" Process="crumbled"/>
         <Item Quantity="400" Unit="g" Name="can chick peas" Calories="476" Process="drained"/>
         <Item Quantity="800" Unit="g" Name="can tomatoes" Calories="128" Process="chopped"/>
-        <Item Quantity="400" Unit="g" Name="cous cous" Calories="704"/>
+        <Item Quantity="400" Unit="g" Name="couscous" Calories="704"/>
         <Item Quantity="100" Unit="g" Name="flaked almonds" Calories="630" Process="toasted"/>
         <Item Quantity="500" Unit="g" Name="yoghurt" Calories="295"/>
       </Ingredients>
@@ -4763,7 +4763,7 @@
       </Stage>
       <Stage>
         Make a space in the middle and pour in
-        <Grocery Quantity="400" Unit="g" Name="cous cous" Calories="704" Fat="1.5"/>
+        <Grocery Quantity="400" Unit="g" Name="couscous" Calories="704" Fat="1.5"/>
         in the middle, cover,
         and leave to stand for 10 minutes.
       </Stage>
@@ -4777,13 +4777,13 @@
     <Recipe Title="Quick Dummy" Meals="1">
       <Index>Quick<Sub>Quick Dummy</Sub></Index>
       <Ingredients>
-        <Item Quantity="200" Unit="g" Name="cous cous" Calories="352"/>
+        <Item Quantity="200" Unit="g" Name="couscous" Calories="352"/>
       </Ingredients>
       <Stage>
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="200" Calories="352" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="200" Calories="352" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="300"/>,
     and cover, leave to stand for 10 minutes.
@@ -4832,7 +4832,7 @@
         <Item Name="brown rice" Quantity="400" Unit="g" Meal="Coconut Dahl" MealsCounter="13" MealsLabel="12-13"/>
         <Item Name="can sweetcorn" Quantity="200" Unit="g" Meal="Vegetables and Pasta" MealsCounter="4" MealsLabel="3-4"/>
         <Item Name="can tomatoes" Quantity="400" Unit="g" Meal="Sweet and Sour Celery" MealsCounter="6" MealsLabel="5-6"/>
-        <Item Name="cous cous" Quantity="400" Unit="g" Meal="Chicken and Carrot Tagine" MealsCounter="9" MealsLabel="8-9"/>
+        <Item Name="couscous" Quantity="400" Unit="g" Meal="Chicken and Carrot Tagine" MealsCounter="9" MealsLabel="8-9"/>
         <Item Name="desiccated coconut" Quantity="100" Unit="g" Meal="Coconut Dahl" MealsCounter="13" MealsLabel="12-13"/>
         <Item Name="green lentils" Quantity="200" Unit="g" Meal="Green Lentil Lasagne" MealsCounter="11" MealsLabel="10-11"/>
         <Item Name="lasagna" Quantity="450" Unit="g" Meal="Green Lentil Lasagne" MealsCounter="11" MealsLabel="10-11"/>
@@ -5090,7 +5090,7 @@
         <Item Quantity="3" Unit="tsp" Name="ground coriander" Calories="0"/>
         <Item Quantity="3" Unit="tbsp" Name="oil" Calories="369.95"/>
         <Item Quantity="2" Unit="tbsp" Name="raisins" Calories="0"/>
-        <Item Quantity="400" Unit="g" Name="cous cous" Calories="704"/>
+        <Item Quantity="400" Unit="g" Name="couscous" Calories="704"/>
         <Item Quantity="1" Unit="" Name="lemon" Calories="0" Process="juiced"/>
       </Ingredients>
       <Stage>
@@ -5116,7 +5116,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -5313,10 +5313,10 @@
         <Item Name="brown rice" Quantity="400" Unit="g" Meal="Fletchs Chicken Curry" MealsCounter="9" MealsLabel="8-9"/>
         <Item Name="can evaporated milk" Quantity="400" Unit="g" Meal="Roasted Vegetable Pie" MealsCounter="11" MealsLabel="10-11"/>
         <Item Name="can tomatoes" Quantity="400" Unit="g" Meal="Fletchs Chicken Curry" MealsCounter="9" MealsLabel="8-9"/>
-        <Item Name="cous cous" Quantity="400" Unit="g" Meal="Mushroom Stew" MealsCounter="6" MealsLabel="5-6"/>
-        <Item Name="cous cous" Quantity="200" Unit="g" Meal="Quick Dummy" MealsCounter="7" MealsLabel="7"/>
-        <Item Name="cous cous" Quantity="400" Unit="g" Meal="Vegan Dummy" MealsCounter="13" MealsLabel="12-13"/>
-        <Item Name="cous cous" Quantity="200" Unit="g" Meal="Quick Dummy" MealsCounter="14" MealsLabel="14"/>
+        <Item Name="couscous" Quantity="400" Unit="g" Meal="Mushroom Stew" MealsCounter="6" MealsLabel="5-6"/>
+        <Item Name="couscous" Quantity="200" Unit="g" Meal="Quick Dummy" MealsCounter="7" MealsLabel="7"/>
+        <Item Name="couscous" Quantity="400" Unit="g" Meal="Vegan Dummy" MealsCounter="13" MealsLabel="12-13"/>
+        <Item Name="couscous" Quantity="200" Unit="g" Meal="Quick Dummy" MealsCounter="14" MealsLabel="14"/>
         <Item Name="gravy granules" Quantity="4" Unit="tsp" Meal="Woolton Pie" MealsCounter="4" MealsLabel="3-4"/>
         <Item Name="pearl barley" Quantity="150" Unit="g" Meal="Mushroom Stew" MealsCounter="6" MealsLabel="5-6"/>
         <Item Name="plain flour" Quantity="1" Unit="tbsp" Meal="Lamb Hotpot" MealsCounter="2" MealsLabel="1-2"/>
@@ -5477,7 +5477,7 @@
         <Item Quantity="4" Unit="tbsp" Name="soy sauce" Calories="34.34"/>
         <Item Quantity="5" Unit="tbsp" Name="sherry" Calories="87"/>
         <Item Quantity="1" Unit="cube" Name="stock" Calories="0" Process="crumbled"/>
-        <Item Quantity="400" Unit="g" Name="cous cous" Calories="704"/>
+        <Item Quantity="400" Unit="g" Name="couscous" Calories="704"/>
       </Ingredients>
       <Stage>
         In a large wok fry
@@ -5507,7 +5507,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -5516,13 +5516,13 @@
     <Recipe Title="Quick Dummy" Meals="1">
       <Index>Quick<Sub>Quick Dummy</Sub></Index>
       <Ingredients>
-        <Item Quantity="200" Unit="g" Name="cous cous" Calories="352"/>
+        <Item Quantity="200" Unit="g" Name="couscous" Calories="352"/>
       </Ingredients>
       <Stage>
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="200" Calories="352" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="200" Calories="352" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="300"/>,
     and cover, leave to stand for 10 minutes.
@@ -5607,13 +5607,13 @@
     <Recipe Title="Vegan Dummy" Meals="2">
       <Index>Vegan<Sub>Vegan Dummy</Sub></Index>
       <Ingredients>
-        <Item Quantity="400" Unit="g" Name="cous cous" Calories="704"/>
+        <Item Quantity="400" Unit="g" Name="couscous" Calories="704"/>
       </Ingredients>
       <Stage>
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -5622,13 +5622,13 @@
     <Recipe Title="Quick Dummy" Meals="1">
       <Index>Quick<Sub>Quick Dummy</Sub></Index>
       <Ingredients>
-        <Item Quantity="200" Unit="g" Name="cous cous" Calories="352"/>
+        <Item Quantity="200" Unit="g" Name="couscous" Calories="352"/>
       </Ingredients>
       <Stage>
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="200" Calories="352" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="200" Calories="352" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="300"/>,
     and cover, leave to stand for 10 minutes.

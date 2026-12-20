@@ -26,7 +26,7 @@
   </xsl:template>
   <!--
 	Expanding the staples is the first step because they use the utensils
-  (which will be replaced with localised text) and because the staple
+  (which will be replaced with localized text) and because the staple
   tag will add other ingredients to the shopping lists.
 	-->
   <!-- Couscous -->
@@ -35,7 +35,7 @@
     In a
     <Utensil Name="pan" />
     place
-    <Grocery Unit="g" Name="cous cous">
+    <Grocery Unit="g" Name="couscous">
       <xsl:attribute name="Quantity" >
         <xsl:value-of select="($Meals div 2) * 400"/>
       </xsl:attribute>
@@ -248,7 +248,9 @@
     </Water>
     boil for 5 minutes then drain.
   </xsl:template>
-  <!-- Remove source indentation after staples and keep the Stage boundary readable. -->
+  <!--
+  Remove source indentation after staples and keep the Stage boundary readable.
+  -->
   <xsl:template match="text()[preceding-sibling::*[1][self::cml:Staple]]">
 	  <xsl:text>      </xsl:text>
     <xsl:value-of select="normalize-space(.)"/>
@@ -257,9 +259,9 @@
     </xsl:if>
   </xsl:template>
   <!--
-  Remove all the namespaces (to make it easier to read).  The namespace is really
-  only there in the first place to get the editor to respond to the xsd.  After this
-  point there will be no editing by hand anyway.
+  Remove all the namespaces (to make it easier to read).  The namespace is
+  really only there in the first place to get the editor to respond to the xsd.
+  After this point there will be no editing by hand anyway.
 	-->
   <xsl:template match="*">
     <!-- remove element prefix (if any) -->

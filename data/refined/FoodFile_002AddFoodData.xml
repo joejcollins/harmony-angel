@@ -146,7 +146,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="200" Calories="352" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="200" Calories="352" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="300"/>,
     and cover, leave to stand for 10 minutes.
@@ -241,7 +241,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -757,7 +757,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -924,7 +924,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -1126,7 +1126,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -1374,7 +1374,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -1439,7 +1439,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -1455,7 +1455,7 @@
         and warm through.
       </Stage>
       <Stage>
-        Put the vegetables on to the cous cous.
+        Put the vegetables on to the couscous.
         Then a layer of
         <Vegetable Quantity="1" Name="lettuce" Process="chopped" Calories="0" Fat="1.5"/>.
         Then the olive oil mixture.
@@ -1761,7 +1761,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="200" Calories="352" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="200" Calories="352" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="300"/>,
     and cover, leave to stand for 10 minutes.
@@ -1873,7 +1873,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="200" Calories="352" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="200" Calories="352" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="300"/>,
     and cover, leave to stand for 10 minutes.
@@ -2117,7 +2117,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -2528,7 +2528,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="200" Calories="352" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="200" Calories="352" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="300"/>,
     and cover, leave to stand for 10 minutes.
@@ -2635,7 +2635,7 @@
       </Stage>
       <Stage>
         Make a space in the middle and pour in
-        <Grocery Quantity="400" Unit="g" Name="cous cous" Calories="704" Fat="1.5"/>
+        <Grocery Quantity="400" Unit="g" Name="couscous" Calories="704" Fat="1.5"/>
         in the middle, cover,
         and leave to stand for 10 minutes.
       </Stage>
@@ -2652,7 +2652,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="200" Calories="352" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="200" Calories="352" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="300"/>,
     and cover, leave to stand for 10 minutes.
@@ -2800,7 +2800,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -3031,7 +3031,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -3043,7 +3043,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="200" Calories="352" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="200" Calories="352" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="300"/>,
     and cover, leave to stand for 10 minutes.
@@ -3110,7 +3110,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="400" Calories="704" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="400" Calories="704" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="600"/>,
     and cover, leave to stand for 10 minutes.
@@ -3122,7 +3122,7 @@
     In a
     sauce pan
     place
-    <Grocery Unit="g" Name="cous cous" Quantity="200" Calories="352" Fat="1.5"/>
+    <Grocery Unit="g" Name="couscous" Quantity="200" Calories="352" Fat="1.5"/>
     pour on
     <Water Unit="ml" Name="boiling water" Quantity="300"/>,
     and cover, leave to stand for 10 minutes.

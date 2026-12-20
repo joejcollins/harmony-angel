@@ -55,6 +55,12 @@ def test_recipe_book_runs_shared_steps_and_keeps_intermediate_structure(
     )
 
     # ASSERT
+    food_data = etree.parse(
+        str(interim_data_dir / "JoesRecipeBook_002AddFoodData.xml")
+    )
+    grocery = food_data.xpath("//*[local-name()='Grocery']")[0]
+    assert grocery.get("Calories") == "364"
+    assert grocery.get("Fat") == "1.5"
     for stylesheet_name in REFINE_XSLT_FILES:
         intermediate_name = (
             f"JoesRecipeBook_{stylesheet_name.removesuffix('.xslt')}.xml"

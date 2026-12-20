@@ -1,7 +1,7 @@
 """Refine the CookML source books for wrapping."""
 
-import csv
 import math
+from functools import partial
 from importlib.resources import as_file
 
 from lxml import etree
@@ -12,14 +12,13 @@ from harmony_angel.config import (
     REFINE_ASSETS_DIR,
     REFINE_XSLT_FILES,
 )
+from harmony_angel.enhance.refine.ingredients import (
+    load_ingredients,
+    portion_calories,
+    portion_fat,
+    xpath_number,
+)
 from harmony_angel.enhance.refine.schema import update_schema
-
-
-def _load_ingredients() -> list[dict[str, str]]:
-    with (RAW_DATA_DIR / "Ingredients.csv").open(
-        newline="", encoding="utf-8-sig"
-    ) as source:
-        return list(csv.DictReader(source))
 
 
 def _parse_asset(
@@ -29,90 +28,16 @@ def _parse_asset(
         return etree.parse(str(asset_path), parser)
 
 
-def _xpath_value(value: object) -> str:
-    if isinstance(value, list):
-        return str(value[0]) if value else ""
-    return str(value)
-
-
-def _xpath_number(value: object) -> float:
-    try:
-        return float(_xpath_value(value))
-    except ValueError:
-        return math.nan
-
-
-def _format_number(value: float) -> str:
-    if math.isnan(value):
-        return "NaN"
-    if math.isinf(value):
-        return "-Infinity" if value < 0 else "Infinity"
-    result = str(value)
-    return result[:-2] if result.endswith(".0") else result
-
-
-class _IngredientFunctions:
-    def __init__(self, ingredients: list[dict[str, str]]) -> None:
-        self.ingredients: list[dict[str, str]] = ingredients
-
-    def _portion_calories(
-        self, _context: object, quantity: object, unit: object, name: object
-    ) -> str:
-        quantity = _xpath_number(quantity)
-        unit = _xpath_value(unit)
-        name = _xpath_value(name)
-        ingredient = next(
-            (
-                item
-                for item in self.ingredients
-                if item["IngredientName"] == name
-            ),
-            None,
-        )
-        if ingredient is None:
-            print(f"{name} not found in ingredients list.")
-            return "0"
-
-        calories = 0.0
-        if unit == "tbsp":
-            quantity *= 15
-            unit = "ml"
-        elif unit == "tsp":
-            quantity *= 5
-            unit = "ml"
-
-        if unit == "ml":
-            calories = (
-                quantity
-                / 100
-                * float(ingredient["CaloriesIn100g"])
-                * float(ingredient["SpecificGravity"])
-            )
-            calories = round(calories, 2)
-        elif unit == "g":
-            calories = quantity / 100 * float(ingredient["CaloriesIn100g"])
-        elif unit == "" and math.isnan(quantity):
-            calories = 0
-
-        return _format_number(calories)
-
-    @staticmethod
-    def _portion_fat(
-        _context: object, _quantity: object, _unit: object, _name: object
-    ) -> str:
-        return "1.5"
-
-
 class _MealCounter:
     def __init__(self) -> None:
         self.counter = 0
 
     def _reset(self, _context: object, value: object) -> str:
-        self.counter = int(_xpath_number(value))
+        self.counter = int(xpath_number(value))
         return ""
 
     def _increment(self, _context: object, value: object) -> int:
-        meals = _xpath_number(value)
+        meals = xpath_number(value)
         if not math.isnan(meals):
             self.counter += int(meals)
         return self.counter
@@ -124,16 +49,15 @@ def _apply_refinement_stylesheets(
     intermediate_prefix: str,
 ) -> None:
     parser = etree.XMLParser(remove_blank_text=False, resolve_entities=False)
-    ingredient_functions = _IngredientFunctions(ingredients)
     INTERIM_DATA_DIR.mkdir(parents=True, exist_ok=True)
 
     for stylesheet_name in REFINE_XSLT_FILES:
         counter = _MealCounter()
         etree.FunctionNamespace("urn:Ingredient")["PortionCalories"] = (
-            ingredient_functions._portion_calories
+            partial(portion_calories, ingredients)
         )
         etree.FunctionNamespace("urn:Ingredient")["PortionFat"] = (
-            ingredient_functions._portion_fat
+            portion_fat
         )
         etree.FunctionNamespace("urn:Increment")["Reset"] = counter._reset
         etree.FunctionNamespace("urn:Increment")["Counter"] = counter._increment
@@ -166,7 +90,7 @@ def _refine_recipe_book(ingredients: list[dict[str, str]]) -> None:
 
 def main() -> None:
     """Refine both source books."""
-    ingredients = _load_ingredients()
+    ingredients = load_ingredients()
     update_schema(ingredients)
     _refine_food_file(ingredients)
     _refine_recipe_book(ingredients)
