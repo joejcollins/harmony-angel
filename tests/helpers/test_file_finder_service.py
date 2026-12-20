@@ -1,6 +1,6 @@
 """File finder service, to find the project root."""
 
-from harmony_angel.helpers import file_finder_service
+from harmony_angel.utilities import file_finder_service
 
 
 def test_find_file_upwards_might_not_be_found() -> None:

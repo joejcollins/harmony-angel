@@ -11,7 +11,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 from loguru import logger
 
-from harmony_angel.helpers import file_finder_service
+from harmony_angel.utilities import file_finder_service
 
 # Load environment variables from .env file if it exists
 load_dotenv()
