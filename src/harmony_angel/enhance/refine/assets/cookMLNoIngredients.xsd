@@ -214,7 +214,7 @@
       <xsd:enumeration value="wok" />
     </xsd:restriction>
   </xsd:simpleType>
-  <!-- Generated from Ingredients.csv, subject to change -->
+  <!-- Generated from ingredients.csv, subject to change -->
   <!-- A restriction on the types ingredient allowed. -->
   <xsd:simpleType name="Check">
     <xsd:annotation>

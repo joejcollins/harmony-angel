@@ -8,7 +8,7 @@ from harmony_angel.config import RAW_DATA_DIR
 
 def load_ingredients() -> list[dict[str, str]]:
     """Load ingredient data from the raw CSV."""
-    with (RAW_DATA_DIR / "Ingredients.csv").open(
+    with (RAW_DATA_DIR / "ingredients.csv").open(
         newline="", encoding="utf-8-sig"
     ) as source:
         return list(csv.DictReader(source))

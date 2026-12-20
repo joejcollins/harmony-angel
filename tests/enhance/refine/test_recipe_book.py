@@ -16,7 +16,7 @@ def test_recipe_book_runs_shared_steps_and_keeps_intermediate_structure(
     # ARRANGE
     raw_data_dir = tmp_path / "raw"
     raw_data_dir.mkdir()
-    (raw_data_dir / "JoesRecipeBook.xml").write_text(
+    (raw_data_dir / "joes_recipe_book.xml").write_text(
         """<book xmlns="https://joejcollins.github.io/CookML.xsd">
           <menu title="First menu">
             <recipe title="Recipe without serving count">

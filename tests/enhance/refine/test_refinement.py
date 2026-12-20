@@ -15,7 +15,7 @@ def test_refine_writes_each_intermediate_result(
     # ARRANGE
     raw_data_dir = tmp_path / "raw"
     raw_data_dir.mkdir()
-    (raw_data_dir / "FoodFile.xml").write_text("<Root/>", encoding="utf-8")
+    (raw_data_dir / "food_file.xml").write_text("<Root/>", encoding="utf-8")
     interim_data_dir = tmp_path / "refined"
     processed_data_dir = tmp_path / "wrapped"
 
@@ -51,7 +51,7 @@ def test_refine_writes_each_intermediate_result(
         refinement, "REFINE_XSLT_FILES", tuple(stylesheets)
     )
     monkeypatch.setattr(refinement, "_parse_asset", parse_test_stylesheet)
-    source_tree = etree.parse(str(raw_data_dir / "FoodFile.xml"))
+    source_tree = etree.parse(str(raw_data_dir / "food_file.xml"))
 
     # ACT
     refinement._apply_refinement_stylesheets(source_tree, [], "FoodFile")

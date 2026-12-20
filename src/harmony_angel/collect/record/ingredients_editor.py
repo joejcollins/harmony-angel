@@ -7,7 +7,7 @@ from harmony_angel.config import RAW_DATA_DIR
 
 st.title("Ingredient Collection & Manager")
 
-csv_path = RAW_DATA_DIR / "Ingredients.csv"
+csv_path = RAW_DATA_DIR / "ingredients.csv"
 
 
 @st.cache_data
@@ -23,5 +23,5 @@ edited_df = st.data_editor(df, num_rows="dynamic", use_container_width=True)
 
 if st.button("Save Changes"):
     edited_df.to_csv(csv_path, index=False, encoding="utf-8-sig")
-    st.success("Ingredients.csv successfully updated!")
+    st.success("ingredients.csv successfully updated!")
     st.cache_data.clear()

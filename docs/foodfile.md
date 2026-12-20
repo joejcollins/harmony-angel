@@ -7,14 +7,14 @@ shopping-list content.
 
 ## How it is organized
 
-The main recipe collection is `data/raw/FoodFile.xml`. A `<Menu>` groups
-recipes, and each `<Recipe>` can specify a title, number of meals, and one or
-more `<Index>` categories. Recipe instructions are split into `<Stage>`
-elements. Ingredient elements such as `<Vegetable>`, `<Meat>`, `<Dairy>`,
-`<Staple>`, and `<Check>` identify what is needed; quantities, units, and
+The main recipe collection is `data/raw/food_file.xml`. A `<menu>` groups
+recipes, and each `<recipe>` can specify a title, number of meals, and one or
+more `<index>` categories. Recipe instructions are split into `<stage>`
+elements. Ingredient elements such as `<vegetable>`, `<meat>`, `<dairy>`,
+`<staple>`, and `<check>` identify what is needed; quantities, units, and
 preparation details can be recorded as attributes.
 
-Ingredient data in `data/raw/Ingredients.csv` supplies the ingredient list
+Ingredient data in `data/raw/ingredients.csv` supplies the ingredient list
 used to build the CookML XML schema and to calculate nutrition information
 where available. XSLT transformations turn the recipe XML into LaTeX report
 content and the generated schema.
@@ -29,7 +29,7 @@ printing.
 
 ## Joe's Recipe Book
 
-`data/raw/JoesRecipeBook.xml` uses the same XML recipe format, grouped into
+`data/raw/joes_recipe_book.xml` uses the same XML recipe format, grouped into
 menus. The generated book keeps those menus as chapters, includes a title page,
 table of contents, and recipe index, and lays out up to two recipes per page.
 Its PDF is `reports/JoesRecipeBook/JoesRecipeBook.pdf`.

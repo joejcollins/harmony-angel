@@ -78,13 +78,13 @@ def _apply_refinement_stylesheets(
 
 def _refine_food_file(ingredients: list[dict[str, str]]) -> None:
     parser = etree.XMLParser(remove_blank_text=False, resolve_entities=False)
-    tree = etree.parse(str(RAW_DATA_DIR / "FoodFile.xml"), parser)
+    tree = etree.parse(str(RAW_DATA_DIR / "food_file.xml"), parser)
     _apply_refinement_stylesheets(tree, ingredients, "FoodFile")
 
 
 def _refine_recipe_book(ingredients: list[dict[str, str]]) -> None:
     parser = etree.XMLParser(remove_blank_text=False, resolve_entities=False)
-    tree = etree.parse(str(RAW_DATA_DIR / "JoesRecipeBook.xml"), parser)
+    tree = etree.parse(str(RAW_DATA_DIR / "joes_recipe_book.xml"), parser)
     _apply_refinement_stylesheets(tree, ingredients, "JoesRecipeBook")
 
 
