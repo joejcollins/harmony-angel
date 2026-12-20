@@ -30,46 +30,39 @@
         Grill
         <meat quantity="500" unit="g" name="sausages" calories="1505" fat="1.5"/>
         and serve with the potatoes.
-      </stage></recipe></menu><menu title="Biscuits and Cakes"><recipeList><title mealsLabel="0">St Lucia Saffron Buns</title><title mealsLabel="0">Joe's Biscuits</title></recipeList><shoppingLists><shopping title="Vegetables"/><shopping title="Groceries"><item name="currants" unit=""><quantity>24</quantity><mealsLabel>0</mealsLabel></item><item name="fast-action yeast" unit="g"><quantity>7</quantity><mealsLabel>0</mealsLabel></item><item name="oats" unit="g"><quantity>110</quantity><mealsLabel>0</mealsLabel></item><item name="plain flour" unit="g"><quantity>110</quantity><mealsLabel>0</mealsLabel><quantity>110</quantity><mealsLabel>0</mealsLabel></item><item name="strong white bread flour" unit="g"><quantity>500</quantity><mealsLabel>0</mealsLabel></item><item name="sugar" unit="g"><quantity>30</quantity><mealsLabel>0</mealsLabel></item></shopping><shopping title="Meat"/><shopping title="Dairy"><item name="butter" unit="g"><quantity>30</quantity><mealsLabel>0</mealsLabel></item><item name="eggs" unit=""><quantity>1</quantity><mealsLabel>0</mealsLabel><quantity/><mealsLabel>0</mealsLabel></item><item name="unsalted butter" unit="g"><quantity>75</quantity><mealsLabel>0</mealsLabel></item><item name="whole milk" unit="ml"><quantity>300</quantity><mealsLabel>0</mealsLabel></item></shopping><shopping title="Check"><item name="golden caster sugar" unit="g"><quantity>100</quantity><mealsLabel>0</mealsLabel></item><item name="oil" unit=""><quantity/><mealsLabel>0</mealsLabel></item><item name="saffron" unit="g"><quantity>0.5</quantity><mealsLabel>0</mealsLabel></item><item name="salt" unit="tsp"><quantity>1</quantity><mealsLabel>0</mealsLabel></item></shopping><shopping title="Extra Vegetables"/></shoppingLists><recipe title="St Lucia Saffron Buns" meals=""><ingredients><item quantity="300" unit="ml" name="whole milk" calories="0"/><item quantity="0.5" unit="g" name="saffron" calories="0" process="ground"/><item quantity="75" unit="g" name="unsalted butter" calories="0"/><item quantity="500" unit="g" name="strong white bread flour" calories="0"/><item quantity="100" unit="g" name="golden caster sugar" calories="0"/><item quantity="1" unit="tsp" name="salt" calories="0"/><item quantity="7" unit="g" name="fast-action yeast" calories="0"/><item quantity="1" unit="" name="eggs" calories="0" process="beaten"/><item quantity="" unit="" name="oil" calories="0"/><item quantity="" unit="" name="eggs" calories="0" process="beaten"/><item quantity="24" unit="" name="currants" calories="0"/></ingredients><stage>
+      </stage></recipe></menu><menu title="Biscuits and Cakes"><recipeList><title mealsLabel="0">St Lucia Saffron Buns</title><title mealsLabel="0">Joe's Biscuits</title></recipeList><shoppingLists><shopping title="Vegetables"/><shopping title="Groceries"><item name="oats" unit="g"><quantity>110</quantity><mealsLabel>0</mealsLabel></item><item name="plain flour" unit="g"><quantity>500</quantity><mealsLabel>0</mealsLabel><quantity>110</quantity><mealsLabel>0</mealsLabel><quantity>110</quantity><mealsLabel>0</mealsLabel></item><item name="raisins" unit=""><quantity>24</quantity><mealsLabel>0</mealsLabel></item></shopping><shopping title="Meat"/><shopping title="Dairy"><item name="butter" unit="g"><quantity>75</quantity><mealsLabel>0</mealsLabel><quantity>30</quantity><mealsLabel>0</mealsLabel></item><item name="eggs" unit=""><quantity>1</quantity><mealsLabel>0</mealsLabel><quantity>1</quantity><mealsLabel>0</mealsLabel></item><item name="milk" unit="ml"><quantity>300</quantity><mealsLabel>0</mealsLabel></item></shopping><shopping title="Check"><item name="dried yeast" unit="g"><quantity>7</quantity><mealsLabel>0</mealsLabel></item><item name="saffron" unit="g"><quantity>0.5</quantity><mealsLabel>0</mealsLabel></item><item name="salt" unit="tsp"><quantity>1</quantity><mealsLabel>0</mealsLabel></item><item name="sugar" unit="g"><quantity>100</quantity><mealsLabel>0</mealsLabel><quantity>30</quantity><mealsLabel>0</mealsLabel></item></shopping><shopping title="Extra Vegetables"/></shoppingLists><recipe title="St Lucia Saffron Buns" meals=""><ingredients><item quantity="300" unit="ml" name="milk" calories="142.14"/><item quantity="0.5" unit="g" name="saffron" calories="0" process="ground"/><item quantity="75" unit="g" name="butter" calories="537.75"/><item quantity="500" unit="g" name="plain flour" calories="1820"/><item quantity="100" unit="g" name="sugar" calories="387"/><item quantity="1" unit="tsp" name="salt" calories="0"/><item quantity="7" unit="g" name="dried yeast" calories="0"/><item quantity="1" unit="" name="eggs" calories="0" process="beaten"/><item quantity="1" unit="" name="eggs" calories="0" process="beaten"/><item quantity="24" unit="" name="raisins" calories="0"/></ingredients><stage>
         Put the
-        <dairy quantity="300" unit="ml" name="whole milk" calories="0" fat="1.5"/>
+        <dairy quantity="300" unit="ml" name="milk" calories="142.14" fat="1.5"/>
         in a small
         sauce pan
-        and gently heat until steaming. Use a pestle and mortar to prepare
+        and gently heat until steaming.
+        Use a pestle and mortar to prepare
         <check quantity="0.5" unit="g" name="saffron" process="ground" calories="0" fat="1.5"/>.
         Add it to the milk with
-        <dairy quantity="75" unit="g" name="unsalted butter" calories="0" fat="1.5"/>.
+        <dairy quantity="75" unit="g" name="butter" calories="537.75" fat="1.5"/>.
         Swirl to melt the butter, then set aside until lukewarm.
       </stage><stage>
         In a large
         mixing bowl
         mix
-        <grocery quantity="500" unit="g" name="strong white bread flour" calories="0" fat="1.5"/>,
-        <check quantity="100" unit="g" name="golden caster sugar" calories="0" fat="1.5"/>,
+        <grocery quantity="500" unit="g" name="plain flour" calories="1820" fat="1.5"/>,
+        <check quantity="100" unit="g" name="sugar" calories="387" fat="1.5"/>,
         <check quantity="1" unit="tsp" name="salt" calories="0" fat="1.5"/> and
-        <grocery quantity="7" unit="g" name="fast-action yeast" calories="0" fat="1.5"/>.
+        <check quantity="7" unit="g" name="dried yeast" calories="0" fat="1.5"/>.
         Make a well in the middle and pour in the milk mixture and
         <dairy quantity="1" name="eggs" process="beaten" calories="0" fat="1.5"/>.
-        Mix to form a sticky dough, then knead for about 10 minutes until smooth
-        and elastic. Put the dough into a lightly greased bowl and cover with cling
-        film lightly coated with a little
-        <check name="oil" calories="0" fat="1.5"/>.
-        Leave in a warm place for about 1 hour, until doubled in size.
+        Mix to form a sticky dough, then knead until smooth
+        and elastic.
+        Leave in a warm place until doubled in size.
       </stage><stage>
-        Knock back the dough and divide into 12 equal portions. Cover the pieces with
-        oiled cling film while shaping. Roll each piece into a 30cm strand, then roll
-        each end into the middle to form an S-shape. Place on a parchment-lined baking
-        tray. Cover with oiled cling film and prove until almost doubled in size.
-        If making ahead, keep the dough in the fridge overnight and bake in the
-        morning. While the buns prove, heat the oven to 200C/180C fan/gas 6.
+        Shape the buns and leave to rise.
       </stage><stage>
         When ready to bake, brush the buns with extra
-        <dairy name="eggs" process="beaten" calories="0" fat="1.5"/>
+        <dairy quantity="1" name="eggs" process="beaten" calories="0" fat="1.5"/>
         and press a currant from the
-        <grocery quantity="24" name="currants" calories="0" fat="1.5"/>
-        into the centre of each spiral. Bake for about 15 minutes, then allow to
-        cool before serving. These are best eaten on the day they are made and will
-        keep for a couple of days.
+        <grocery quantity="24" name="raisins" calories="0" fat="1.5"/>
+        into the centre of each spiral.
+        Bake <temperature level="medium"/> for about 15 minutes.
       </stage></recipe><recipe title="Joe's Biscuits" meals=""><ingredients><item quantity="110" unit="g" name="plain flour" calories="400.40000000000003"/><item quantity="110" unit="g" name="plain flour" calories="400.40000000000003"/><item quantity="110" unit="g" name="oats" calories="427.90000000000003"/><item quantity="30" unit="g" name="sugar" calories="116.1"/><item quantity="30" unit="g" name="butter" calories="215.1"/></ingredients><stage>
         In a
         mixing bowl
@@ -78,7 +71,7 @@
         <grocery name="plain flour" quantity="110" unit="g" calories="400.40000000000003" fat="1.5"/>,
         <grocery name="oats" quantity="110" unit="g" calories="427.90000000000003" fat="1.5"/>
         and
-        <grocery name="sugar" quantity="30" unit="g" calories="116.1" fat="1.5"/>.
+        <check name="sugar" quantity="30" unit="g" calories="116.1" fat="1.5"/>.
       </stage><stage>
         Rub in
         <dairy name="butter" quantity="30" unit="g" calories="215.1" fat="1.5"/>.

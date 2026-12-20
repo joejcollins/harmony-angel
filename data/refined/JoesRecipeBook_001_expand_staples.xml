@@ -50,47 +50,40 @@
     <recipe title="St Lucia Saffron Buns">
       <stage>
         Put the
-        <dairy quantity="300" unit="ml" name="whole milk"/>
+        <dairy quantity="300" unit="ml" name="milk"/>
         in a small
         <utensil name="pan"/>
-        and gently heat until steaming. Use a pestle and mortar to prepare
+        and gently heat until steaming.
+        Use a pestle and mortar to prepare
         <check quantity="0.5" unit="g" name="saffron" process="ground"/>.
         Add it to the milk with
-        <dairy quantity="75" unit="g" name="unsalted butter"/>.
+        <dairy quantity="75" unit="g" name="butter"/>.
         Swirl to melt the butter, then set aside until lukewarm.
       </stage>
       <stage>
         In a large
         <utensil name="bowl"/>
         mix
-        <grocery quantity="500" unit="g" name="strong white bread flour"/>,
-        <check quantity="100" unit="g" name="golden caster sugar"/>,
+        <grocery quantity="500" unit="g" name="plain flour"/>,
+        <check quantity="100" unit="g" name="sugar"/>,
         <check quantity="1" unit="tsp" name="salt"/> and
-        <grocery quantity="7" unit="g" name="fast-action yeast"/>.
+        <check quantity="7" unit="g" name="dried yeast"/>.
         Make a well in the middle and pour in the milk mixture and
         <dairy quantity="1" name="eggs" process="beaten"/>.
-        Mix to form a sticky dough, then knead for about 10 minutes until smooth
-        and elastic. Put the dough into a lightly greased bowl and cover with cling
-        film lightly coated with a little
-        <check name="oil"/>.
-        Leave in a warm place for about 1 hour, until doubled in size.
+        Mix to form a sticky dough, then knead until smooth
+        and elastic.
+        Leave in a warm place until doubled in size.
       </stage>
       <stage>
-        Knock back the dough and divide into 12 equal portions. Cover the pieces with
-        oiled cling film while shaping. Roll each piece into a 30cm strand, then roll
-        each end into the middle to form an S-shape. Place on a parchment-lined baking
-        tray. Cover with oiled cling film and prove until almost doubled in size.
-        If making ahead, keep the dough in the fridge overnight and bake in the
-        morning. While the buns prove, heat the oven to 200C/180C fan/gas 6.
+        Shape the buns and leave to rise.
       </stage>
       <stage>
         When ready to bake, brush the buns with extra
-        <dairy name="eggs" process="beaten"/>
+        <dairy quantity="1" name="eggs" process="beaten"/>
         and press a currant from the
-        <grocery quantity="24" name="currants"/>
-        into the centre of each spiral. Bake for about 15 minutes, then allow to
-        cool before serving. These are best eaten on the day they are made and will
-        keep for a couple of days.
+        <grocery quantity="24" name="raisins"/>
+        into the centre of each spiral.
+        Bake <temperature level="medium"/> for about 15 minutes.
       </stage>
     </recipe>
     <recipe title="Joe's Biscuits">
@@ -102,7 +95,7 @@
         <grocery name="plain flour" quantity="110" unit="g"/>,
         <grocery name="oats" quantity="110" unit="g"/>
         and
-        <grocery name="sugar" quantity="30" unit="g"/>.
+        <check name="sugar" quantity="30" unit="g"/>.
       </stage>
       <stage>
         Rub in
