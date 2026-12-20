@@ -56,7 +56,7 @@ def test_recipe_book_runs_shared_steps_and_keeps_intermediate_structure(
 
     # ASSERT
     food_data = etree.parse(
-        str(interim_data_dir / "JoesRecipeBook_002AddFoodData.xml")
+        str(interim_data_dir / "JoesRecipeBook_002_add_food_data.xml")
     )
     grocery = food_data.xpath("//*[local-name()='Grocery']")[0]
     assert grocery.get("Calories") == "364"
@@ -71,14 +71,14 @@ def test_recipe_book_runs_shared_steps_and_keeps_intermediate_structure(
         == expected_shared_steps
     )
     first_step = etree.parse(
-        str(interim_data_dir / "JoesRecipeBook_001ExpandStaples.xml")
+        str(interim_data_dir / "JoesRecipeBook_001_expand_staples.xml")
     )
     recipe_count = len(first_step.xpath("//*[local-name()='Recipe']"))
     assert recipe_count == expected_recipes
     last_step = etree.parse(
         str(
             interim_data_dir
-            / "JoesRecipeBook_005ConcatenateShoppingLists.xml"
+            / "JoesRecipeBook_005_concatenate_shopping_lists.xml"
         )
     )
     menu_count = len(last_step.xpath("//*[local-name()='Menu']"))

@@ -51,13 +51,13 @@ def main() -> None:
     """Apply the LaTeX stylesheet for each refined book."""
     _apply_book_stylesheet(
         _refined_filename("FoodFile"),
-        "FoodFile2LaTeX.xslt",
+        "food_file_to_latex.xslt",
         "FoodFile",
         "FoodFileContent.tex",
     )
     _apply_book_stylesheet(
         _refined_filename("JoesRecipeBook"),
-        "RecipeBook2LaTeX.xslt",
+        "recipe_book_to_latex.xslt",
         "JoesRecipeBook",
         "JoesRecipeBookContent.tex",
     )

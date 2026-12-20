@@ -45,7 +45,7 @@ def test_shrink_wrap_applies_stylesheets_to_refined_books(
     </Book>"""
     for prefix in ("FoodFile", "JoesRecipeBook"):
         source_filename = (
-            f"{prefix}_005ConcatenateShoppingLists.xml"
+            f"{prefix}_005_concatenate_shopping_lists.xml"
         )
         (interim_data_dir / source_filename).write_text(
             source, encoding="utf-8"
@@ -75,8 +75,8 @@ def test_shrink_wrap_applies_stylesheets_to_refined_books(
     assert r"\index{Category!Recipe one}" in recipe_book_content
     assert r"\begin{shoppinglist}" not in recipe_book_content
     assert (
-        interim_data_dir / "FoodFile_FoodFile2LaTeX.tex"
+        interim_data_dir / "FoodFile_food_file_to_latex.tex"
     ).is_file()
     assert (
-        interim_data_dir / "JoesRecipeBook_RecipeBook2LaTeX.tex"
+        interim_data_dir / "JoesRecipeBook_recipe_book_to_latex.tex"
     ).is_file()

@@ -31,11 +31,11 @@ REPORTS_DIR = PROJ_ROOT / "reports"
 
 # CookML transformation settings
 REFINE_XSLT_FILES = (
-    "001ExpandStaples.xslt",
-    "002AddFoodData.xslt",
-    "003ListsAndStructure.xslt",
-    "004FilterVegetableLists.xslt",
-    "005ConcatenateShoppingLists.xslt",
+    "001_expand_staples.xslt",
+    "002_add_food_data.xslt",
+    "003_lists_and_structure.xslt",
+    "004_filter_vegetable_lists.xslt",
+    "005_concatenate_shopping_lists.xslt",
 )
 INGREDIENT_TYPES = ("Check", "Dairy", "Grocery", "Meat", "Vegetable", "Water")
 XSD_NAMESPACE = "http://www.w3.org/2001/XMLSchema"

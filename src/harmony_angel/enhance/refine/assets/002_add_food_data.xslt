@@ -84,10 +84,10 @@
       </xsl:for-each>
       <!-- add data attributes -->
       <xsl:attribute name="Calories">
-        <xsl:value-of select="ingredient:PortionCalories(@Quantity, @Unit, @Name)"/>
+        <xsl:value-of select="ingredient:portionCalories(@Quantity, @Unit, @Name)"/>
       </xsl:attribute>
       <xsl:attribute name="Fat">
-        <xsl:value-of select="ingredient:PortionFat(@Quantity, @Unit, @Name)"/>
+        <xsl:value-of select="ingredient:portionFat(@Quantity, @Unit, @Name)"/>
       </xsl:attribute>
     </xsl:element>
   </xsl:template>

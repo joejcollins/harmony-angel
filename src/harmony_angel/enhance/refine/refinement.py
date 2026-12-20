@@ -53,10 +53,10 @@ def _apply_refinement_stylesheets(
 
     for stylesheet_name in REFINE_XSLT_FILES:
         counter = _MealCounter()
-        etree.FunctionNamespace("urn:Ingredient")["PortionCalories"] = (
+        etree.FunctionNamespace("urn:Ingredient")["portionCalories"] = (
             partial(portion_calories, ingredients)
         )
-        etree.FunctionNamespace("urn:Ingredient")["PortionFat"] = (
+        etree.FunctionNamespace("urn:Ingredient")["portionFat"] = (
             portion_fat
         )
         etree.FunctionNamespace("urn:Increment")["Reset"] = counter._reset
