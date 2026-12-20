@@ -6,15 +6,10 @@ authors = [{ name = "Joe Collins", email = "joejcollins@gmail.com" }]
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "ansible",
-    "ansible-creator",
-    "ansible-lint",
-    "antsibull-changelog",
-    "bitwarden-sdk",
     "debugpy",
-    "ipykernel",
     "loguru",
-    "matplotlib",
+    "lxml",
+    "lxml-stubs",
     "mypy",
     "pre-commit",
     "pydantic",
@@ -25,19 +20,13 @@ dependencies = [
     "streamlit",
     "types-tqdm",
     "yamllint",
-    "zensical",
-    "lxml>=6.2.1",
+    "zensical"
 ]
 
 [tool.pytest.ini_options]
 log_cli = false
 addopts = "-q --disable-warnings --cache-clear"
 testpaths = ["./tests"]
-
-[tool.entangled]
-version = "2.4"
-watch_list = ["./docs/**/*.md"]
-hooks = ["quarto_attributes", "repl"]
 
 [tool.ruff]
 lint.select = ["F", "E", "W", "C90", "I", "PL", "D"]
