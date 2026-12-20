@@ -12,11 +12,12 @@
 			"extensions": [
         "bierner.markdown-mermaid",
         "charliermarsh.ruff",
+        "James-Yu.latex-workshop",
         "ms-vscode.makefile-tools",
         "ms-python.mypy-type-checker",
         "ms-python.python",
         "mechatroner.rainbow-csv",
-        "James-Yu.latex-workshop",
+        "redhat.vscode-xml",
         "streetsidesoftware.code-spell-checker",
         "tamasfe.even-better-toml"
 			]

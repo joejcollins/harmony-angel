@@ -36,6 +36,7 @@
         "tasklist",
         "testpaths",
         "toolsai",
+        "trixie",
         "uvicorn",
         "venv"
     ]
