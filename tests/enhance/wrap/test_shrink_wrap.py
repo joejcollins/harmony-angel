@@ -58,10 +58,10 @@ def test_shrink_wrap_applies_stylesheets_to_refined_books(
 
     # ASSERT
     food_file_content = (
-        processed_data_dir / "FoodFileContent.tex"
+        processed_data_dir / "food_file_content.tex"
     ).read_text(encoding="utf-8")
     recipe_book_content = (
-        processed_data_dir / "JoesRecipeBookContent.tex"
+        processed_data_dir / "joes_recipe_book_content.tex"
     ).read_text(encoding="utf-8")
     assert r"\begin{shoppinglist}{Groceries}" in food_file_content
     assert r"\index{Category!Recipe one}" in food_file_content

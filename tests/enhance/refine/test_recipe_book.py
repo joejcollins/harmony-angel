@@ -91,4 +91,4 @@ def test_recipe_book_runs_shared_steps_and_keeps_intermediate_structure(
     )
     assert recipe_list_count == expected_menus
     assert shopping_lists_count == expected_menus
-    assert not (processed_data_dir / "JoesRecipeBookContent.tex").exists()
+    assert not (processed_data_dir / "joes_recipe_book_content.tex").exists()

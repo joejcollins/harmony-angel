@@ -53,13 +53,13 @@ def main() -> None:
         _refined_filename("FoodFile"),
         "food_file_to_latex.xslt",
         "FoodFile",
-        "FoodFileContent.tex",
+        "food_file_content.tex",
     )
     _apply_book_stylesheet(
         _refined_filename("JoesRecipeBook"),
         "recipe_book_to_latex.xslt",
         "JoesRecipeBook",
-        "JoesRecipeBookContent.tex",
+        "joes_recipe_book_content.tex",
     )
 
 

@@ -71,7 +71,7 @@
         In a <utensil name="pan" />
         put
         <grocery quantity="200" unit="g" name="noodles"/>,
-        <vegetable quantity="400" unit="g" name="broccoli" process="flourettes"/>
+        <vegetable quantity="400" unit="g" name="broccoli" process="florets"/>
         <vegetable quantity="400" unit="g" name="chinese cabbage" process="sliced"/>
         <vegetable quantity="200" unit="g" name="mange tout" process="halved"/>
         pour on <water quantity="800" unit="ml" name="boiling water"/>,
@@ -827,7 +827,7 @@
       </stage>
       <stage>
         Stir in
-        <vegetable quantity="250" unit="g" name="cauliflower" process="flourettes"/>,
+        <vegetable quantity="250" unit="g" name="cauliflower" process="florets"/>,
         <vegetable quantity="350" unit="g" name="carrots" process="sliced"/>
         and
         <vegetable quantity="300" unit="g" name="parsnips" process="chopped"/>

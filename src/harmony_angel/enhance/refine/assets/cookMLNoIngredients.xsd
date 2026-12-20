@@ -140,7 +140,7 @@
       <xsd:enumeration value="cubed" />
       <xsd:enumeration value="drained" />
       <xsd:enumeration value="diced" />
-      <xsd:enumeration value="flourettes" />
+      <xsd:enumeration value="florets" />
       <xsd:enumeration value="grated" />
       <xsd:enumeration value="ground" />
       <xsd:enumeration value="halved" />
