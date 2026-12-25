@@ -13,6 +13,7 @@
         "fastapi",
         "garam",
         "httpx",
+        "ipykernel",
         "joejcollins",
         "jsonschema",
         "Kedro",

@@ -28,15 +28,20 @@ def _parse_asset(
         return etree.parse(str(asset_path), parser)
 
 
-class _MealCounter:
+class MealCounter:
+    """A simple meal counter that can be reset and incremented."""
+
     def __init__(self) -> None:
+        """Initialize the meal counter."""
         self.counter = 0
 
     def _reset(self, _context: object, value: object) -> str:
+        """Reset the meal counter to a specific value."""
         self.counter = int(xpath_number(value))
         return ""
 
     def _increment(self, _context: object, value: object) -> int:
+        """Increment the meal counter by a specific value."""
         meals = xpath_number(value)
         if not math.isnan(meals):
             self.counter += int(meals)
@@ -52,7 +57,7 @@ def _apply_refinement_stylesheets(
     INTERIM_DATA_DIR.mkdir(parents=True, exist_ok=True)
 
     for stylesheet_name in REFINE_XSLT_FILES:
-        counter = _MealCounter()
+        counter = MealCounter()
         etree.FunctionNamespace("urn:Ingredient")["portionCalories"] = (
             partial(portion_calories, ingredients)
         )
