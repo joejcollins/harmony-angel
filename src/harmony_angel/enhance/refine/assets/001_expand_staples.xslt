@@ -31,222 +31,230 @@
 	-->
   <!-- Couscous -->
   <xsl:template match="cml:staple[@name='couscous']">
-    <xsl:variable name="Meals" select="../../@meals" />
-    In a
-    <utensil name="pan" />
-    place
-    <grocery unit="g" name="couscous">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 400"/>
-      </xsl:attribute>
-    </grocery>
-    pour on
-    <water unit="ml" name="boiling water">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 600"/>
-      </xsl:attribute>
-    </water>,
-    and cover, leave to stand for 10 minutes.
+    <xsl:variable name="Meals" select="../../@meals"/>
+    <xsl:text>
+        In a </xsl:text>
+    <utensil name="pan"/>
+    <xsl:text> place
+        </xsl:text>
+    <grocery unit="g" name="couscous" quantity="{($Meals div 2) * 400}"/>
+    <xsl:text>
+        pour on
+        </xsl:text>
+    <water unit="ml" name="boiling water"
+           quantity="{($Meals div 2) * 600}"/>
+    <xsl:text>,
+        and cover, leave to stand for 10 minutes.
+      </xsl:text>
   </xsl:template>
   <!-- Noodles -->
   <xsl:template match="cml:staple[@name='noodles']">
-    <xsl:variable name="Meals" select="../../@meals" />
-    In a
-    <utensil name="pan" />
-    place
-    <grocery unit="g" name="noodles">
-      <xsl:attribute name="quantity">
-        <xsl:value-of select="($Meals div 2) * 400"/>
-      </xsl:attribute>
-    </grocery>
-    pour on
-    <water unit="ml" name="boiling water">
-      <xsl:attribute name="quantity">
-        <xsl:value-of select="($Meals div 2) * 800"/>
-      </xsl:attribute>
-    </water>,
-    cover and simmer for 5 minutes, then drain.
+    <xsl:variable name="Meals" select="../../@meals"/>
+    <xsl:text>
+        In a </xsl:text>
+    <utensil name="pan"/>
+    <xsl:text> place
+        </xsl:text>
+    <grocery unit="g" name="noodles" quantity="{($Meals div 2) * 400}"/>
+    <xsl:text>
+        pour on
+        </xsl:text>
+    <water unit="ml" name="boiling water"
+           quantity="{($Meals div 2) * 800}"/>
+    <xsl:text>,
+        cover and simmer for 5 minutes, then drain.
+      </xsl:text>
   </xsl:template>
   <!-- Pasta Shapes -->
   <xsl:template match="cml:staple[@name='pasta shapes']">
-    <xsl:variable name="Meals" select="../../@meals" />
-    In a
-    <utensil name="pan" />
-    place
-    <grocery unit="g" name="pasta shapes">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 400"/>
-      </xsl:attribute>
-    </grocery>
-    pour on
-    <water unit="ml" name="boiling water">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 800"/>
-      </xsl:attribute>
-    </water>,
-    cover and simmer for 12 minutes, then drain.
+    <xsl:variable name="Meals" select="../../@meals"/>
+    <xsl:text>
+        In a </xsl:text>
+    <utensil name="pan"/>
+    <xsl:text> place
+        </xsl:text>
+    <grocery unit="g" name="pasta shapes"
+             quantity="{($Meals div 2) * 400}"/>
+    <xsl:text>
+        pour on
+        </xsl:text>
+    <water unit="ml" name="boiling water"
+           quantity="{($Meals div 2) * 800}"/>
+    <xsl:text>,
+        cover and simmer for 12 minutes, then drain.
+      </xsl:text>
   </xsl:template>
   <!-- Rice White -->
   <xsl:template match="cml:staple[@name='rice white']">
-    <xsl:variable name="Meals" select="../../@meals" />
-    In a
-    <utensil name="pan" />
-    place
-    <grocery unit="g" name="white rice">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 400"/>
-      </xsl:attribute>
-    </grocery>
-    pour on
-    <water unit="ml" name="cold water">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 800"/>
-      </xsl:attribute>
-    </water>,
-    bring to the boil then turn off, cover and stand for 25 minutes.
+    <xsl:variable name="Meals" select="../../@meals"/>
+    <xsl:text>
+        In a </xsl:text>
+    <utensil name="pan"/>
+    <xsl:text> place
+        </xsl:text>
+    <grocery unit="g" name="white rice"
+             quantity="{($Meals div 2) * 400}"/>
+    <xsl:text>
+        pour on
+        </xsl:text>
+    <water unit="ml" name="cold water"
+           quantity="{($Meals div 2) * 800}"/>
+    <xsl:text>,
+        bring to the boil then turn off, cover and stand for 25 minutes.
+      </xsl:text>
   </xsl:template>
   <!-- Brown Rice -->
   <xsl:template match="cml:staple[@name='rice brown']">
-    <xsl:variable name="Meals" select="../../@meals" />
-    In a
-    <utensil name="pan" />
-    place
-    <grocery unit="g" name="brown rice">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 400"/>
-      </xsl:attribute>
-    </grocery>
-    pour on
-    <water unit="ml" name="cold water">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 800"/>
-      </xsl:attribute>
-    </water>,
-    bring to the boil then cover and simmer for 15 minutes,
-    then leave to stand for 10 minutes.
+    <xsl:variable name="Meals" select="../../@meals"/>
+    <xsl:text>
+        In a </xsl:text>
+    <utensil name="pan"/>
+    <xsl:text> place
+        </xsl:text>
+    <grocery unit="g" name="brown rice"
+             quantity="{($Meals div 2) * 400}"/>
+    <xsl:text>
+        pour on
+        </xsl:text>
+    <water unit="ml" name="cold water"
+           quantity="{($Meals div 2) * 800}"/>
+    <xsl:text>,
+        bring to the boil then cover and simmer for 15 minutes,
+        then leave to stand for 10 minutes.
+      </xsl:text>
   </xsl:template>
   <!-- Turmeric Rice -->
   <xsl:template match="cml:staple[@name='rice turmeric']">
-    <xsl:variable name="Meals" select="../../@meals" />
-    In a
-    <utensil name="pan" />
-    place
-    <grocery unit="g" name="white rice">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 400"/>
-      </xsl:attribute>
-    </grocery>,
-    <check unit="tsp" name="ground turmeric">
-      <xsl:attribute name="quantity">
-        <xsl:value-of select="($Meals div 2) * 1"/>
-      </xsl:attribute>
-    </check>
-    and
-    <grocery unit="g" name="raisins">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 50"/>
-      </xsl:attribute>
-    </grocery>
-    pour on
-    <water unit="ml" name="cold water">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 800"/>
-      </xsl:attribute>
-    </water>,
-    bring to the boil then turn off, cover and stand for 25 minutes.
+    <xsl:variable name="Meals" select="../../@meals"/>
+    <xsl:text>
+        In a </xsl:text>
+    <utensil name="pan"/>
+    <xsl:text> place
+        </xsl:text>
+    <grocery unit="g" name="white rice" quantity="{($Meals div 2) * 400}"/>
+    <xsl:text>
+        </xsl:text>
+    <check unit="tsp" name="ground turmeric"
+           quantity="{($Meals div 2) * 1}"/>
+    <xsl:text>
+        and
+        </xsl:text>
+    <grocery unit="g" name="raisins" quantity="{($Meals div 2) * 50}"/>
+    <xsl:text>
+        pour on
+        </xsl:text>
+    <water unit="ml" name="cold water"
+           quantity="{($Meals div 2) * 800}"/>
+    <xsl:text>,
+        bring to the boil then turn off, cover and stand for 25 minutes.
+      </xsl:text>
   </xsl:template>
   <!-- Spaghetti -->
   <xsl:template match="cml:staple[@name='spaghetti']">
-    <xsl:variable name="Meals" select="../../@meals" />
-    In a
-    <utensil name="pan" />
-    place
-    <grocery unit="g" name="spaghetti">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 400"/>
-      </xsl:attribute>
-    </grocery>
-    pour on
-    <water unit="ml" name="boiling water">
-      <xsl:attribute name="quantity">
-        <xsl:value-of select="($Meals div 2) * 800"/>
-      </xsl:attribute>
-    </water> and continue boiling for 12 minutes then drain.
+    <xsl:variable name="Meals" select="../../@meals"/>
+    <xsl:text>
+        In a </xsl:text>
+    <utensil name="pan"/>
+    <xsl:text> place
+        </xsl:text>
+    <grocery unit="g" name="spaghetti"
+             quantity="{($Meals div 2) * 400}"/>
+    <xsl:text>
+        pour on
+        </xsl:text>
+    <water unit="ml" name="boiling water"
+           quantity="{($Meals div 2) * 800}"/>
+    <xsl:text>
+        and continue boiling for 12 minutes then drain.
+      </xsl:text>
   </xsl:template>
   <!-- Baked Potatoes -->
   <xsl:template match="cml:staple[@name='baked potatoes']">
-    <xsl:variable name="Meals" select="../../@meals" />
-    Bake
-    <vegetable process="washed" name="baking potatoes" unit="g">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 1200"/>
-      </xsl:attribute>
-    </vegetable>
-    at
-    <temperature level="high" /> for 40 minutes.
+    <xsl:variable name="Meals" select="../../@meals"/>
+    <xsl:text>
+        Bake
+        </xsl:text>
+    <vegetable process="washed" name="baking potatoes" unit="g"
+               quantity="{($Meals div 2) * 1200}"/>
+    <xsl:text>
+        at </xsl:text>
+    <temperature level="high"/>
+    <xsl:text> for 40 minutes.
+      </xsl:text>
   </xsl:template>
   <!-- Mashed Potatoes -->
   <xsl:template match="cml:staple[@name='mashed potatoes']">
-    <xsl:variable name="Meals" select="../../@meals" />
-    In a <utensil name="pan" /> place
-    <vegetable process="washed" name="potatoes" unit="g">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 1200"/>
-      </xsl:attribute>
-    </vegetable>
-    bring to the boil and simmer for 20 minutes.
-    Then mash with
-    <dairy quantity="25" unit="g" name="butter" />
-    and
-    <dairy quantity="75" unit="g" name="milk" />.
+    <xsl:variable name="Meals" select="../../@meals"/>
+    <xsl:text>
+        In a </xsl:text>
+    <utensil name="pan"/>
+    <xsl:text> place
+        </xsl:text>
+    <vegetable process="washed" name="potatoes" unit="g"
+               quantity="{($Meals div 2) * 1200}"/>
+    <xsl:text>
+        bring to the boil and simmer for 20 minutes.
+        Then mash with
+        </xsl:text>
+    <dairy quantity="25" unit="g" name="butter"/>
+    <xsl:text>
+        and
+        </xsl:text>
+    <dairy quantity="75" unit="g" name="milk"/>
+    <xsl:text>.
+      </xsl:text>
   </xsl:template>
   <!-- New Potatoes -->
   <xsl:template match="cml:staple[@name='new potatoes']">
-    <xsl:variable name="Meals" select="../../@meals" />
-    In a <utensil name="pan" /> place
-    <vegetable process="washed" name="new potatoes" unit="g">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 1200"/>
-      </xsl:attribute>
-    </vegetable>
-    bring to the boil and simmer for 20 minutes.
+    <xsl:variable name="Meals" select="../../@meals"/>
+    <xsl:text>
+        In a </xsl:text>
+    <utensil name="pan"/>
+    <xsl:text> place
+        </xsl:text>
+    <vegetable process="washed" name="new potatoes" unit="g"
+               quantity="{($Meals div 2) * 1200}"/>
+    <xsl:text>
+        bring to the boil and simmer for 20 minutes.
+      </xsl:text>
   </xsl:template>
   <!-- Tagliatelle -->
   <xsl:template match="cml:staple[@name='tagliatelle']">
-    <xsl:variable name="Meals" select="../../@meals" />
-    In a
-    <utensil name="pan" />
-    place
-    <grocery unit="g" name="tagliatelle">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 400"/>
-      </xsl:attribute>
-    </grocery>
-    pour on
-    <water unit="ml" name="boiling water">
-      <xsl:attribute name="quantity">
-        <xsl:value-of select="($Meals div 2) * 800"/>
-      </xsl:attribute>
-    </water> and continue boiling for 12 minutes then drain.
+    <xsl:variable name="Meals" select="../../@meals"/>
+    <xsl:text>
+        In a </xsl:text>
+    <utensil name="pan"/>
+    <xsl:text> place
+        </xsl:text>
+    <grocery unit="g" name="tagliatelle"
+             quantity="{($Meals div 2) * 400}"/>
+    <xsl:text>
+        pour on
+        </xsl:text>
+    <water unit="ml" name="boiling water"
+           quantity="{($Meals div 2) * 800}"/>
+    <xsl:text>
+        and continue boiling for 12 minutes then drain.
+      </xsl:text>
   </xsl:template>
   <!-- Tortellini -->
   <xsl:template match="cml:staple[@name='tortellini']">
-    <xsl:variable name="Meals" select="../../@meals" />
-    In a
-    <utensil name="pan" />
-    place
-    <grocery unit="g" name="tortellini">
-      <xsl:attribute name="quantity" >
-        <xsl:value-of select="($Meals div 2) * 400"/>
-      </xsl:attribute>
-    </grocery>
-    pour on
-    <water unit="ml" name="boiling water">
-      <xsl:attribute name="quantity">
-        <xsl:value-of select="($Meals div 2) * 800"/>
-      </xsl:attribute>
-    </water>
-    boil for 5 minutes then drain.
+    <xsl:variable name="Meals" select="../../@meals"/>
+    <xsl:text>
+        In a </xsl:text>
+    <utensil name="pan"/>
+    <xsl:text> place
+        </xsl:text>
+    <grocery unit="g" name="tortellini"
+             quantity="{($Meals div 2) * 400}"/>
+    <xsl:text>
+        pour on
+        </xsl:text>
+    <water unit="ml" name="boiling water"
+           quantity="{($Meals div 2) * 800}"/>
+    <xsl:text>
+        boil for 5 minutes then drain.
+      </xsl:text>
   </xsl:template>
   <!--
   Remove source indentation after staples and keep the Stage boundary readable.

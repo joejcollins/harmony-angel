@@ -4,5 +4,6 @@
   ],
   "workbench.colorTheme": "Dark+",
   "editor.minimap.enabled": false,
-  "latex-workshop.latex.autoBuild.run": "never"
+  "latex-workshop.latex.autoBuild.run": "never",
+  "python-envs.defaultEnvManager": "ms-python.python:venv"
 }

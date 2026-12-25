@@ -42,6 +42,7 @@
         "toolsai",
         "tqdm",
         "trixie",
+        "undrained",
         "uvicorn",
         "venv"
     ]
